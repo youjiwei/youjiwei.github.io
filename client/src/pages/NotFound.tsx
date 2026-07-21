@@ -1,49 +1,33 @@
-import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
-import { AlertCircle, Home } from "lucide-react";
-import { useLocation } from "wouter";
+import { Link } from "wouter";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 
 export default function NotFound() {
-  const [, setLocation] = useLocation();
-
-  const handleGoHome = () => {
-    setLocation("/");
-  };
-
   return (
-    <div className="min-h-screen w-full flex items-center justify-center bg-gradient-to-br from-slate-50 to-slate-100">
-      <Card className="w-full max-w-lg mx-4 shadow-lg border-0 bg-white/80 backdrop-blur-sm">
-        <CardContent className="pt-8 pb-8 text-center">
-          <div className="flex justify-center mb-6">
-            <div className="relative">
-              <div className="absolute inset-0 bg-red-100 rounded-full animate-pulse" />
-              <AlertCircle className="relative h-16 w-16 text-red-500" />
-            </div>
+    <div className="min-h-screen flex flex-col bg-white">
+      <Navbar />
+      <main className="flex-1 flex items-center justify-center pt-[52px]">
+        <div className="text-center space-y-6 px-4">
+          <div className="text-[clamp(4rem,12vw,8rem)] font-bold text-[#e5e5ea] leading-none tracking-tight select-none">
+            404
           </div>
-
-          <h1 className="text-4xl font-bold text-slate-900 mb-2">404</h1>
-
-          <h2 className="text-xl font-semibold text-slate-700 mb-4">
-            Page Not Found
-          </h2>
-
-          <p className="text-slate-600 mb-8 leading-relaxed">
-            Sorry, the page you are looking for doesn't exist.
-            <br />
-            It may have been moved or deleted.
-          </p>
-
-          <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <Button
-              onClick={handleGoHome}
-              className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2.5 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg"
-            >
-              <Home className="w-4 h-4 mr-2" />
-              Go Home
-            </Button>
+          <div className="space-y-2">
+            <h1 className="text-2xl font-bold text-[#1d1d1f]">页面未找到</h1>
+            <p className="text-[15px] text-[#6e6e73] max-w-sm mx-auto leading-relaxed">
+              您访问的页面不存在或已被移动，请返回首页继续浏览。
+            </p>
           </div>
-        </CardContent>
-      </Card>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+            <Link href="/" className="btn-brand text-[14px] px-6 py-2.5">
+              返回首页
+            </Link>
+            <Link href="/cases" className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full border border-[#e5e5ea] text-[14px] font-semibold text-[#1d1d1f] hover:bg-[#f5f5f7] transition-colors">
+              浏览案例库
+            </Link>
+          </div>
+        </div>
+      </main>
+      <Footer />
     </div>
   );
 }
