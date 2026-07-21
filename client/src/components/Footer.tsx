@@ -40,7 +40,7 @@ export default function Footer() {
           <div className="md:col-span-1">
             <Link href="/">
               <img
-                src="/manus-storage/logo_original_db5a45ba.png"
+                src="/manus-storage/logo_71171247.png"
                 alt="东方和平展览展示中心"
                 className="h-9 w-auto object-contain mb-4"
               />

@@ -36,8 +36,8 @@ export const FEATURED_CASES: CaseItem[] = [
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_8614dd42_9ec6ca71.jpg",
-    "images": ["/manus-storage/image_1_8614dd42_9ec6ca71.jpg", "/manus-storage/image_2_7873f757_94fc19fa.jpg", "/manus-storage/image_3_4843648c_694c0af8.jpg", "/manus-storage/image_4_739c78c5_0a76a13f.jpg", "/manus-storage/image_5_97b93d7f_7e22f828.jpg"],
+    "image": "/manus-storage/image_1_8614dd42_f2e28709.jpg",
+    "images": ["/manus-storage/image_1_8614dd42_f2e28709.jpg", "/manus-storage/image_2_7873f757_7ee49c54.jpg", "/manus-storage/image_3_4843648c_17816dde.jpg", "/manus-storage/image_4_739c78c5_e02e77ec.jpg", "/manus-storage/image_5_97b93d7f_56a5a8ce.jpg"],
     "isFeatured": true,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -62,8 +62,8 @@ export const FEATURED_CASES: CaseItem[] = [
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_041040a3_43d2e835.jpg",
-    "images": ["/manus-storage/image_1_041040a3_43d2e835.jpg", "/manus-storage/image_2_728d9c17_9f7681e9.jpg", "/manus-storage/image_3_fcf7c088_1df7958e.jpg", "/manus-storage/image_4_c812069e_cf4ad3fb.jpg", "/manus-storage/image_5_4c2ac6cf_f115c881.jpg", "/manus-storage/image_6_e66d12ed_7f8083ee.jpg", "/manus-storage/image_7_0a79e26f_fc9e44a3.jpg", "/manus-storage/image_8_47820422_350ec64e.jpg", "/manus-storage/image_9_5775c86d_caf7022f.jpg", "/manus-storage/image_10_2e08afb5_e8aeee55.jpg", "/manus-storage/image_11_d08e05ee_45a86a7b.jpg"],
+    "image": "/manus-storage/image_1_041040a3_8b72d8ba.jpg",
+    "images": ["/manus-storage/image_1_041040a3_8b72d8ba.jpg", "/manus-storage/image_2_728d9c17_2d0712db.jpg", "/manus-storage/image_3_fcf7c088_47d341db.jpg", "/manus-storage/image_4_c812069e_e583fc6a.jpg", "/manus-storage/image_5_4c2ac6cf_94ebe675.jpg", "/manus-storage/image_6_e66d12ed_9c5b09ac.jpg", "/manus-storage/image_7_0a79e26f_671466e4.jpg", "/manus-storage/image_8_47820422_b551656f.jpg", "/manus-storage/image_9_5775c86d_2e45b0e3.jpg", "/manus-storage/image_10_2e08afb5_93ff8983.jpg", "/manus-storage/image_11_d08e05ee_df00668d.jpg"],
     "isFeatured": true,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -88,8 +88,8 @@ export const FEATURED_CASES: CaseItem[] = [
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_8a2eed42_2ab3778e.jpg",
-    "images": ["/manus-storage/image_1_8a2eed42_2ab3778e.jpg", "/manus-storage/image_2_778d5afe_db9bda57.jpg", "/manus-storage/image_3_288b6b79_ecd8b6ab.jpg", "/manus-storage/image_4_84324446_98b71500.jpg", "/manus-storage/image_5_987c74b7_f5a9bf13.jpg", "/manus-storage/image_6_68100a27_88ce5175.jpg", "/manus-storage/image_7_99ec6cfa_f62521a8.jpg"],
+    "image": "/manus-storage/image_1_8a2eed42_447cdb6f.jpg",
+    "images": ["/manus-storage/image_1_8a2eed42_447cdb6f.jpg", "/manus-storage/image_2_778d5afe_38e9b314.jpg", "/manus-storage/image_3_288b6b79_4f4af4e6.jpg", "/manus-storage/image_4_84324446_5ca95a2d.jpg", "/manus-storage/image_5_987c74b7_ff6bca8c.jpg", "/manus-storage/image_6_68100a27_0ab0c367.jpg", "/manus-storage/image_7_99ec6cfa_b2eed706.jpg"],
     "isFeatured": true,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -111,8 +111,8 @@ export const FEATURED_CASES: CaseItem[] = [
       "灯箱亮化",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_05fc0fed_510ab33c.jpg",
-    "images": ["/manus-storage/image_1_05fc0fed_510ab33c.jpg", "/manus-storage/image_2_e6772b10_5269a402.jpg", "/manus-storage/image_3_e3f5f442_3e674967.jpg", "/manus-storage/image_4_5e0a144a_b3729d80.jpg", "/manus-storage/image_5_41a17473_df04feae.jpg", "/manus-storage/image_6_40858f0b_7881f316.jpg", "/manus-storage/image_7_adf7f3ea_7595325b.jpg", "/manus-storage/image_8_a4957115_a2b30393.jpg"],
+    "image": "/manus-storage/image_1_05fc0fed_86a63eb3.jpg",
+    "images": ["/manus-storage/image_1_05fc0fed_86a63eb3.jpg", "/manus-storage/image_2_e6772b10_175d3299.jpg", "/manus-storage/image_3_e3f5f442_dc42e57e.jpg", "/manus-storage/image_4_5e0a144a_175dbb7a.jpg", "/manus-storage/image_5_41a17473_c2e07c67.jpg", "/manus-storage/image_6_40858f0b_70c04dad.jpg", "/manus-storage/image_7_adf7f3ea_6e8200ce.jpg", "/manus-storage/image_8_a4957115_6528b33a.jpg"],
     "isFeatured": true,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -134,8 +134,8 @@ export const FEATURED_CASES: CaseItem[] = [
       "灯箱亮化",
       "智能控制"
     ],
-    "image": "/manus-storage/image_1_e9b3d3d8_205af2cb.jpg",
-    "images": ["/manus-storage/image_1_e9b3d3d8_205af2cb.jpg", "/manus-storage/image_2_d1e0c6b2_04729102.jpg", "/manus-storage/image_3_231ef95c_cffaaee2.jpg", "/manus-storage/image_4_940c0405_49352692.jpg", "/manus-storage/image_5_5d7b839e_2b02af07.jpg", "/manus-storage/image_6_2c735c8c_118150a8.jpg", "/manus-storage/image_7_687825f6_735a5dc6.jpg", "/manus-storage/image_8_56d69d5f_949398aa.jpg", "/manus-storage/image_9_5f8331f5_c418c1ce.jpg", "/manus-storage/image_10_e4d8f434_215a59d7.jpg", "/manus-storage/image_11_4ae74665_ba212337.jpg", "/manus-storage/image_12_5acb4f03_157f30a2.jpg"],
+    "image": "/manus-storage/image_1_e9b3d3d8_f9d0ec3a.jpg",
+    "images": ["/manus-storage/image_1_e9b3d3d8_f9d0ec3a.jpg", "/manus-storage/image_2_d1e0c6b2_57c8aa10.jpg", "/manus-storage/image_3_231ef95c_3538f802.jpg", "/manus-storage/image_4_940c0405_3de94dba.jpg", "/manus-storage/image_5_5d7b839e_a9263f8c.jpg", "/manus-storage/image_6_2c735c8c_db7a083f.jpg", "/manus-storage/image_7_687825f6_5718b959.jpg", "/manus-storage/image_8_56d69d5f_296cd103.jpg", "/manus-storage/image_9_5f8331f5_8a9f4ac7.jpg", "/manus-storage/image_10_e4d8f434_aa770ea3.jpg", "/manus-storage/image_11_4ae74665_e4059cad.jpg", "/manus-storage/image_12_5acb4f03_eecb8105.jpg"],
     "isFeatured": true,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -160,8 +160,8 @@ export const FEATURED_CASES: CaseItem[] = [
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_907dfd92_ecf56a85.jpg",
-    "images": ["/manus-storage/image_1_907dfd92_ecf56a85.jpg", "/manus-storage/image_2_97a179fb_2b7f2c65.jpg", "/manus-storage/image_3_9b9b48e8_5bbfe917.jpg", "/manus-storage/image_4_74a4da42_bf39882b.jpg", "/manus-storage/image_5_8ea36568_5aad6981.jpg", "/manus-storage/image_6_d8ac73be_2c44be45.jpg", "/manus-storage/image_7_950e1792_01ddbb84.jpg", "/manus-storage/image_8_3fd5a0af_499ae52f.jpg", "/manus-storage/image_9_284d2146_986b495b.jpg", "/manus-storage/image_10_5fdfefcb_05a2988b.jpg"],
+    "image": "/manus-storage/image_1_907dfd92_45c56402.jpg",
+    "images": ["/manus-storage/image_1_907dfd92_45c56402.jpg", "/manus-storage/image_2_97a179fb_d120042a.jpg", "/manus-storage/image_3_9b9b48e8_8db4f49a.jpg", "/manus-storage/image_4_74a4da42_1d0a19c6.jpg", "/manus-storage/image_5_8ea36568_d43e2b3f.jpg", "/manus-storage/image_6_d8ac73be_beb92e78.jpg", "/manus-storage/image_7_950e1792_26b49f8b.jpg", "/manus-storage/image_8_3fd5a0af_edb6b717.jpg", "/manus-storage/image_9_284d2146_e6080df7.jpg", "/manus-storage/image_10_5fdfefcb_16a39dda.jpg"],
     "isFeatured": true,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -187,8 +187,8 @@ export const FEATURED_CASES: CaseItem[] = [
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_8325fd8b_177453d8.jpg",
-    "images": ["/manus-storage/image_1_8325fd8b_177453d8.jpg", "/manus-storage/image_2_f49c90b1_fde1269c.jpg", "/manus-storage/image_3_59ac6f8e_823d405f.jpg", "/manus-storage/image_4_2b7719b5_e93d3c98.jpg", "/manus-storage/image_5_b9215bf7_e88a5b34.jpg", "/manus-storage/image_6_17c8dbfa_df1514e4.jpg", "/manus-storage/image_7_f387e5ca_040809cd.jpg", "/manus-storage/image_8_51db0e03_bbf57d79.jpg", "/manus-storage/image_9_12efbfac_a959cdaa.jpg"],
+    "image": "/manus-storage/image_1_8325fd8b_29078ff5.jpg",
+    "images": ["/manus-storage/image_1_8325fd8b_29078ff5.jpg", "/manus-storage/image_2_f49c90b1_e9a07e17.jpg", "/manus-storage/image_3_59ac6f8e_567d34eb.jpg", "/manus-storage/image_4_2b7719b5_6d791b2f.jpg", "/manus-storage/image_5_b9215bf7_e366e534.jpg", "/manus-storage/image_6_17c8dbfa_2d6aefc4.jpg", "/manus-storage/image_7_f387e5ca_c2910feb.jpg", "/manus-storage/image_8_51db0e03_813cf2d8.jpg", "/manus-storage/image_9_12efbfac_8769ea29.jpg"],
     "isFeatured": true,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -213,8 +213,8 @@ export const FEATURED_CASES: CaseItem[] = [
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_47990e6d_1f1c2f1d.jpg",
-    "images": ["/manus-storage/image_1_47990e6d_1f1c2f1d.jpg", "/manus-storage/image_2_e6003c21_51aeb42c.jpg", "/manus-storage/image_3_04638f97_c463ecce.jpg", "/manus-storage/image_4_c3dbf130_25206862.jpg", "/manus-storage/image_5_5b2fd9ad_ccfe146b.jpg", "/manus-storage/image_6_389acd78_ae5d7b00.jpg", "/manus-storage/image_7_825b9bf4_559ac211.jpg", "/manus-storage/image_8_cbf94978_4435ecb5.jpg", "/manus-storage/image_9_3ec6bb96_d8722cca.jpg", "/manus-storage/image_10_6b13bd3b_dc1a9a44.jpg", "/manus-storage/image_11_22d7a0a0_23cbd3c9.jpg", "/manus-storage/image_12_6d698621_e580886e.jpg", "/manus-storage/image_13_b49ef327_d485225c.jpg", "/manus-storage/image_14_0b8f82d3_e4af5383.jpg"],
+    "image": "/manus-storage/image_1_47990e6d_d925fdc7.jpg",
+    "images": ["/manus-storage/image_1_47990e6d_d925fdc7.jpg", "/manus-storage/image_2_e6003c21_2ac3ff7b.jpg", "/manus-storage/image_3_04638f97_99dfc115.jpg", "/manus-storage/image_4_c3dbf130_474e9f48.jpg", "/manus-storage/image_5_5b2fd9ad_b43a11e1.jpg", "/manus-storage/image_6_389acd78_f440fe69.jpg", "/manus-storage/image_7_825b9bf4_3e4fdf12.jpg", "/manus-storage/image_8_cbf94978_fe001499.jpg", "/manus-storage/image_9_3ec6bb96_018dfc75.jpg", "/manus-storage/image_10_6b13bd3b_93d087e4.jpg", "/manus-storage/image_11_22d7a0a0_d8f2534d.jpg", "/manus-storage/image_12_6d698621_d71c480c.jpg", "/manus-storage/image_13_b49ef327_1c9a018b.jpg", "/manus-storage/image_14_0b8f82d3_92b0e73e.jpg"],
     "isFeatured": true,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -239,8 +239,8 @@ export const FEATURED_CASES: CaseItem[] = [
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_1de8a5f1_3e8f928a.jpg",
-    "images": ["/manus-storage/image_1_1de8a5f1_3e8f928a.jpg", "/manus-storage/image_2_019df9c0_92bf7bb4.jpg", "/manus-storage/image_3_e62005db_7eb784c5.jpg", "/manus-storage/image_4_2c9be866_b98c0142.jpg", "/manus-storage/image_5_a636c418_eb680743.jpg", "/manus-storage/image_6_ca226b3d_2feb0dbc.jpg", "/manus-storage/image_7_49ef498d_855d78b1.jpg", "/manus-storage/image_8_f8b1f63a_33270d83.jpg"],
+    "image": "/manus-storage/image_1_1de8a5f1_a8d76e8e.jpg",
+    "images": ["/manus-storage/image_1_1de8a5f1_a8d76e8e.jpg", "/manus-storage/image_2_019df9c0_ce917f77.jpg", "/manus-storage/image_3_e62005db_71581d9b.jpg", "/manus-storage/image_4_2c9be866_6118d2c2.jpg", "/manus-storage/image_5_a636c418_cb4b692d.jpg", "/manus-storage/image_6_ca226b3d_d258f22d.jpg", "/manus-storage/image_7_49ef498d_c59aa2f7.jpg", "/manus-storage/image_8_f8b1f63a_86575e36.jpg"],
     "isFeatured": true,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -270,8 +270,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_8614dd42_9ec6ca71.jpg",
-    "images": ["/manus-storage/image_1_8614dd42_9ec6ca71.jpg", "/manus-storage/image_2_7873f757_94fc19fa.jpg", "/manus-storage/image_3_4843648c_694c0af8.jpg", "/manus-storage/image_4_739c78c5_0a76a13f.jpg", "/manus-storage/image_5_97b93d7f_7e22f828.jpg"],
+    "image": "/manus-storage/image_1_8614dd42_f2e28709.jpg",
+    "images": ["/manus-storage/image_1_8614dd42_f2e28709.jpg", "/manus-storage/image_2_7873f757_7ee49c54.jpg", "/manus-storage/image_3_4843648c_17816dde.jpg", "/manus-storage/image_4_739c78c5_e02e77ec.jpg", "/manus-storage/image_5_97b93d7f_56a5a8ce.jpg"],
     "isFeatured": true,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -296,8 +296,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_041040a3_43d2e835.jpg",
-    "images": ["/manus-storage/image_1_041040a3_43d2e835.jpg", "/manus-storage/image_2_728d9c17_9f7681e9.jpg", "/manus-storage/image_3_fcf7c088_1df7958e.jpg", "/manus-storage/image_4_c812069e_cf4ad3fb.jpg", "/manus-storage/image_5_4c2ac6cf_f115c881.jpg", "/manus-storage/image_6_e66d12ed_7f8083ee.jpg", "/manus-storage/image_7_0a79e26f_fc9e44a3.jpg", "/manus-storage/image_8_47820422_350ec64e.jpg", "/manus-storage/image_9_5775c86d_caf7022f.jpg", "/manus-storage/image_10_2e08afb5_e8aeee55.jpg", "/manus-storage/image_11_d08e05ee_45a86a7b.jpg"],
+    "image": "/manus-storage/image_1_041040a3_8b72d8ba.jpg",
+    "images": ["/manus-storage/image_1_041040a3_8b72d8ba.jpg", "/manus-storage/image_2_728d9c17_2d0712db.jpg", "/manus-storage/image_3_fcf7c088_47d341db.jpg", "/manus-storage/image_4_c812069e_e583fc6a.jpg", "/manus-storage/image_5_4c2ac6cf_94ebe675.jpg", "/manus-storage/image_6_e66d12ed_9c5b09ac.jpg", "/manus-storage/image_7_0a79e26f_671466e4.jpg", "/manus-storage/image_8_47820422_b551656f.jpg", "/manus-storage/image_9_5775c86d_2e45b0e3.jpg", "/manus-storage/image_10_2e08afb5_93ff8983.jpg", "/manus-storage/image_11_d08e05ee_df00668d.jpg"],
     "isFeatured": true,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -322,8 +322,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_8a2eed42_2ab3778e.jpg",
-    "images": ["/manus-storage/image_1_8a2eed42_2ab3778e.jpg", "/manus-storage/image_2_778d5afe_db9bda57.jpg", "/manus-storage/image_3_288b6b79_ecd8b6ab.jpg", "/manus-storage/image_4_84324446_98b71500.jpg", "/manus-storage/image_5_987c74b7_f5a9bf13.jpg", "/manus-storage/image_6_68100a27_88ce5175.jpg", "/manus-storage/image_7_99ec6cfa_f62521a8.jpg"],
+    "image": "/manus-storage/image_1_8a2eed42_447cdb6f.jpg",
+    "images": ["/manus-storage/image_1_8a2eed42_447cdb6f.jpg", "/manus-storage/image_2_778d5afe_38e9b314.jpg", "/manus-storage/image_3_288b6b79_4f4af4e6.jpg", "/manus-storage/image_4_84324446_5ca95a2d.jpg", "/manus-storage/image_5_987c74b7_ff6bca8c.jpg", "/manus-storage/image_6_68100a27_0ab0c367.jpg", "/manus-storage/image_7_99ec6cfa_b2eed706.jpg"],
     "isFeatured": true,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -346,8 +346,8 @@ export const generateAllCases = (): CaseItem[] => {
       "金属结构",
       "灯箱亮化"
     ],
-    "image": "/manus-storage/image_1_702fa1d7_fa90cfe3.jpg",
-    "images": ["/manus-storage/image_1_702fa1d7_fa90cfe3.jpg", "/manus-storage/image_2_30769283_ab36eb95.jpg", "/manus-storage/image_3_bfc9291b_e97d30ca.jpg", "/manus-storage/image_4_52cb6f35_2fbd8fdd.jpg"],
+    "image": "/manus-storage/image_1_702fa1d7_0f6b5084.jpg",
+    "images": ["/manus-storage/image_1_702fa1d7_0f6b5084.jpg", "/manus-storage/image_2_30769283_de58b1fc.jpg", "/manus-storage/image_3_bfc9291b_8ce7108b.jpg", "/manus-storage/image_4_52cb6f35_b55a5a85.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -370,8 +370,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "金属结构"
     ],
-    "image": "/manus-storage/image_1_b2c72c02_43fd34d3.jpg",
-    "images": ["/manus-storage/image_1_b2c72c02_43fd34d3.jpg", "/manus-storage/image_2_3187b326_d3f7c81a.jpg", "/manus-storage/image_3_a8fdf73c_9432ecdd.jpg", "/manus-storage/image_4_1a6e3cc2_ef92a5ba.jpg", "/manus-storage/image_5_4ac6b785_b45cc654.jpg", "/manus-storage/image_6_a85a9ccd_c5c02449.jpg", "/manus-storage/image_7_85d842ad_da25267a.jpg"],
+    "image": "/manus-storage/image_1_b2c72c02_8c93a42f.jpg",
+    "images": ["/manus-storage/image_1_b2c72c02_8c93a42f.jpg", "/manus-storage/image_2_3187b326_3ea69616.jpg", "/manus-storage/image_3_a8fdf73c_fb3a1c1a.jpg", "/manus-storage/image_4_1a6e3cc2_0b144ab0.jpg", "/manus-storage/image_5_4ac6b785_84ba1463.jpg", "/manus-storage/image_6_a85a9ccd_6da522a9.jpg", "/manus-storage/image_7_85d842ad_a5c08065.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -393,8 +393,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_caf45d29_e7d1f979.jpg",
-    "images": ["/manus-storage/image_1_caf45d29_e7d1f979.jpg", "/manus-storage/image_2_9230de13_fec78253.jpg", "/manus-storage/image_3_0046f361_756e2f28.jpg", "/manus-storage/image_4_354ecbb5_d76a0dc4.jpg", "/manus-storage/image_5_b90f7792_aa9e1004.jpg", "/manus-storage/image_6_dee447cb_17170dd9.jpg", "/manus-storage/image_7_e2497e66_2bf18a37.jpg"],
+    "image": "/manus-storage/image_1_caf45d29_98f71fc0.jpg",
+    "images": ["/manus-storage/image_1_caf45d29_98f71fc0.jpg", "/manus-storage/image_2_9230de13_b7fd31ba.jpg", "/manus-storage/image_3_0046f361_1621857c.jpg", "/manus-storage/image_4_354ecbb5_030976c8.jpg", "/manus-storage/image_5_b90f7792_4d0bdea8.jpg", "/manus-storage/image_6_dee447cb_cc2f2fae.jpg", "/manus-storage/image_7_e2497e66_144db8b6.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -416,8 +416,8 @@ export const generateAllCases = (): CaseItem[] => {
       "智能控制",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_8236583c_48372030.jpg",
-    "images": ["/manus-storage/image_1_8236583c_48372030.jpg", "/manus-storage/image_2_fcbdb3dc_a24ac483.jpg", "/manus-storage/image_3_389e887c_fbe8af08.jpg", "/manus-storage/image_4_6eddb65c_7f5fcb47.jpg", "/manus-storage/image_5_1b1b5424_34d27c9f.jpg", "/manus-storage/image_6_74b0fcae_df2301f0.jpg"],
+    "image": "/manus-storage/image_1_8236583c_43701f7f.jpg",
+    "images": ["/manus-storage/image_1_8236583c_43701f7f.jpg", "/manus-storage/image_2_fcbdb3dc_be62ccb2.jpg", "/manus-storage/image_3_389e887c_1498751b.jpg", "/manus-storage/image_4_6eddb65c_349cd2ca.jpg", "/manus-storage/image_5_1b1b5424_7da0ea4f.jpg", "/manus-storage/image_6_74b0fcae_b543ca2c.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -439,8 +439,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "灯箱亮化"
     ],
-    "image": "/manus-storage/image_1_24aa063c_bf5c0881.jpg",
-    "images": ["/manus-storage/image_1_24aa063c_bf5c0881.jpg", "/manus-storage/image_2_05ca23e2_1e31db3b.jpg", "/manus-storage/image_3_ef3c45eb_0d9fc921.jpg", "/manus-storage/image_4_60f382ad_034aeae1.jpg", "/manus-storage/image_5_1aa5b995_0ec87986.jpg", "/manus-storage/image_6_dfa0ea73_67460ece.jpg"],
+    "image": "/manus-storage/image_1_24aa063c_d92acad3.jpg",
+    "images": ["/manus-storage/image_1_24aa063c_d92acad3.jpg", "/manus-storage/image_2_05ca23e2_e359a8bc.jpg", "/manus-storage/image_3_ef3c45eb_23b5ec89.jpg", "/manus-storage/image_4_60f382ad_e3f1afe0.jpg", "/manus-storage/image_5_1aa5b995_d0d0e3fd.jpg", "/manus-storage/image_6_dfa0ea73_80283634.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -463,8 +463,8 @@ export const generateAllCases = (): CaseItem[] => {
       "灯箱亮化",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_75b2ba39_e66d4d4b.jpg",
-    "images": ["/manus-storage/image_1_75b2ba39_e66d4d4b.jpg", "/manus-storage/image_2_f4c9b919_808bbb95.jpg", "/manus-storage/image_3_d64ce7fc_c6aef765.jpg", "/manus-storage/image_4_23377185_d612bb58.jpg", "/manus-storage/image_5_65345940_2113dfce.jpg", "/manus-storage/image_6_4a1b1dd4_271e228a.jpg"],
+    "image": "/manus-storage/image_1_75b2ba39_f1d9e61c.jpg",
+    "images": ["/manus-storage/image_1_75b2ba39_f1d9e61c.jpg", "/manus-storage/image_2_f4c9b919_6254f3f2.jpg", "/manus-storage/image_3_d64ce7fc_8cfe9311.jpg", "/manus-storage/image_4_23377185_6311ad9c.jpg", "/manus-storage/image_5_65345940_d4a0f1ea.jpg", "/manus-storage/image_6_4a1b1dd4_48b734c2.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -487,8 +487,8 @@ export const generateAllCases = (): CaseItem[] => {
       "灯箱亮化",
       "智能控制"
     ],
-    "image": "/manus-storage/image_1_76837136_e560addc.jpg",
-    "images": ["/manus-storage/image_1_76837136_e560addc.jpg", "/manus-storage/image_2_07f6d702_6d7a517f.jpg", "/manus-storage/image_3_1b9f42fc_b5a9cfc1.jpg", "/manus-storage/image_4_ec8d250a_d79c8160.jpg", "/manus-storage/image_5_50cd34db_49abf30b.jpg", "/manus-storage/image_6_dd6c96e5_5a02cee8.jpg"],
+    "image": "/manus-storage/image_1_76837136_abc5472c.jpg",
+    "images": ["/manus-storage/image_1_76837136_abc5472c.jpg", "/manus-storage/image_2_07f6d702_993f90ec.jpg", "/manus-storage/image_3_1b9f42fc_89f4c5ba.jpg", "/manus-storage/image_4_ec8d250a_0f048336.jpg", "/manus-storage/image_5_50cd34db_2078e8a2.jpg", "/manus-storage/image_6_dd6c96e5_c6488ab9.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -510,8 +510,8 @@ export const generateAllCases = (): CaseItem[] => {
       "精细工艺",
       "金属结构"
     ],
-    "image": "/manus-storage/image_1_daa469be_89197f68.jpg",
-    "images": ["/manus-storage/image_1_daa469be_89197f68.jpg", "/manus-storage/image_2_b60d97d7_9c099bc9.jpg", "/manus-storage/image_3_81c00391_ddb23a8f.jpg", "/manus-storage/image_4_32c015a2_d1e24c3a.jpg", "/manus-storage/image_5_821be1ff_9890af7f.jpg"],
+    "image": "/manus-storage/image_1_daa469be_e55fe637.jpg",
+    "images": ["/manus-storage/image_1_daa469be_e55fe637.jpg", "/manus-storage/image_2_b60d97d7_0b774767.jpg", "/manus-storage/image_3_81c00391_07d03201.jpg", "/manus-storage/image_4_32c015a2_718c806a.jpg", "/manus-storage/image_5_821be1ff_26a781e0.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -533,8 +533,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "智能控制"
     ],
-    "image": "/manus-storage/image_1_8a49e82c_3bbef3f1.jpg",
-    "images": ["/manus-storage/image_1_8a49e82c_3bbef3f1.jpg", "/manus-storage/image_2_8086752b_ef61e701.jpg", "/manus-storage/image_3_b3d938dd_44036601.jpg", "/manus-storage/image_4_f6f019ed_90ca4b2b.jpg", "/manus-storage/image_5_ee3fda53_3e67cf9d.jpg"],
+    "image": "/manus-storage/image_1_8a49e82c_4a397df9.jpg",
+    "images": ["/manus-storage/image_1_8a49e82c_4a397df9.jpg", "/manus-storage/image_2_8086752b_902942fb.jpg", "/manus-storage/image_3_b3d938dd_a95e86d0.jpg", "/manus-storage/image_4_f6f019ed_c34893d5.jpg", "/manus-storage/image_5_ee3fda53_71add8a9.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -556,8 +556,8 @@ export const generateAllCases = (): CaseItem[] => {
       "金属结构",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_e85b166a_f42421a5.jpg",
-    "images": ["/manus-storage/image_1_e85b166a_f42421a5.jpg", "/manus-storage/image_2_62f48e66_8c01c310.jpg", "/manus-storage/image_3_2733f165_71e22ffe.jpg", "/manus-storage/image_4_92fd55ee_b6be0f1a.jpg", "/manus-storage/image_5_e204ec73_4b798dd6.jpg", "/manus-storage/image_6_0b5ca2a2_8ac75d26.jpg", "/manus-storage/image_7_2c40a6e0_ac80cbe3.jpg"],
+    "image": "/manus-storage/image_1_e85b166a_0aa60714.jpg",
+    "images": ["/manus-storage/image_1_e85b166a_0aa60714.jpg", "/manus-storage/image_2_62f48e66_b64fd1c0.jpg", "/manus-storage/image_3_2733f165_a0b7d34b.jpg", "/manus-storage/image_4_92fd55ee_617e8da9.jpg", "/manus-storage/image_5_e204ec73_ffb05f54.jpg", "/manus-storage/image_6_0b5ca2a2_31df1403.jpg", "/manus-storage/image_7_2c40a6e0_643b6a23.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -579,8 +579,8 @@ export const generateAllCases = (): CaseItem[] => {
       "精细工艺",
       "灯箱亮化"
     ],
-    "image": "/manus-storage/image_1_a96322a7_f91620ae.jpg",
-    "images": ["/manus-storage/image_1_a96322a7_f91620ae.jpg", "/manus-storage/image_2_ae01e9e9_c29a101d.jpg", "/manus-storage/image_3_6c1861b1_7834d01b.jpg", "/manus-storage/image_4_9d9c1fd7_9505ee60.jpg"],
+    "image": "/manus-storage/image_1_a96322a7_f1562574.jpg",
+    "images": ["/manus-storage/image_1_a96322a7_f1562574.jpg", "/manus-storage/image_2_ae01e9e9_8748065b.jpg", "/manus-storage/image_3_6c1861b1_caa1320e.jpg", "/manus-storage/image_4_9d9c1fd7_e9b32911.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -602,8 +602,8 @@ export const generateAllCases = (): CaseItem[] => {
       "精细工艺",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_627cb3d6_4cb049ca.jpg",
-    "images": ["/manus-storage/image_1_627cb3d6_4cb049ca.jpg", "/manus-storage/image_2_a9d99804_05434cc5.jpg", "/manus-storage/image_3_6f9cfbf7_a48f50d7.jpg", "/manus-storage/image_4_5a5a1f68_45b1954f.jpg"],
+    "image": "/manus-storage/image_1_627cb3d6_39e0aa5d.jpg",
+    "images": ["/manus-storage/image_1_627cb3d6_39e0aa5d.jpg", "/manus-storage/image_2_a9d99804_e18e531a.jpg", "/manus-storage/image_3_6f9cfbf7_1d7217db.jpg", "/manus-storage/image_4_5a5a1f68_d67ae879.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -626,8 +626,8 @@ export const generateAllCases = (): CaseItem[] => {
       "智能控制",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_aecf3028_1760280c.jpg",
-    "images": ["/manus-storage/image_1_aecf3028_1760280c.jpg", "/manus-storage/image_2_9e4d91f5_762dfeef.jpg", "/manus-storage/image_3_14aea9d3_15ecfb01.jpg", "/manus-storage/image_4_b9a5b44d_e1cedc55.jpg"],
+    "image": "/manus-storage/image_1_aecf3028_895793f3.jpg",
+    "images": ["/manus-storage/image_1_aecf3028_895793f3.jpg", "/manus-storage/image_2_9e4d91f5_d1360189.jpg", "/manus-storage/image_3_14aea9d3_33b788b1.jpg", "/manus-storage/image_4_b9a5b44d_ee69a4a0.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -650,8 +650,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_e1e614ca_c2ac8bf0.jpg",
-    "images": ["/manus-storage/image_1_e1e614ca_c2ac8bf0.jpg", "/manus-storage/image_2_f96ec5a0_401ae0c9.jpg", "/manus-storage/image_3_8aeb1985_b2867f30.jpg", "/manus-storage/image_4_8c21f2d7_97877c8a.jpg", "/manus-storage/image_5_8b55bcbd_97904f29.jpg"],
+    "image": "/manus-storage/image_1_e1e614ca_08de9b73.jpg",
+    "images": ["/manus-storage/image_1_e1e614ca_08de9b73.jpg", "/manus-storage/image_2_f96ec5a0_df347c97.jpg", "/manus-storage/image_3_8aeb1985_72d1b8d8.jpg", "/manus-storage/image_4_8c21f2d7_7475f42e.jpg", "/manus-storage/image_5_8b55bcbd_a09d1e97.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -673,8 +673,8 @@ export const generateAllCases = (): CaseItem[] => {
       "智能控制",
       "灯箱亮化"
     ],
-    "image": "/manus-storage/image_1_7e734d2a_deddf647.jpg",
-    "images": ["/manus-storage/image_1_7e734d2a_deddf647.jpg", "/manus-storage/image_2_180391a2_9f589f69.jpg", "/manus-storage/image_3_2817baa3_41f1b2fc.jpg", "/manus-storage/image_4_4be6f750_a8e2e17a.jpg"],
+    "image": "/manus-storage/image_1_7e734d2a_e289d4fa.jpg",
+    "images": ["/manus-storage/image_1_7e734d2a_e289d4fa.jpg", "/manus-storage/image_2_180391a2_6dccd835.jpg", "/manus-storage/image_3_2817baa3_6a03aeca.jpg", "/manus-storage/image_4_4be6f750_45835d25.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -697,8 +697,8 @@ export const generateAllCases = (): CaseItem[] => {
       "智能控制",
       "金属结构"
     ],
-    "image": "/manus-storage/image_1_c9d015d5_bcde9a0f.jpg",
-    "images": ["/manus-storage/image_1_c9d015d5_bcde9a0f.jpg", "/manus-storage/image_2_86cd57c6_54c204c5.jpg", "/manus-storage/image_3_073ed05f_6efa59c9.jpg", "/manus-storage/image_4_d1fd3072_ddd762e4.jpg", "/manus-storage/image_5_2efb69d4_c0c4254a.jpg"],
+    "image": "/manus-storage/image_1_c9d015d5_416a5cff.jpg",
+    "images": ["/manus-storage/image_1_c9d015d5_416a5cff.jpg", "/manus-storage/image_2_86cd57c6_49f02373.jpg", "/manus-storage/image_3_073ed05f_72c245d5.jpg", "/manus-storage/image_4_d1fd3072_673b6b39.jpg", "/manus-storage/image_5_2efb69d4_d38c0f8d.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -721,8 +721,8 @@ export const generateAllCases = (): CaseItem[] => {
       "精细工艺",
       "金属结构"
     ],
-    "image": "/manus-storage/image_1_bc5e7962_40f8161e.jpg",
-    "images": ["/manus-storage/image_1_bc5e7962_40f8161e.jpg", "/manus-storage/image_2_92404f1a_182e04bc.jpg", "/manus-storage/image_3_bb854851_3ecf4ea6.jpg", "/manus-storage/image_4_42be0f11_bd5b5ccb.jpg", "/manus-storage/image_5_5022a3f6_6d2bbd04.jpg", "/manus-storage/image_6_1511819b_83738d5f.jpg"],
+    "image": "/manus-storage/image_1_bc5e7962_4363548e.jpg",
+    "images": ["/manus-storage/image_1_bc5e7962_4363548e.jpg", "/manus-storage/image_2_92404f1a_dbaaf2ae.jpg", "/manus-storage/image_3_bb854851_b68bce1d.jpg", "/manus-storage/image_4_42be0f11_8e2d8245.jpg", "/manus-storage/image_5_5022a3f6_c1d3aac1.jpg", "/manus-storage/image_6_1511819b_95463ef3.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -744,8 +744,8 @@ export const generateAllCases = (): CaseItem[] => {
       "智能控制",
       "灯箱亮化"
     ],
-    "image": "/manus-storage/image_1_9039fc8f_54cff66a.jpg",
-    "images": ["/manus-storage/image_1_9039fc8f_54cff66a.jpg", "/manus-storage/image_2_d82cfdb7_30280684.jpg", "/manus-storage/image_3_f307cda0_bb177269.jpg", "/manus-storage/image_4_e2834fc8_1f828aaa.jpg", "/manus-storage/image_5_acface3e_b8c6e2e1.jpg", "/manus-storage/image_6_a2329844_cbaea7c9.jpg"],
+    "image": "/manus-storage/image_1_9039fc8f_5bc5ddec.jpg",
+    "images": ["/manus-storage/image_1_9039fc8f_5bc5ddec.jpg", "/manus-storage/image_2_d82cfdb7_0c9c2198.jpg", "/manus-storage/image_3_f307cda0_2acbe440.jpg", "/manus-storage/image_4_e2834fc8_a1ba8d1c.jpg", "/manus-storage/image_5_acface3e_93de63ba.jpg", "/manus-storage/image_6_a2329844_2a825349.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -767,8 +767,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "灯箱亮化"
     ],
-    "image": "/manus-storage/image_1_f3166fcf_dabaa228.jpg",
-    "images": ["/manus-storage/image_1_f3166fcf_dabaa228.jpg", "/manus-storage/image_2_74bed294_3928c299.jpg", "/manus-storage/image_3_ce946d13_45f3f42b.jpg", "/manus-storage/image_4_ccb6627d_c5f95574.jpg", "/manus-storage/image_5_7ee837b4_14373fa7.jpg", "/manus-storage/image_6_3f926cec_6303e861.jpg", "/manus-storage/image_7_c3a51664_3a5c3331.jpg", "/manus-storage/image_8_022e3400_3150432f.jpg", "/manus-storage/image_9_1b25bb7e_fd7b5f3a.jpg", "/manus-storage/image_10_d841871a_73098e30.jpg", "/manus-storage/image_11_7f4df560_ed9cc0c6.jpg", "/manus-storage/image_12_1fbcfdca_83507b88.jpg", "/manus-storage/image_13_93fc9f6a_48b21355.jpg", "/manus-storage/image_14_f415eba5_c779e40e.jpg", "/manus-storage/image_15_2a0c995f_b7bb9d63.jpg", "/manus-storage/image_16_0a20dacb_4b99af50.jpg", "/manus-storage/image_17_566575c5_9ebe014d.jpg", "/manus-storage/image_18_67dc8468_802288d8.jpg", "/manus-storage/image_19_d6300f29_6e14f206.jpg", "/manus-storage/image_20_2016485a_c3edc743.jpg", "/manus-storage/image_21_98888058_f0b0c06e.jpg", "/manus-storage/image_22_403047fa_23e1b3e9.jpg", "/manus-storage/image_23_a74cd927_82989315.jpg", "/manus-storage/image_24_ef36e991_9dfc3443.jpg", "/manus-storage/image_25_3b59d11b_d19bc83d.jpg", "/manus-storage/image_26_bf69a526_319aaf7f.jpg", "/manus-storage/image_27_add6545d_32344a46.jpg", "/manus-storage/image_28_b056ad94_798a015e.jpg", "/manus-storage/image_29_81510689_fa8c0228.jpg", "/manus-storage/image_30_a87673e4_0e31fbf3.jpg", "/manus-storage/image_31_054cfd76_3efdc989.jpg", "/manus-storage/image_32_14af702f_ca707a7a.jpg", "/manus-storage/image_33_76541046_bdf3511d.jpg", "/manus-storage/image_34_e8a7c7a5_a4f3a5be.jpg"],
+    "image": "/manus-storage/image_1_f3166fcf_57fb8fb2.jpg",
+    "images": ["/manus-storage/image_1_f3166fcf_57fb8fb2.jpg", "/manus-storage/image_2_74bed294_d8058a67.jpg", "/manus-storage/image_3_ce946d13_da0fdce6.jpg", "/manus-storage/image_4_ccb6627d_8b569d3a.jpg", "/manus-storage/image_5_7ee837b4_a64b6a07.jpg", "/manus-storage/image_6_3f926cec_4e291fdd.jpg", "/manus-storage/image_7_c3a51664_d7bee920.jpg", "/manus-storage/image_8_022e3400_57c79977.jpg", "/manus-storage/image_9_1b25bb7e_2342b955.jpg", "/manus-storage/image_10_d841871a_8f7404f9.jpg", "/manus-storage/image_11_7f4df560_903028c8.jpg", "/manus-storage/image_12_1fbcfdca_c3da2406.jpg", "/manus-storage/image_13_93fc9f6a_14b83458.jpg", "/manus-storage/image_14_f415eba5_15482dc9.jpg", "/manus-storage/image_15_2a0c995f_cc8669de.jpg", "/manus-storage/image_16_0a20dacb_78e22e18.jpg", "/manus-storage/image_17_566575c5_26ad3340.jpg", "/manus-storage/image_18_67dc8468_df52fb86.jpg", "/manus-storage/image_19_d6300f29_5d7d161e.jpg", "/manus-storage/image_20_2016485a_e651c4d7.jpg", "/manus-storage/image_21_98888058_26d1433a.jpg", "/manus-storage/image_22_403047fa_2781a0ad.jpg", "/manus-storage/image_23_a74cd927_aa945d0f.jpg", "/manus-storage/image_24_ef36e991_fafb3316.jpg", "/manus-storage/image_25_3b59d11b_e0af3020.jpg", "/manus-storage/image_26_bf69a526_e6309f4e.jpg", "/manus-storage/image_27_add6545d_cf43123d.jpg", "/manus-storage/image_28_b056ad94_b2005197.jpg", "/manus-storage/image_29_81510689_7863d824.jpg", "/manus-storage/image_30_a87673e4_9e1a257e.jpg", "/manus-storage/image_31_054cfd76_1ca090e4.jpg", "/manus-storage/image_32_14af702f_e9d9aa4c.jpg", "/manus-storage/image_33_76541046_974303e2.jpg", "/manus-storage/image_34_e8a7c7a5_13b9958c.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -791,8 +791,8 @@ export const generateAllCases = (): CaseItem[] => {
       "精细工艺",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_de78b6cd_eef92de1.jpg",
-    "images": ["/manus-storage/image_1_de78b6cd_eef92de1.jpg", "/manus-storage/image_2_aaeac28c_2547aeab.jpg", "/manus-storage/image_3_9d5aeaa0_5541a26d.jpg", "/manus-storage/image_4_dce6bb39_db60903a.jpg", "/manus-storage/image_5_be131354_d7d96170.jpg", "/manus-storage/image_6_cc161231_b5ea1938.jpg", "/manus-storage/image_7_c75720ec_8b7983f6.jpg", "/manus-storage/image_8_8c3aea08_32a26553.jpg", "/manus-storage/image_9_85c352fc_d161d360.jpg", "/manus-storage/image_10_e11079d4_becf2c17.jpg"],
+    "image": "/manus-storage/image_1_de78b6cd_463b0109.jpg",
+    "images": ["/manus-storage/image_1_de78b6cd_463b0109.jpg", "/manus-storage/image_2_aaeac28c_eb371711.jpg", "/manus-storage/image_3_9d5aeaa0_c73854a2.jpg", "/manus-storage/image_4_dce6bb39_8092353d.jpg", "/manus-storage/image_5_be131354_a935f082.jpg", "/manus-storage/image_6_cc161231_55123b5d.jpg", "/manus-storage/image_7_c75720ec_5ae3fc2f.jpg", "/manus-storage/image_8_8c3aea08_0e2a20ae.jpg", "/manus-storage/image_9_85c352fc_140b95e4.jpg", "/manus-storage/image_10_e11079d4_7f9ed9c2.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -815,8 +815,8 @@ export const generateAllCases = (): CaseItem[] => {
       "灯箱亮化",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_d011f14d_4c35c5e4.jpg",
-    "images": ["/manus-storage/image_1_d011f14d_4c35c5e4.jpg", "/manus-storage/image_2_3a0ddee6_a13c7efd.jpg", "/manus-storage/image_3_fa728804_9d5c1674.jpg", "/manus-storage/image_4_83728074_91554c96.jpg", "/manus-storage/image_5_73c19bee_1f7ca4e1.jpg", "/manus-storage/image_6_526c3fc1_6d337cf7.jpg", "/manus-storage/image_7_19987799_5a47adf4.jpg", "/manus-storage/image_8_ec2cf354_b0461faf.jpg", "/manus-storage/image_9_ad8c84e4_8c170515.jpg", "/manus-storage/image_10_71de710b_c98abee7.jpg"],
+    "image": "/manus-storage/image_1_d011f14d_be786d40.jpg",
+    "images": ["/manus-storage/image_1_d011f14d_be786d40.jpg", "/manus-storage/image_2_3a0ddee6_2be535a3.jpg", "/manus-storage/image_3_fa728804_21bfcb20.jpg", "/manus-storage/image_4_83728074_8f5c45e7.jpg", "/manus-storage/image_5_73c19bee_1dd34f67.jpg", "/manus-storage/image_6_526c3fc1_a5b0b44d.jpg", "/manus-storage/image_7_19987799_dee0ff7c.jpg", "/manus-storage/image_8_ec2cf354_17931bd6.jpg", "/manus-storage/image_9_ad8c84e4_f436c12c.jpg", "/manus-storage/image_10_71de710b_ecaaf309.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -840,8 +840,8 @@ export const generateAllCases = (): CaseItem[] => {
       "智能控制",
       "灯箱亮化"
     ],
-    "image": "/manus-storage/image_1_484afe32_f58d9262.jpg",
-    "images": ["/manus-storage/image_1_484afe32_f58d9262.jpg", "/manus-storage/image_2_444572a8_8491d3a1.jpg", "/manus-storage/image_3_24a0f8f0_895443b2.jpg", "/manus-storage/image_4_266bc225_d60c4673.jpg", "/manus-storage/image_5_cfb4dc22_72a2c47a.jpg", "/manus-storage/image_6_53bcc6f4_ff19e3a0.jpg", "/manus-storage/image_7_d59a837c_4e26a948.jpg", "/manus-storage/image_8_5b51bebb_c4ea6024.jpg"],
+    "image": "/manus-storage/image_1_484afe32_a80e8bbb.jpg",
+    "images": ["/manus-storage/image_1_484afe32_a80e8bbb.jpg", "/manus-storage/image_2_444572a8_e2c784b3.jpg", "/manus-storage/image_3_24a0f8f0_00d04841.jpg", "/manus-storage/image_4_266bc225_687917f9.jpg", "/manus-storage/image_5_cfb4dc22_73a1358c.jpg", "/manus-storage/image_6_53bcc6f4_c3459223.jpg", "/manus-storage/image_7_d59a837c_b30d68c3.jpg", "/manus-storage/image_8_5b51bebb_788893e5.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -863,8 +863,8 @@ export const generateAllCases = (): CaseItem[] => {
       "精细工艺",
       "金属结构"
     ],
-    "image": "/manus-storage/image_1_45b8b5db_4e2d90e3.jpg",
-    "images": ["/manus-storage/image_1_45b8b5db_4e2d90e3.jpg", "/manus-storage/image_2_b76eb7b4_a5b8cfe3.jpg", "/manus-storage/image_3_5c88c730_58f30cb1.jpg", "/manus-storage/image_4_b360a1eb_3d79f16f.jpg", "/manus-storage/image_5_de554411_ab1798f8.jpg", "/manus-storage/image_6_e659551d_78d64e5e.jpg", "/manus-storage/image_7_d3695412_0a4dbf52.jpg", "/manus-storage/image_8_096ac9f9_78f6c3a2.jpg", "/manus-storage/image_9_1c1b9da3_8e2a1279.jpg", "/manus-storage/image_10_911c4a58_98911d1f.jpg", "/manus-storage/image_11_aa5fd08e_b732aae6.jpg", "/manus-storage/image_12_88cb17b4_3b1ce41f.jpg", "/manus-storage/image_13_7d30d333_735d6e5b.jpg", "/manus-storage/image_14_1f391e26_2e8a3735.jpg", "/manus-storage/image_15_b27e0584_50cbd5fe.jpg", "/manus-storage/image_16_41fe08a1_53aff514.jpg", "/manus-storage/image_17_f07b9cb6_a315cc0d.jpg", "/manus-storage/image_18_46ec42aa_1b053039.jpg", "/manus-storage/image_19_32fc44b4_005ec31c.jpg", "/manus-storage/image_20_9122157f_fc25c932.jpg", "/manus-storage/image_21_4ddb4fb5_4b5dd7d2.jpg", "/manus-storage/image_22_b561fdcc_dd0388d0.jpg", "/manus-storage/image_23_e23f3d51_a554b1df.jpg", "/manus-storage/image_24_5744c051_1ac938d6.jpg"],
+    "image": "/manus-storage/image_1_45b8b5db_31f85488.jpg",
+    "images": ["/manus-storage/image_1_45b8b5db_31f85488.jpg", "/manus-storage/image_2_b76eb7b4_b3a26c52.jpg", "/manus-storage/image_3_5c88c730_0edeb0cf.jpg", "/manus-storage/image_4_b360a1eb_3f9671a3.jpg", "/manus-storage/image_5_de554411_eac69523.jpg", "/manus-storage/image_6_e659551d_98f99c13.jpg", "/manus-storage/image_7_d3695412_3ab6c56f.jpg", "/manus-storage/image_8_096ac9f9_787027e7.jpg", "/manus-storage/image_9_1c1b9da3_0607ea7e.jpg", "/manus-storage/image_10_911c4a58_a5e91de8.jpg", "/manus-storage/image_11_aa5fd08e_3bdd1345.jpg", "/manus-storage/image_12_88cb17b4_1ae38f8a.jpg", "/manus-storage/image_13_7d30d333_74934a80.jpg", "/manus-storage/image_14_1f391e26_612c996f.jpg", "/manus-storage/image_15_b27e0584_c0d65a01.jpg", "/manus-storage/image_16_41fe08a1_1755a140.jpg", "/manus-storage/image_17_f07b9cb6_433a9304.jpg", "/manus-storage/image_18_46ec42aa_3aa19afc.jpg", "/manus-storage/image_19_32fc44b4_52c61e4d.jpg", "/manus-storage/image_20_9122157f_0b74d0ab.jpg", "/manus-storage/image_21_4ddb4fb5_c608c069.jpg", "/manus-storage/image_22_b561fdcc_eb08184e.jpg", "/manus-storage/image_23_e23f3d51_c189b676.jpg", "/manus-storage/image_24_5744c051_05749189.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -886,8 +886,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "智能控制"
     ],
-    "image": "/manus-storage/image_1_013dfd9f_76e00900.jpg",
-    "images": ["/manus-storage/image_1_013dfd9f_76e00900.jpg", "/manus-storage/image_2_019df9c0_92bf7bb4.jpg"],
+    "image": "/manus-storage/image_1_013dfd9f_21efc722.jpg",
+    "images": ["/manus-storage/image_1_013dfd9f_21efc722.jpg", "/manus-storage/image_2_019df9c0_ce917f77.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -909,8 +909,8 @@ export const generateAllCases = (): CaseItem[] => {
       "灯箱亮化",
       "智能控制"
     ],
-    "image": "/manus-storage/image_1_013dfd9f_76e00900.jpg",
-    "images": ["/manus-storage/image_1_013dfd9f_76e00900.jpg", "/manus-storage/image_2_019df9c0_92bf7bb4.jpg", "/manus-storage/image_3_0046f361_756e2f28.jpg", "/manus-storage/image_4_021f6e61_9d94bc1b.jpg", "/manus-storage/image_5_03eeca17_e453b2de.jpg", "/manus-storage/image_6_0b5ca2a2_8ac75d26.jpg", "/manus-storage/image_7_0a79e26f_fc9e44a3.jpg", "/manus-storage/image_8_01e9c266_edc01cea.jpg", "/manus-storage/image_9_0674494d_35889fd1.jpg", "/manus-storage/image_10_0c184633_e7afc34d.jpg", "/manus-storage/image_11_0e34c708_494b877d.jpg", "/manus-storage/image_12_02a12836_a289829a.jpg", "/manus-storage/image_13_312dced6_5eaacd92.jpg", "/manus-storage/image_14_0b8f82d3_e4af5383.jpg"],
+    "image": "/manus-storage/image_1_013dfd9f_21efc722.jpg",
+    "images": ["/manus-storage/image_1_013dfd9f_21efc722.jpg", "/manus-storage/image_2_019df9c0_ce917f77.jpg", "/manus-storage/image_3_0046f361_1621857c.jpg", "/manus-storage/image_4_021f6e61_56e0cfeb.jpg", "/manus-storage/image_5_03eeca17_a0085d98.jpg", "/manus-storage/image_6_0b5ca2a2_31df1403.jpg", "/manus-storage/image_7_0a79e26f_671466e4.jpg", "/manus-storage/image_8_01e9c266_47a4b66e.jpg", "/manus-storage/image_9_0674494d_e0c0c271.jpg", "/manus-storage/image_10_0c184633_75de6bfe.jpg", "/manus-storage/image_11_0e34c708_d7e7b688.jpg", "/manus-storage/image_12_02a12836_8af0d61d.jpg", "/manus-storage/image_13_312dced6_f410ada3.jpg", "/manus-storage/image_14_0b8f82d3_92b0e73e.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -933,8 +933,8 @@ export const generateAllCases = (): CaseItem[] => {
       "精细工艺",
       "智能控制"
     ],
-    "image": "/manus-storage/image_1_013dfd9f_76e00900.jpg",
-    "images": ["/manus-storage/image_1_013dfd9f_76e00900.jpg", "/manus-storage/image_2_019df9c0_92bf7bb4.jpg", "/manus-storage/image_3_0046f361_756e2f28.jpg"],
+    "image": "/manus-storage/image_1_013dfd9f_21efc722.jpg",
+    "images": ["/manus-storage/image_1_013dfd9f_21efc722.jpg", "/manus-storage/image_2_019df9c0_ce917f77.jpg", "/manus-storage/image_3_0046f361_1621857c.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -957,8 +957,8 @@ export const generateAllCases = (): CaseItem[] => {
       "智能控制",
       "灯箱亮化"
     ],
-    "image": "/manus-storage/image_1_013dfd9f_76e00900.jpg",
-    "images": ["/manus-storage/image_1_013dfd9f_76e00900.jpg", "/manus-storage/image_2_019df9c0_92bf7bb4.jpg", "/manus-storage/image_3_0046f361_756e2f28.jpg"],
+    "image": "/manus-storage/image_1_013dfd9f_21efc722.jpg",
+    "images": ["/manus-storage/image_1_013dfd9f_21efc722.jpg", "/manus-storage/image_2_019df9c0_ce917f77.jpg", "/manus-storage/image_3_0046f361_1621857c.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -981,8 +981,8 @@ export const generateAllCases = (): CaseItem[] => {
       "灯箱亮化",
       "金属结构"
     ],
-    "image": "/manus-storage/image_1_013dfd9f_76e00900.jpg",
-    "images": ["/manus-storage/image_1_013dfd9f_76e00900.jpg", "/manus-storage/image_2_019df9c0_92bf7bb4.jpg"],
+    "image": "/manus-storage/image_1_013dfd9f_21efc722.jpg",
+    "images": ["/manus-storage/image_1_013dfd9f_21efc722.jpg", "/manus-storage/image_2_019df9c0_ce917f77.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1005,8 +1005,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "金属结构"
     ],
-    "image": "/manus-storage/image_1_ddee475a_09fd40f6.jpg",
-    "images": ["/manus-storage/image_1_ddee475a_09fd40f6.jpg", "/manus-storage/image_2_2652a18e_38614693.jpg", "/manus-storage/image_3_0b61bc63_d9b498b9.jpg", "/manus-storage/image_4_522fe449_7ed9e3b9.jpg", "/manus-storage/image_5_70831c86_a5c9bead.jpg", "/manus-storage/image_6_e7e3520c_f30d83c6.jpg", "/manus-storage/image_7_ba57b852_ff145d34.jpg", "/manus-storage/image_8_fa5361aa_7e6c7633.jpg", "/manus-storage/image_9_9b351eaa_3e59a453.jpg", "/manus-storage/image_10_7119e3b3_192dda54.jpg", "/manus-storage/image_11_dbba0c6d_b8f76293.jpg"],
+    "image": "/manus-storage/image_1_ddee475a_8d33dd92.jpg",
+    "images": ["/manus-storage/image_1_ddee475a_8d33dd92.jpg", "/manus-storage/image_2_2652a18e_b40cac8f.jpg", "/manus-storage/image_3_0b61bc63_615f746c.jpg", "/manus-storage/image_4_522fe449_2377ece4.jpg", "/manus-storage/image_5_70831c86_868439ee.jpg", "/manus-storage/image_6_e7e3520c_f3b41cd0.jpg", "/manus-storage/image_7_ba57b852_fc531185.jpg", "/manus-storage/image_8_fa5361aa_f7394c77.jpg", "/manus-storage/image_9_9b351eaa_0d8c3e0d.jpg", "/manus-storage/image_10_7119e3b3_54e4aecb.jpg", "/manus-storage/image_11_dbba0c6d_2879ce6d.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1029,8 +1029,8 @@ export const generateAllCases = (): CaseItem[] => {
       "精细工艺",
       "智能控制"
     ],
-    "image": "/manus-storage/image_1_66f6ce9b_b53c4ea7.jpg",
-    "images": ["/manus-storage/image_1_66f6ce9b_b53c4ea7.jpg", "/manus-storage/image_2_30ee5642_61e00291.jpg", "/manus-storage/image_3_496dd8ce_f0fa69c4.jpg", "/manus-storage/image_4_6b1e27dc_88bb4433.jpg", "/manus-storage/image_5_a20d0ccf_4d750c13.jpg", "/manus-storage/image_6_61923bee_68035301.jpg", "/manus-storage/image_7_f5900fe6_ff7ed3ed.jpg", "/manus-storage/image_8_d298d022_755ecc80.jpg", "/manus-storage/image_9_873ff655_602c9df4.jpg", "/manus-storage/image_10_8e7bc054_9716d2fa.jpg", "/manus-storage/image_11_deac0eca_d3f13e9e.jpg", "/manus-storage/image_12_77329e49_a808d3ac.jpg"],
+    "image": "/manus-storage/image_1_66f6ce9b_e98a3e15.jpg",
+    "images": ["/manus-storage/image_1_66f6ce9b_e98a3e15.jpg", "/manus-storage/image_2_30ee5642_fbf71354.jpg", "/manus-storage/image_3_496dd8ce_893e4a28.jpg", "/manus-storage/image_4_6b1e27dc_9d05be6d.jpg", "/manus-storage/image_5_a20d0ccf_859abb58.jpg", "/manus-storage/image_6_61923bee_aaab699d.jpg", "/manus-storage/image_7_f5900fe6_bcdb25b3.jpg", "/manus-storage/image_8_d298d022_c83dfd6b.jpg", "/manus-storage/image_9_873ff655_9e0d5fec.jpg", "/manus-storage/image_10_8e7bc054_aa7ff5f0.jpg", "/manus-storage/image_11_deac0eca_88536c28.jpg", "/manus-storage/image_12_77329e49_ba4acf61.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1053,8 +1053,8 @@ export const generateAllCases = (): CaseItem[] => {
       "金属结构",
       "智能控制"
     ],
-    "image": "/manus-storage/image_1_013dfd9f_76e00900.jpg",
-    "images": ["/manus-storage/image_1_013dfd9f_76e00900.jpg", "/manus-storage/image_2_019df9c0_92bf7bb4.jpg", "/manus-storage/image_3_0046f361_756e2f28.jpg", "/manus-storage/image_4_021f6e61_9d94bc1b.jpg", "/manus-storage/image_5_03eeca17_e453b2de.jpg", "/manus-storage/image_6_0b5ca2a2_8ac75d26.jpg"],
+    "image": "/manus-storage/image_1_013dfd9f_21efc722.jpg",
+    "images": ["/manus-storage/image_1_013dfd9f_21efc722.jpg", "/manus-storage/image_2_019df9c0_ce917f77.jpg", "/manus-storage/image_3_0046f361_1621857c.jpg", "/manus-storage/image_4_021f6e61_56e0cfeb.jpg", "/manus-storage/image_5_03eeca17_a0085d98.jpg", "/manus-storage/image_6_0b5ca2a2_31df1403.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1076,8 +1076,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "智能控制"
     ],
-    "image": "/manus-storage/image_1_013dfd9f_76e00900.jpg",
-    "images": ["/manus-storage/image_1_013dfd9f_76e00900.jpg", "/manus-storage/image_2_019df9c0_92bf7bb4.jpg", "/manus-storage/image_3_0046f361_756e2f28.jpg", "/manus-storage/image_4_021f6e61_9d94bc1b.jpg", "/manus-storage/image_5_03eeca17_e453b2de.jpg", "/manus-storage/image_6_0b5ca2a2_8ac75d26.jpg"],
+    "image": "/manus-storage/image_1_013dfd9f_21efc722.jpg",
+    "images": ["/manus-storage/image_1_013dfd9f_21efc722.jpg", "/manus-storage/image_2_019df9c0_ce917f77.jpg", "/manus-storage/image_3_0046f361_1621857c.jpg", "/manus-storage/image_4_021f6e61_56e0cfeb.jpg", "/manus-storage/image_5_03eeca17_a0085d98.jpg", "/manus-storage/image_6_0b5ca2a2_31df1403.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1099,8 +1099,8 @@ export const generateAllCases = (): CaseItem[] => {
       "金属结构",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_013dfd9f_76e00900.jpg",
-    "images": ["/manus-storage/image_1_013dfd9f_76e00900.jpg", "/manus-storage/image_2_019df9c0_92bf7bb4.jpg", "/manus-storage/image_3_0046f361_756e2f28.jpg", "/manus-storage/image_4_021f6e61_9d94bc1b.jpg", "/manus-storage/image_5_03eeca17_e453b2de.jpg", "/manus-storage/image_6_0b5ca2a2_8ac75d26.jpg"],
+    "image": "/manus-storage/image_1_013dfd9f_21efc722.jpg",
+    "images": ["/manus-storage/image_1_013dfd9f_21efc722.jpg", "/manus-storage/image_2_019df9c0_ce917f77.jpg", "/manus-storage/image_3_0046f361_1621857c.jpg", "/manus-storage/image_4_021f6e61_56e0cfeb.jpg", "/manus-storage/image_5_03eeca17_a0085d98.jpg", "/manus-storage/image_6_0b5ca2a2_31df1403.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1122,8 +1122,8 @@ export const generateAllCases = (): CaseItem[] => {
       "灯箱亮化",
       "数实融合"
     ],
-    "image": "/manus-storage/image_4_c7fc2ab0_352f9075.jpg",
-    "images": ["/manus-storage/image_4_c7fc2ab0_352f9075.jpg", "/manus-storage/image_5_4678ee40_19f63185.jpg", "/manus-storage/image_3_0046f361_756e2f28.jpg", "/manus-storage/image_4_021f6e61_9d94bc1b.jpg", "/manus-storage/image_5_03eeca17_e453b2de.jpg"],
+    "image": "/manus-storage/image_4_c7fc2ab0_1e03285c.jpg",
+    "images": ["/manus-storage/image_4_c7fc2ab0_1e03285c.jpg", "/manus-storage/image_5_4678ee40_5b919d6b.jpg", "/manus-storage/image_3_0046f361_1621857c.jpg", "/manus-storage/image_4_021f6e61_56e0cfeb.jpg", "/manus-storage/image_5_03eeca17_a0085d98.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1145,8 +1145,8 @@ export const generateAllCases = (): CaseItem[] => {
       "智能控制",
       "灯箱亮化"
     ],
-    "image": "/manus-storage/image_1_684a7d7b_57551ecf.jpg",
-    "images": ["/manus-storage/image_1_684a7d7b_57551ecf.jpg", "/manus-storage/image_2_257c1a4a_4b2f8a1b.jpg", "/manus-storage/image_3_e6acb855_c7519e49.jpg", "/manus-storage/image_4_021f6e61_9d94bc1b.jpg", "/manus-storage/image_5_03eeca17_e453b2de.jpg"],
+    "image": "/manus-storage/image_1_684a7d7b_0a03d13e.jpg",
+    "images": ["/manus-storage/image_1_684a7d7b_0a03d13e.jpg", "/manus-storage/image_2_257c1a4a_35d966f9.jpg", "/manus-storage/image_3_e6acb855_3244fee7.jpg", "/manus-storage/image_4_021f6e61_56e0cfeb.jpg", "/manus-storage/image_5_03eeca17_a0085d98.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1169,8 +1169,8 @@ export const generateAllCases = (): CaseItem[] => {
       "金属结构",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_55cc6ca5_f9b55629.jpg",
-    "images": ["/manus-storage/image_1_55cc6ca5_f9b55629.jpg", "/manus-storage/image_2_019df9c0_92bf7bb4.jpg", "/manus-storage/image_3_0046f361_756e2f28.jpg", "/manus-storage/image_4_021f6e61_9d94bc1b.jpg", "/manus-storage/image_5_03eeca17_e453b2de.jpg", "/manus-storage/image_6_0b5ca2a2_8ac75d26.jpg"],
+    "image": "/manus-storage/image_1_55cc6ca5_71dd2ce9.jpg",
+    "images": ["/manus-storage/image_1_55cc6ca5_71dd2ce9.jpg", "/manus-storage/image_2_019df9c0_ce917f77.jpg", "/manus-storage/image_3_0046f361_1621857c.jpg", "/manus-storage/image_4_021f6e61_56e0cfeb.jpg", "/manus-storage/image_5_03eeca17_a0085d98.jpg", "/manus-storage/image_6_0b5ca2a2_31df1403.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1192,8 +1192,8 @@ export const generateAllCases = (): CaseItem[] => {
       "智能控制",
       "灯箱亮化"
     ],
-    "image": "/manus-storage/image_1_013dfd9f_76e00900.jpg",
-    "images": ["/manus-storage/image_1_013dfd9f_76e00900.jpg", "/manus-storage/image_2_019df9c0_92bf7bb4.jpg", "/manus-storage/image_3_0046f361_756e2f28.jpg"],
+    "image": "/manus-storage/image_1_013dfd9f_21efc722.jpg",
+    "images": ["/manus-storage/image_1_013dfd9f_21efc722.jpg", "/manus-storage/image_2_019df9c0_ce917f77.jpg", "/manus-storage/image_3_0046f361_1621857c.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1216,8 +1216,8 @@ export const generateAllCases = (): CaseItem[] => {
       "智能控制",
       "金属结构"
     ],
-    "image": "/manus-storage/image_1_083cfe9d_b9f3357a.jpg",
-    "images": ["/manus-storage/image_1_083cfe9d_b9f3357a.jpg", "/manus-storage/image_2_88a3ff30_71e83be2.jpg", "/manus-storage/image_4_38a06ee7_7f7c1c05.jpg", "/manus-storage/image_4_021f6e61_9d94bc1b.jpg"],
+    "image": "/manus-storage/image_1_083cfe9d_d449f55e.jpg",
+    "images": ["/manus-storage/image_1_083cfe9d_d449f55e.jpg", "/manus-storage/image_2_88a3ff30_67d61fd7.jpg", "/manus-storage/image_4_38a06ee7_e61d2c28.jpg", "/manus-storage/image_4_021f6e61_56e0cfeb.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1239,8 +1239,8 @@ export const generateAllCases = (): CaseItem[] => {
       "灯箱亮化",
       "金属结构"
     ],
-    "image": "/manus-storage/image_1_1dd5da1d_a9922cbb.jpg",
-    "images": ["/manus-storage/image_1_1dd5da1d_a9922cbb.jpg", "/manus-storage/image_2_fb6c0d9a_95c20135.jpg"],
+    "image": "/manus-storage/image_1_1dd5da1d_a19c6a95.jpg",
+    "images": ["/manus-storage/image_1_1dd5da1d_a19c6a95.jpg", "/manus-storage/image_2_fb6c0d9a_f89966a8.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1262,8 +1262,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "灯箱亮化"
     ],
-    "image": "/manus-storage/image_1_3a624cf9_9c29f9e7.jpg",
-    "images": ["/manus-storage/image_1_3a624cf9_9c29f9e7.jpg"],
+    "image": "/manus-storage/image_1_3a624cf9_6d1ac65a.jpg",
+    "images": ["/manus-storage/image_1_3a624cf9_6d1ac65a.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1286,8 +1286,8 @@ export const generateAllCases = (): CaseItem[] => {
       "金属结构",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_26ad2962_be631542.jpg",
-    "images": ["/manus-storage/image_1_26ad2962_be631542.jpg", "/manus-storage/image_2_3ee1e859_20d88012.jpg", "/manus-storage/image_3_a504ed30_2f6c4716.jpg", "/manus-storage/image_4_3a59d5bd_8f022bbb.jpg", "/manus-storage/image_5_2484ba65_9a636599.jpg", "/manus-storage/image_6_3df6de48_730ade54.jpg"],
+    "image": "/manus-storage/image_1_26ad2962_62f9af65.jpg",
+    "images": ["/manus-storage/image_1_26ad2962_62f9af65.jpg", "/manus-storage/image_2_3ee1e859_be96c218.jpg", "/manus-storage/image_3_a504ed30_db81cb90.jpg", "/manus-storage/image_4_3a59d5bd_81fd7fc4.jpg", "/manus-storage/image_5_2484ba65_5e387908.jpg", "/manus-storage/image_6_3df6de48_623de22e.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1310,8 +1310,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "智能控制"
     ],
-    "image": "/manus-storage/image_1_17819653_2eda5e81.jpg",
-    "images": ["/manus-storage/image_1_17819653_2eda5e81.jpg", "/manus-storage/image_2_cfe4a504_85348146.jpg", "/manus-storage/image_3_fc1a055e_a33b5bc5.jpg"],
+    "image": "/manus-storage/image_1_17819653_2716a7c4.jpg",
+    "images": ["/manus-storage/image_1_17819653_2716a7c4.jpg", "/manus-storage/image_2_cfe4a504_a588822e.jpg", "/manus-storage/image_3_fc1a055e_ccef3dec.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1333,8 +1333,8 @@ export const generateAllCases = (): CaseItem[] => {
       "灯箱亮化",
       "智能控制"
     ],
-    "image": "/manus-storage/image_1_1d8572df_a85c66da.jpg",
-    "images": ["/manus-storage/image_1_1d8572df_a85c66da.jpg", "/manus-storage/image_2_c671fb67_f19c04db.jpg"],
+    "image": "/manus-storage/image_1_1d8572df_0f9f4135.jpg",
+    "images": ["/manus-storage/image_1_1d8572df_0f9f4135.jpg", "/manus-storage/image_2_c671fb67_90cbec77.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1357,8 +1357,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_16905453_d09a8b6e.jpg",
-    "images": ["/manus-storage/image_1_16905453_d09a8b6e.jpg", "/manus-storage/image_2_60720d3b_6b70456c.jpg", "/manus-storage/image_3_f32fbd4f_0afdf688.jpg", "/manus-storage/image_4_7f0f6748_43a01f5f.jpg", "/manus-storage/image_5_7816b083_71b56b6d.jpg", "/manus-storage/image_6_54dadfa9_d68bd780.jpg", "/manus-storage/image_7_95f9f586_e1010790.jpg", "/manus-storage/image_8_4b9b3a24_dab636fb.jpg", "/manus-storage/image_9_7465e42e_153a975a.jpg", "/manus-storage/image_10_d95556c4_ae255451.jpg", "/manus-storage/image_11_2c4b500d_fbb58781.jpg", "/manus-storage/image_12_adfe7491_668d2d37.jpg", "/manus-storage/image_13_e178ed65_815a1805.jpg", "/manus-storage/image_14_87246fc7_8cd80a9a.jpg", "/manus-storage/image_15_c6f4084a_bb0783fc.jpg"],
+    "image": "/manus-storage/image_1_16905453_921d40e1.jpg",
+    "images": ["/manus-storage/image_1_16905453_921d40e1.jpg", "/manus-storage/image_2_60720d3b_0ad8662f.jpg", "/manus-storage/image_3_f32fbd4f_002f108a.jpg", "/manus-storage/image_4_7f0f6748_4baced16.jpg", "/manus-storage/image_5_7816b083_795c1e6e.jpg", "/manus-storage/image_6_54dadfa9_c801383c.jpg", "/manus-storage/image_7_95f9f586_f777c40b.jpg", "/manus-storage/image_8_4b9b3a24_c224df78.jpg", "/manus-storage/image_9_7465e42e_7f54bc72.jpg", "/manus-storage/image_10_d95556c4_5e5513e4.jpg", "/manus-storage/image_11_2c4b500d_fb6d5309.jpg", "/manus-storage/image_12_adfe7491_29804815.jpg", "/manus-storage/image_13_e178ed65_26214893.jpg", "/manus-storage/image_14_87246fc7_cb2f8725.jpg", "/manus-storage/image_15_c6f4084a_41ae17f7.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1380,8 +1380,8 @@ export const generateAllCases = (): CaseItem[] => {
       "精细工艺",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_71857902_95f586f1.jpg",
-    "images": ["/manus-storage/image_1_71857902_95f586f1.jpg", "/manus-storage/image_2_3e7525d3_dd10a3ee.jpg"],
+    "image": "/manus-storage/image_1_71857902_1ffa98c9.jpg",
+    "images": ["/manus-storage/image_1_71857902_1ffa98c9.jpg", "/manus-storage/image_2_3e7525d3_91d41db2.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1404,8 +1404,8 @@ export const generateAllCases = (): CaseItem[] => {
       "精细工艺",
       "金属结构"
     ],
-    "image": "/manus-storage/image_1_56c3f789_3e7cac09.jpg",
-    "images": ["/manus-storage/image_1_56c3f789_3e7cac09.jpg", "/manus-storage/image_2_e3474295_ce73ba0e.jpg"],
+    "image": "/manus-storage/image_1_56c3f789_e056d08f.jpg",
+    "images": ["/manus-storage/image_1_56c3f789_e056d08f.jpg", "/manus-storage/image_2_e3474295_35cbf2d1.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1428,8 +1428,8 @@ export const generateAllCases = (): CaseItem[] => {
       "灯箱亮化",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_6ef73c16_7f4f84db.jpg",
-    "images": ["/manus-storage/image_1_6ef73c16_7f4f84db.jpg", "/manus-storage/image_2_9827e99e_70629b71.jpg", "/manus-storage/image_3_97d8f0a8_a98039b1.jpg"],
+    "image": "/manus-storage/image_1_6ef73c16_19b577f4.jpg",
+    "images": ["/manus-storage/image_1_6ef73c16_19b577f4.jpg", "/manus-storage/image_2_9827e99e_3dbdc937.jpg", "/manus-storage/image_3_97d8f0a8_729d01aa.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1452,8 +1452,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "智能控制"
     ],
-    "image": "/manus-storage/image_1_16820b31_2a52f608.jpg",
-    "images": ["/manus-storage/image_1_16820b31_2a52f608.jpg", "/manus-storage/image_2_33e6d7a9_c6b63073.jpg"],
+    "image": "/manus-storage/image_1_16820b31_cead12a0.jpg",
+    "images": ["/manus-storage/image_1_16820b31_cead12a0.jpg", "/manus-storage/image_2_33e6d7a9_61997e44.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1475,8 +1475,8 @@ export const generateAllCases = (): CaseItem[] => {
       "金属结构",
       "灯箱亮化"
     ],
-    "image": "/manus-storage/image_1_fae37ebf_e1b3a900.jpg",
-    "images": ["/manus-storage/image_1_fae37ebf_e1b3a900.jpg", "/manus-storage/image_2_4df88865_67ca00c3.jpg", "/manus-storage/image_3_402e96d9_55979437.jpg", "/manus-storage/image_4_4f5ea264_215a4136.jpg", "/manus-storage/image_5_cd5c9707_ccca5ebe.jpg", "/manus-storage/image_6_e4fbc4aa_957de861.jpg", "/manus-storage/image_7_d807f89b_b529c5c0.jpg"],
+    "image": "/manus-storage/image_1_fae37ebf_12d488d9.jpg",
+    "images": ["/manus-storage/image_1_fae37ebf_12d488d9.jpg", "/manus-storage/image_2_4df88865_1790db54.jpg", "/manus-storage/image_3_402e96d9_85f3178b.jpg", "/manus-storage/image_4_4f5ea264_e1b5616a.jpg", "/manus-storage/image_5_cd5c9707_3645cb52.jpg", "/manus-storage/image_6_e4fbc4aa_7fae4790.jpg", "/manus-storage/image_7_d807f89b_08e2f1b3.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1498,8 +1498,8 @@ export const generateAllCases = (): CaseItem[] => {
       "金属结构",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_2f427b5d_85574810.jpg",
-    "images": ["/manus-storage/image_1_2f427b5d_85574810.jpg", "/manus-storage/image_2_4e95d33e_d3d01973.jpg", "/manus-storage/image_3_aa6399cf_40b9dfad.jpg", "/manus-storage/image_4_dad4da59_8e584480.jpg", "/manus-storage/image_5_b4281f4c_88b8204b.jpg"],
+    "image": "/manus-storage/image_1_2f427b5d_4acaee1a.jpg",
+    "images": ["/manus-storage/image_1_2f427b5d_4acaee1a.jpg", "/manus-storage/image_2_4e95d33e_ff88d991.jpg", "/manus-storage/image_3_aa6399cf_381f201f.jpg", "/manus-storage/image_4_dad4da59_1c8de6f7.jpg", "/manus-storage/image_5_b4281f4c_a0080e76.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1521,8 +1521,8 @@ export const generateAllCases = (): CaseItem[] => {
       "智能控制",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_901bfb36_a61e99e3.jpg",
-    "images": ["/manus-storage/image_1_901bfb36_a61e99e3.jpg", "/manus-storage/image_2_5afc2cbb_b9c64d30.jpg", "/manus-storage/image_3_a2f05a31_3f7ecb49.jpg", "/manus-storage/image_4_e44d0be1_6940acdd.jpg", "/manus-storage/image_5_139db085_56c7e5f0.jpg", "/manus-storage/image_6_e69a58c0_becdd56f.jpg", "/manus-storage/image_7_982e8530_cd785d3f.jpg", "/manus-storage/image_8_5f09571c_edee3843.jpg", "/manus-storage/image_9_9eca4a5c_2b367a09.jpg", "/manus-storage/image_10_87b5f270_f233dc22.jpg", "/manus-storage/image_11_0e34c708_494b877d.jpg", "/manus-storage/image_12_1a4ae1e0_583da6f8.jpg", "/manus-storage/image_13_827995dc_89231fca.jpg", "/manus-storage/image_14_3c4d5f55_64d74414.jpg", "/manus-storage/image_15_9d09cc53_d699b484.jpg", "/manus-storage/image_16_6ed00c1d_3a9f4d8d.jpg", "/manus-storage/image_17_3c01198d_b6cfc7a6.jpg", "/manus-storage/image_18_7e56886e_4da2cc9c.jpg", "/manus-storage/image_19_9bb9cb5e_ffd46b3b.jpg", "/manus-storage/image_20_17dccab6_7c40bf64.jpg", "/manus-storage/image_21_a61840ee_a2ca85b2.jpg", "/manus-storage/image_22_f107016a_9cc8d120.jpg", "/manus-storage/image_23_6d136c09_9743820a.jpg", "/manus-storage/image_24_a00becaf_8a7cfac3.jpg", "/manus-storage/image_25_260a140e_8c1ccf2d.jpg", "/manus-storage/image_26_902e7a52_bb85bc12.jpg", "/manus-storage/image_27_71933a0e_096c6a0e.jpg", "/manus-storage/image_28_8f8f2d15_cb1e6a2e.jpg", "/manus-storage/image_29_6de65e1b_8070b93f.jpg", "/manus-storage/image_30_9787d377_bee064ba.jpg", "/manus-storage/image_31_84ca8599_e00a453d.jpg", "/manus-storage/image_32_b55f623a_079b81de.jpg", "/manus-storage/image_33_db08d997_6e169982.jpg", "/manus-storage/image_34_a5d697bb_e8a86801.jpg", "/manus-storage/image_35_1432bc57_43902844.jpg"],
+    "image": "/manus-storage/image_1_901bfb36_2ed288f0.jpg",
+    "images": ["/manus-storage/image_1_901bfb36_2ed288f0.jpg", "/manus-storage/image_2_5afc2cbb_91b37a53.jpg", "/manus-storage/image_3_a2f05a31_972c0351.jpg", "/manus-storage/image_4_e44d0be1_c6e56d6e.jpg", "/manus-storage/image_5_139db085_8f6bb553.jpg", "/manus-storage/image_6_e69a58c0_41871c85.jpg", "/manus-storage/image_7_982e8530_25c4b7c0.jpg", "/manus-storage/image_8_5f09571c_d52ebfac.jpg", "/manus-storage/image_9_9eca4a5c_e20c78db.jpg", "/manus-storage/image_10_87b5f270_8b64ea5e.jpg", "/manus-storage/image_11_0e34c708_d7e7b688.jpg", "/manus-storage/image_12_1a4ae1e0_7a512dd1.jpg", "/manus-storage/image_13_827995dc_118dd713.jpg", "/manus-storage/image_14_3c4d5f55_66481b58.jpg", "/manus-storage/image_15_9d09cc53_fca28a33.jpg", "/manus-storage/image_16_6ed00c1d_78712817.jpg", "/manus-storage/image_17_3c01198d_6f567404.jpg", "/manus-storage/image_18_7e56886e_c9d05ab3.jpg", "/manus-storage/image_19_9bb9cb5e_430c112f.jpg", "/manus-storage/image_20_17dccab6_ef16c099.jpg", "/manus-storage/image_21_a61840ee_1aa4ff85.jpg", "/manus-storage/image_22_f107016a_62fdae6d.jpg", "/manus-storage/image_23_6d136c09_b3df7f52.jpg", "/manus-storage/image_24_a00becaf_aec3e4a7.jpg", "/manus-storage/image_25_260a140e_56ec932a.jpg", "/manus-storage/image_26_902e7a52_cc706d15.jpg", "/manus-storage/image_27_71933a0e_7f676960.jpg", "/manus-storage/image_28_8f8f2d15_6eedd9f7.jpg", "/manus-storage/image_29_6de65e1b_6aeed2e9.jpg", "/manus-storage/image_30_9787d377_b7ba37df.jpg", "/manus-storage/image_31_84ca8599_1827500f.jpg", "/manus-storage/image_32_b55f623a_6b3f2b75.jpg", "/manus-storage/image_33_db08d997_1dbdf33d.jpg", "/manus-storage/image_34_a5d697bb_9a6a59c3.jpg", "/manus-storage/image_35_1432bc57_5e72599c.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1545,8 +1545,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "灯箱亮化"
     ],
-    "image": "/manus-storage/image_1_57b7dd43_aa41516d.jpg",
-    "images": ["/manus-storage/image_1_57b7dd43_aa41516d.jpg", "/manus-storage/image_2_323e8aca_06118e0d.jpg", "/manus-storage/image_3_a27ad2e9_7bd50a42.jpg", "/manus-storage/image_4_277bfc72_956dba95.jpg", "/manus-storage/image_5_e9b92062_3e41360d.jpg", "/manus-storage/image_6_aeb49d35_a3c70f85.jpg", "/manus-storage/image_7_71f15b5e_e3305aed.jpg", "/manus-storage/image_8_cb25f270_afd9935c.jpg", "/manus-storage/image_9_7cd88ae6_9d8ecd14.jpg", "/manus-storage/image_10_ee72ea24_8cdd2cf6.jpg", "/manus-storage/image_11_ad72c15f_d548525c.jpg", "/manus-storage/image_12_be272bbd_75881725.jpg"],
+    "image": "/manus-storage/image_1_57b7dd43_bd893237.jpg",
+    "images": ["/manus-storage/image_1_57b7dd43_bd893237.jpg", "/manus-storage/image_2_323e8aca_8455a0b9.jpg", "/manus-storage/image_3_a27ad2e9_6487a700.jpg", "/manus-storage/image_4_277bfc72_0213322e.jpg", "/manus-storage/image_5_e9b92062_2e168f52.jpg", "/manus-storage/image_6_aeb49d35_672fde57.jpg", "/manus-storage/image_7_71f15b5e_cdf41d9f.jpg", "/manus-storage/image_8_cb25f270_00b10e7d.jpg", "/manus-storage/image_9_7cd88ae6_bbecafcd.jpg", "/manus-storage/image_10_ee72ea24_bd2e7e42.jpg", "/manus-storage/image_11_ad72c15f_71758c2c.jpg", "/manus-storage/image_12_be272bbd_879fb50d.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1571,8 +1571,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_ecb4bba9_c92b86c1.jpg",
-    "images": ["/manus-storage/image_1_ecb4bba9_c92b86c1.jpg", "/manus-storage/image_2_b6229345_0a356ecd.jpg", "/manus-storage/image_3_8058a8d0_b0a43357.jpg", "/manus-storage/image_4_f9263fcc_e8b4d4b0.jpg", "/manus-storage/image_5_03eeca17_e453b2de.jpg", "/manus-storage/image_6_1414b13e_249f2c14.jpg", "/manus-storage/image_7_aa4bb82d_0c13f261.jpg", "/manus-storage/image_8_36e14359_04c9e866.jpg", "/manus-storage/image_9_a2563711_a0d40346.jpg", "/manus-storage/image_10_5a633cd7_72b75c8a.jpg", "/manus-storage/image_11_a07aae23_66cf10f0.jpg", "/manus-storage/image_12_5065b64d_8d4894be.jpg", "/manus-storage/image_13_ed68e3f9_4175be76.jpg"],
+    "image": "/manus-storage/image_1_ecb4bba9_3186e420.jpg",
+    "images": ["/manus-storage/image_1_ecb4bba9_3186e420.jpg", "/manus-storage/image_2_b6229345_1411ea62.jpg", "/manus-storage/image_3_8058a8d0_6195f350.jpg", "/manus-storage/image_4_f9263fcc_02898dde.jpg", "/manus-storage/image_5_03eeca17_a0085d98.jpg", "/manus-storage/image_6_1414b13e_2ab5878b.jpg", "/manus-storage/image_7_aa4bb82d_b31b25bb.jpg", "/manus-storage/image_8_36e14359_15eb9fce.jpg", "/manus-storage/image_9_a2563711_4925d441.jpg", "/manus-storage/image_10_5a633cd7_038bd85b.jpg", "/manus-storage/image_11_a07aae23_598c93e0.jpg", "/manus-storage/image_12_5065b64d_f0d6a964.jpg", "/manus-storage/image_13_ed68e3f9_e6a55a40.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1594,8 +1594,8 @@ export const generateAllCases = (): CaseItem[] => {
       "精细工艺",
       "智能控制"
     ],
-    "image": "/manus-storage/image_1_c3d7b36e_98fd763d.jpg",
-    "images": ["/manus-storage/image_1_c3d7b36e_98fd763d.jpg", "/manus-storage/image_5_9bfb94b2_eaa2122c.jpg", "/manus-storage/image_8_7f0573c6_8f90b4c2.jpg", "/manus-storage/image_12_785cb410_a997b519.jpg", "/manus-storage/image_13_312dced6_5eaacd92.jpg", "/manus-storage/image_6_0b5ca2a2_8ac75d26.jpg", "/manus-storage/image_7_0a79e26f_fc9e44a3.jpg", "/manus-storage/image_8_01e9c266_edc01cea.jpg", "/manus-storage/image_9_0674494d_35889fd1.jpg", "/manus-storage/image_10_0c184633_e7afc34d.jpg", "/manus-storage/image_11_0e34c708_494b877d.jpg", "/manus-storage/image_12_02a12836_a289829a.jpg", "/manus-storage/image_13_312dced6_5eaacd92.jpg"],
+    "image": "/manus-storage/image_1_c3d7b36e_0f943383.jpg",
+    "images": ["/manus-storage/image_1_c3d7b36e_0f943383.jpg", "/manus-storage/image_5_9bfb94b2_a261fb00.jpg", "/manus-storage/image_8_7f0573c6_f4fa1861.jpg", "/manus-storage/image_12_785cb410_1ae53b18.jpg", "/manus-storage/image_13_312dced6_f410ada3.jpg", "/manus-storage/image_6_0b5ca2a2_31df1403.jpg", "/manus-storage/image_7_0a79e26f_671466e4.jpg", "/manus-storage/image_8_01e9c266_47a4b66e.jpg", "/manus-storage/image_9_0674494d_e0c0c271.jpg", "/manus-storage/image_10_0c184633_75de6bfe.jpg", "/manus-storage/image_11_0e34c708_d7e7b688.jpg", "/manus-storage/image_12_02a12836_8af0d61d.jpg", "/manus-storage/image_13_312dced6_f410ada3.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1617,8 +1617,8 @@ export const generateAllCases = (): CaseItem[] => {
       "金属结构",
       "智能控制"
     ],
-    "image": "/manus-storage/image_3_95240f36_74535160.jpg",
-    "images": ["/manus-storage/image_3_95240f36_74535160.jpg"],
+    "image": "/manus-storage/image_3_95240f36_7572f4ed.jpg",
+    "images": ["/manus-storage/image_3_95240f36_7572f4ed.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1641,8 +1641,8 @@ export const generateAllCases = (): CaseItem[] => {
       "智能控制",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_ae74111a_6b4515db.jpg",
-    "images": ["/manus-storage/image_1_ae74111a_6b4515db.jpg", "/manus-storage/image_2_893084aa_220878e3.jpg", "/manus-storage/image_3_0bdf9055_91ea341b.jpg", "/manus-storage/image_4_3fb17663_0a39acab.jpg", "/manus-storage/image_5_919bb506_7c50cf15.jpg", "/manus-storage/image_6_498218c1_dfeeb200.jpg"],
+    "image": "/manus-storage/image_1_ae74111a_e4bfcc28.jpg",
+    "images": ["/manus-storage/image_1_ae74111a_e4bfcc28.jpg", "/manus-storage/image_2_893084aa_a1de0b4d.jpg", "/manus-storage/image_3_0bdf9055_4ebcdb11.jpg", "/manus-storage/image_4_3fb17663_e8f2d524.jpg", "/manus-storage/image_5_919bb506_46299da2.jpg", "/manus-storage/image_6_498218c1_42108f71.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1664,8 +1664,8 @@ export const generateAllCases = (): CaseItem[] => {
       "灯箱亮化",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_3710ae9b_ae77b816.jpg",
-    "images": ["/manus-storage/image_1_3710ae9b_ae77b816.jpg", "/manus-storage/image_2_a31f9e36_e8282a71.jpg", "/manus-storage/image_3_c069553f_76f45e55.jpg", "/manus-storage/image_4_d878be82_6a7c1ae4.jpg", "/manus-storage/image_5_ab9df3cf_b902ae20.jpg", "/manus-storage/image_6_c1fd7302_27c45444.jpg", "/manus-storage/image_7_a31b5468_b227b77b.jpg"],
+    "image": "/manus-storage/image_1_3710ae9b_f5fad160.jpg",
+    "images": ["/manus-storage/image_1_3710ae9b_f5fad160.jpg", "/manus-storage/image_2_a31f9e36_bab6e47c.jpg", "/manus-storage/image_3_c069553f_3edeaebd.jpg", "/manus-storage/image_4_d878be82_6ab5c65f.jpg", "/manus-storage/image_5_ab9df3cf_5631c72c.jpg", "/manus-storage/image_6_c1fd7302_1105f291.jpg", "/manus-storage/image_7_a31b5468_66bc91e8.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1687,8 +1687,8 @@ export const generateAllCases = (): CaseItem[] => {
       "金属结构",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_19d490f2_97fe8002.jpg",
-    "images": ["/manus-storage/image_1_19d490f2_97fe8002.jpg", "/manus-storage/image_2_dcdad696_a008f1d6.jpg", "/manus-storage/image_3_98559b6c_16b967e8.jpg", "/manus-storage/image_4_021f6e61_9d94bc1b.jpg", "/manus-storage/image_5_05785e7c_f77ddb4a.jpg", "/manus-storage/image_6_162f11e3_dd1f4b7c.jpg", "/manus-storage/image_7_e8648476_5374aa99.jpg"],
+    "image": "/manus-storage/image_1_19d490f2_d03bf895.jpg",
+    "images": ["/manus-storage/image_1_19d490f2_d03bf895.jpg", "/manus-storage/image_2_dcdad696_d4e26ccd.jpg", "/manus-storage/image_3_98559b6c_3674d653.jpg", "/manus-storage/image_4_021f6e61_56e0cfeb.jpg", "/manus-storage/image_5_05785e7c_2f80ef37.jpg", "/manus-storage/image_6_162f11e3_eb80622a.jpg", "/manus-storage/image_7_e8648476_08291576.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1711,8 +1711,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "灯箱亮化"
     ],
-    "image": "/manus-storage/image_1_950d67f5_bc52cca1.jpg",
-    "images": ["/manus-storage/image_1_950d67f5_bc52cca1.jpg", "/manus-storage/image_2_d2c436ec_8c3bf115.jpg", "/manus-storage/image_3_0dfd79bb_d657561d.jpg", "/manus-storage/image_4_bc881169_9decf768.jpg", "/manus-storage/image_5_3e21d1f5_9049a1eb.jpg", "/manus-storage/image_6_d8da3693_985de44e.jpg", "/manus-storage/image_7_1ca9c627_dc3c58f2.jpg"],
+    "image": "/manus-storage/image_1_950d67f5_97ef9a37.jpg",
+    "images": ["/manus-storage/image_1_950d67f5_97ef9a37.jpg", "/manus-storage/image_2_d2c436ec_1303c775.jpg", "/manus-storage/image_3_0dfd79bb_48f31c14.jpg", "/manus-storage/image_4_bc881169_531c47f1.jpg", "/manus-storage/image_5_3e21d1f5_b940b662.jpg", "/manus-storage/image_6_d8da3693_682ce15a.jpg", "/manus-storage/image_7_1ca9c627_523c365e.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1734,8 +1734,8 @@ export const generateAllCases = (): CaseItem[] => {
       "精细工艺",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_e632fe17_ab221ae9.jpg",
-    "images": ["/manus-storage/image_1_e632fe17_ab221ae9.jpg", "/manus-storage/image_2_63f50782_f840e2aa.jpg", "/manus-storage/image_3_5c08772e_e7d24eb1.jpg", "/manus-storage/image_4_39629b75_3dc172c8.jpg", "/manus-storage/image_5_995b1a28_cb212730.jpg", "/manus-storage/image_6_7e8fd3ef_cbb8c708.jpg", "/manus-storage/image_7_b6531a01_79a8e7f7.jpg"],
+    "image": "/manus-storage/image_1_e632fe17_9a28a6f0.jpg",
+    "images": ["/manus-storage/image_1_e632fe17_9a28a6f0.jpg", "/manus-storage/image_2_63f50782_ea2003bc.jpg", "/manus-storage/image_3_5c08772e_1c8759e1.jpg", "/manus-storage/image_4_39629b75_5c654493.jpg", "/manus-storage/image_5_995b1a28_4a823dfc.jpg", "/manus-storage/image_6_7e8fd3ef_36667f63.jpg", "/manus-storage/image_7_b6531a01_a796e151.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1757,8 +1757,8 @@ export const generateAllCases = (): CaseItem[] => {
       "灯箱亮化",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_05fc0fed_510ab33c.jpg",
-    "images": ["/manus-storage/image_1_05fc0fed_510ab33c.jpg", "/manus-storage/image_2_e6772b10_5269a402.jpg", "/manus-storage/image_3_e3f5f442_3e674967.jpg", "/manus-storage/image_4_5e0a144a_b3729d80.jpg", "/manus-storage/image_5_41a17473_df04feae.jpg", "/manus-storage/image_6_40858f0b_7881f316.jpg", "/manus-storage/image_7_adf7f3ea_7595325b.jpg", "/manus-storage/image_8_a4957115_a2b30393.jpg"],
+    "image": "/manus-storage/image_1_05fc0fed_86a63eb3.jpg",
+    "images": ["/manus-storage/image_1_05fc0fed_86a63eb3.jpg", "/manus-storage/image_2_e6772b10_175d3299.jpg", "/manus-storage/image_3_e3f5f442_dc42e57e.jpg", "/manus-storage/image_4_5e0a144a_175dbb7a.jpg", "/manus-storage/image_5_41a17473_c2e07c67.jpg", "/manus-storage/image_6_40858f0b_70c04dad.jpg", "/manus-storage/image_7_adf7f3ea_6e8200ce.jpg", "/manus-storage/image_8_a4957115_6528b33a.jpg"],
     "isFeatured": true,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1780,8 +1780,8 @@ export const generateAllCases = (): CaseItem[] => {
       "灯箱亮化",
       "智能控制"
     ],
-    "image": "/manus-storage/image_1_e9b3d3d8_205af2cb.jpg",
-    "images": ["/manus-storage/image_1_e9b3d3d8_205af2cb.jpg", "/manus-storage/image_2_d1e0c6b2_04729102.jpg", "/manus-storage/image_3_231ef95c_cffaaee2.jpg", "/manus-storage/image_4_940c0405_49352692.jpg", "/manus-storage/image_5_5d7b839e_2b02af07.jpg", "/manus-storage/image_6_2c735c8c_118150a8.jpg", "/manus-storage/image_7_687825f6_735a5dc6.jpg", "/manus-storage/image_8_56d69d5f_949398aa.jpg", "/manus-storage/image_9_5f8331f5_c418c1ce.jpg", "/manus-storage/image_10_e4d8f434_215a59d7.jpg", "/manus-storage/image_11_4ae74665_ba212337.jpg", "/manus-storage/image_12_5acb4f03_157f30a2.jpg"],
+    "image": "/manus-storage/image_1_e9b3d3d8_f9d0ec3a.jpg",
+    "images": ["/manus-storage/image_1_e9b3d3d8_f9d0ec3a.jpg", "/manus-storage/image_2_d1e0c6b2_57c8aa10.jpg", "/manus-storage/image_3_231ef95c_3538f802.jpg", "/manus-storage/image_4_940c0405_3de94dba.jpg", "/manus-storage/image_5_5d7b839e_a9263f8c.jpg", "/manus-storage/image_6_2c735c8c_db7a083f.jpg", "/manus-storage/image_7_687825f6_5718b959.jpg", "/manus-storage/image_8_56d69d5f_296cd103.jpg", "/manus-storage/image_9_5f8331f5_8a9f4ac7.jpg", "/manus-storage/image_10_e4d8f434_aa770ea3.jpg", "/manus-storage/image_11_4ae74665_e4059cad.jpg", "/manus-storage/image_12_5acb4f03_eecb8105.jpg"],
     "isFeatured": true,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1805,8 +1805,8 @@ export const generateAllCases = (): CaseItem[] => {
       "金属结构",
       "智能控制"
     ],
-    "image": "/manus-storage/image_1_77972f0f_d75280a3.jpg",
-    "images": ["/manus-storage/image_1_77972f0f_d75280a3.jpg", "/manus-storage/image_2_f6f79ef7_1d1300cb.jpg", "/manus-storage/image_3_1e94eef0_55ad2ae7.jpg", "/manus-storage/image_4_6937f2f7_0f5e3780.jpg"],
+    "image": "/manus-storage/image_1_77972f0f_5d598596.jpg",
+    "images": ["/manus-storage/image_1_77972f0f_5d598596.jpg", "/manus-storage/image_2_f6f79ef7_c51dd6fa.jpg", "/manus-storage/image_3_1e94eef0_8f464582.jpg", "/manus-storage/image_4_6937f2f7_6f310f7f.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1829,8 +1829,8 @@ export const generateAllCases = (): CaseItem[] => {
       "智能控制",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_d5fb4ddf_14a290cb.jpg",
-    "images": ["/manus-storage/image_1_d5fb4ddf_14a290cb.jpg", "/manus-storage/image_2_29d86ddd_20359bbb.jpg", "/manus-storage/image_3_4003860e_048d0589.jpg", "/manus-storage/image_4_4ad48990_641b1c4a.jpg", "/manus-storage/image_5_81dfc224_7eee36a7.jpg"],
+    "image": "/manus-storage/image_1_d5fb4ddf_36d6a2d2.jpg",
+    "images": ["/manus-storage/image_1_d5fb4ddf_36d6a2d2.jpg", "/manus-storage/image_2_29d86ddd_7775487c.jpg", "/manus-storage/image_3_4003860e_e7df1933.jpg", "/manus-storage/image_4_4ad48990_611b9d37.jpg", "/manus-storage/image_5_81dfc224_0862e29d.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1852,8 +1852,8 @@ export const generateAllCases = (): CaseItem[] => {
       "精细工艺",
       "智能控制"
     ],
-    "image": "/manus-storage/image_1_3ed993be_d7586f8c.jpg",
-    "images": ["/manus-storage/image_1_3ed993be_d7586f8c.jpg", "/manus-storage/image_2_781f41b7_67b7ed28.jpg", "/manus-storage/image_3_08552da1_380e9c60.jpg", "/manus-storage/image_4_f8b4585c_c3a3e493.jpg", "/manus-storage/image_5_71e6ff9b_f23b445f.jpg", "/manus-storage/image_6_d465573e_ea1bd866.jpg", "/manus-storage/image_7_d9607048_351f8d30.jpg", "/manus-storage/image_8_5a30da91_639137b2.jpg"],
+    "image": "/manus-storage/image_1_3ed993be_7883714e.jpg",
+    "images": ["/manus-storage/image_1_3ed993be_7883714e.jpg", "/manus-storage/image_2_781f41b7_51b69023.jpg", "/manus-storage/image_3_08552da1_4dcce178.jpg", "/manus-storage/image_4_f8b4585c_e3d73269.jpg", "/manus-storage/image_5_71e6ff9b_369e35e4.jpg", "/manus-storage/image_6_d465573e_ca900ae3.jpg", "/manus-storage/image_7_d9607048_67cfa75c.jpg", "/manus-storage/image_8_5a30da91_5c0e3ad7.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1876,8 +1876,8 @@ export const generateAllCases = (): CaseItem[] => {
       "智能控制",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_38c2afe7_f01a5326.jpg",
-    "images": ["/manus-storage/image_1_38c2afe7_f01a5326.jpg", "/manus-storage/image_2_cceb839f_0f887e28.jpg", "/manus-storage/image_3_6eedd46c_2f835c40.jpg", "/manus-storage/image_4_63add9c9_b055defc.jpg", "/manus-storage/image_5_21d5475b_de385e2c.jpg", "/manus-storage/image_6_bd8e791c_6f5cc25a.jpg", "/manus-storage/image_7_700a2abe_44a4bcd8.jpg", "/manus-storage/image_8_863bc250_bc845526.jpg", "/manus-storage/image_9_969a2cc1_7e4cd276.jpg", "/manus-storage/image_10_0c184633_e7afc34d.jpg"],
+    "image": "/manus-storage/image_1_38c2afe7_388c7fb9.jpg",
+    "images": ["/manus-storage/image_1_38c2afe7_388c7fb9.jpg", "/manus-storage/image_2_cceb839f_0e1f391a.jpg", "/manus-storage/image_3_6eedd46c_99a2034c.jpg", "/manus-storage/image_4_63add9c9_7dd21480.jpg", "/manus-storage/image_5_21d5475b_bfbe1f60.jpg", "/manus-storage/image_6_bd8e791c_d442e147.jpg", "/manus-storage/image_7_700a2abe_a106a603.jpg", "/manus-storage/image_8_863bc250_74cacbc9.jpg", "/manus-storage/image_9_969a2cc1_d95b257d.jpg", "/manus-storage/image_10_0c184633_75de6bfe.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1900,8 +1900,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "智能控制"
     ],
-    "image": "/manus-storage/image_1_82acc734_33d9a85c.jpg",
-    "images": ["/manus-storage/image_1_82acc734_33d9a85c.jpg", "/manus-storage/image_2_d7b72ecd_fbed3da2.jpg", "/manus-storage/image_3_461408ea_8e1565d1.jpg", "/manus-storage/image_4_19a6bb1c_fc286b12.jpg", "/manus-storage/image_5_1025ece5_489dc553.jpg"],
+    "image": "/manus-storage/image_1_82acc734_2dfb4c1d.jpg",
+    "images": ["/manus-storage/image_1_82acc734_2dfb4c1d.jpg", "/manus-storage/image_2_d7b72ecd_481ea753.jpg", "/manus-storage/image_3_461408ea_90c2e03e.jpg", "/manus-storage/image_4_19a6bb1c_d57f0df2.jpg", "/manus-storage/image_5_1025ece5_1dfa738f.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1923,8 +1923,8 @@ export const generateAllCases = (): CaseItem[] => {
       "金属结构",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_1d167485_e436969a.jpg",
-    "images": ["/manus-storage/image_1_1d167485_e436969a.jpg", "/manus-storage/image_2_5dbf272e_e120e350.jpg", "/manus-storage/image_3_ea7dcdde_62003f81.jpg", "/manus-storage/image_4_bc97d734_ae05ce81.jpg", "/manus-storage/image_5_ec6c380b_88297a11.jpg", "/manus-storage/image_6_818c35fe_6eb1c75d.jpg", "/manus-storage/image_7_3950494e_ada7cf38.jpg", "/manus-storage/image_8_47f3ebb7_59c97cb9.jpg"],
+    "image": "/manus-storage/image_1_1d167485_dc357c64.jpg",
+    "images": ["/manus-storage/image_1_1d167485_dc357c64.jpg", "/manus-storage/image_2_5dbf272e_051f9c17.jpg", "/manus-storage/image_3_ea7dcdde_123484d7.jpg", "/manus-storage/image_4_bc97d734_95d65bfb.jpg", "/manus-storage/image_5_ec6c380b_978b3b94.jpg", "/manus-storage/image_6_818c35fe_db4336b2.jpg", "/manus-storage/image_7_3950494e_acc7d9be.jpg", "/manus-storage/image_8_47f3ebb7_65de6ea3.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1947,8 +1947,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "灯箱亮化"
     ],
-    "image": "/manus-storage/image_1_afa845e1_310be11b.jpg",
-    "images": ["/manus-storage/image_1_afa845e1_310be11b.jpg", "/manus-storage/image_2_f59f35af_4499ace7.jpg", "/manus-storage/image_3_dcca1135_938deadf.jpg"],
+    "image": "/manus-storage/image_1_afa845e1_10c8b69a.jpg",
+    "images": ["/manus-storage/image_1_afa845e1_10c8b69a.jpg", "/manus-storage/image_2_f59f35af_f452861d.jpg", "/manus-storage/image_3_dcca1135_1a51fc9c.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1970,8 +1970,8 @@ export const generateAllCases = (): CaseItem[] => {
       "精细工艺",
       "灯箱亮化"
     ],
-    "image": "/manus-storage/image_1_013dfd9f_76e00900.jpg",
-    "images": ["/manus-storage/image_1_013dfd9f_76e00900.jpg", "/manus-storage/image_2_7b23bf9a_114ea59c.jpg", "/manus-storage/image_3_c508fdf4_8561c315.jpg", "/manus-storage/image_4_a87a3588_d2abbc53.jpg", "/manus-storage/image_5_f1d324f9_e05efa82.jpg", "/manus-storage/image_6_af3d0bbb_c434f37b.jpg", "/manus-storage/image_7_b4a0324e_62596394.jpg", "/manus-storage/image_8_dc69494a_08c5f612.jpg", "/manus-storage/image_9_0674494d_35889fd1.jpg", "/manus-storage/image_10_f453e3ab_9fbeacc9.jpg", "/manus-storage/image_11_b424b77c_6f650d1c.jpg", "/manus-storage/image_12_b8ebf57c_ef4b37a9.jpg", "/manus-storage/image_13_533531b5_12f9118c.jpg", "/manus-storage/image_14_2912e930_3171d69c.jpg", "/manus-storage/image_15_91601d7c_39fe8e20.jpg"],
+    "image": "/manus-storage/image_1_013dfd9f_21efc722.jpg",
+    "images": ["/manus-storage/image_1_013dfd9f_21efc722.jpg", "/manus-storage/image_2_7b23bf9a_ed0ad982.jpg", "/manus-storage/image_3_c508fdf4_7a76c894.jpg", "/manus-storage/image_4_a87a3588_81b2a59a.jpg", "/manus-storage/image_5_f1d324f9_90d5d4b0.jpg", "/manus-storage/image_6_af3d0bbb_18c76c89.jpg", "/manus-storage/image_7_b4a0324e_0fa55588.jpg", "/manus-storage/image_8_dc69494a_5e94ed80.jpg", "/manus-storage/image_9_0674494d_e0c0c271.jpg", "/manus-storage/image_10_f453e3ab_a7e2d70a.jpg", "/manus-storage/image_11_b424b77c_930daa55.jpg", "/manus-storage/image_12_b8ebf57c_1d134ac7.jpg", "/manus-storage/image_13_533531b5_aed40e9e.jpg", "/manus-storage/image_14_2912e930_af52d90e.jpg", "/manus-storage/image_15_91601d7c_0381bfce.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -1993,8 +1993,8 @@ export const generateAllCases = (): CaseItem[] => {
       "智能控制",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_3ad3893e_91d7e464.jpg",
-    "images": ["/manus-storage/image_1_3ad3893e_91d7e464.jpg", "/manus-storage/image_2_ec899f09_1a92f228.jpg", "/manus-storage/image_3_d8a34b6a_23ce27f7.jpg", "/manus-storage/image_4_9ecca735_80b6008c.jpg", "/manus-storage/image_5_45d88a53_499549c9.jpg", "/manus-storage/image_6_6c4533c6_58e298ff.jpg", "/manus-storage/image_7_2aa12c6e_d556df76.jpg", "/manus-storage/image_8_55ca16e0_a2b5a66f.jpg", "/manus-storage/image_9_fe0b1235_d82d1194.jpg", "/manus-storage/image_10_39742a22_4753cc74.jpg", "/manus-storage/image_11_ae4a5e7c_927296fe.jpg", "/manus-storage/image_12_02a12836_a289829a.jpg", "/manus-storage/image_13_7cdec128_2301a0a9.jpg", "/manus-storage/image_14_a9a9fef8_d4cdfa48.jpg", "/manus-storage/image_15_e024e8bb_a82fe5c0.jpg", "/manus-storage/image_16_bcfcda92_ceadc74a.jpg", "/manus-storage/image_17_da13cc68_739943c8.jpg", "/manus-storage/image_18_66ccfbae_2edac60e.jpg", "/manus-storage/image_19_0cdf4cdb_0c8749d3.jpg", "/manus-storage/image_20_2772b2af_271dcdea.jpg", "/manus-storage/image_21_fe198e97_ac7a10a3.jpg", "/manus-storage/image_22_3339a6b3_ab05cb36.jpg", "/manus-storage/image_23_614df48a_3ee7099b.jpg", "/manus-storage/image_24_f3919df9_2157cb3a.jpg"],
+    "image": "/manus-storage/image_1_3ad3893e_d5a7f1b1.jpg",
+    "images": ["/manus-storage/image_1_3ad3893e_d5a7f1b1.jpg", "/manus-storage/image_2_ec899f09_fc329d36.jpg", "/manus-storage/image_3_d8a34b6a_78e1bcbb.jpg", "/manus-storage/image_4_9ecca735_864db35c.jpg", "/manus-storage/image_5_45d88a53_07953f26.jpg", "/manus-storage/image_6_6c4533c6_2645fcc4.jpg", "/manus-storage/image_7_2aa12c6e_9f1728e2.jpg", "/manus-storage/image_8_55ca16e0_a53de388.jpg", "/manus-storage/image_9_fe0b1235_3c370585.jpg", "/manus-storage/image_10_39742a22_2eb27d17.jpg", "/manus-storage/image_11_ae4a5e7c_62e7b49f.jpg", "/manus-storage/image_12_02a12836_8af0d61d.jpg", "/manus-storage/image_13_7cdec128_88edf3fa.jpg", "/manus-storage/image_14_a9a9fef8_160062e2.jpg", "/manus-storage/image_15_e024e8bb_472e4bc9.jpg", "/manus-storage/image_16_bcfcda92_3cdca79d.jpg", "/manus-storage/image_17_da13cc68_68c45133.jpg", "/manus-storage/image_18_66ccfbae_d98b5d32.jpg", "/manus-storage/image_19_0cdf4cdb_7f3eaf39.jpg", "/manus-storage/image_20_2772b2af_dac5a84f.jpg", "/manus-storage/image_21_fe198e97_4c4e4048.jpg", "/manus-storage/image_22_3339a6b3_226b1187.jpg", "/manus-storage/image_23_614df48a_442082f9.jpg", "/manus-storage/image_24_f3919df9_40e962fd.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2019,8 +2019,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_907dfd92_ecf56a85.jpg",
-    "images": ["/manus-storage/image_1_907dfd92_ecf56a85.jpg", "/manus-storage/image_2_97a179fb_2b7f2c65.jpg", "/manus-storage/image_3_9b9b48e8_5bbfe917.jpg", "/manus-storage/image_4_74a4da42_bf39882b.jpg", "/manus-storage/image_5_8ea36568_5aad6981.jpg", "/manus-storage/image_6_d8ac73be_2c44be45.jpg", "/manus-storage/image_7_950e1792_01ddbb84.jpg", "/manus-storage/image_8_3fd5a0af_499ae52f.jpg", "/manus-storage/image_9_284d2146_986b495b.jpg", "/manus-storage/image_10_5fdfefcb_05a2988b.jpg"],
+    "image": "/manus-storage/image_1_907dfd92_45c56402.jpg",
+    "images": ["/manus-storage/image_1_907dfd92_45c56402.jpg", "/manus-storage/image_2_97a179fb_d120042a.jpg", "/manus-storage/image_3_9b9b48e8_8db4f49a.jpg", "/manus-storage/image_4_74a4da42_1d0a19c6.jpg", "/manus-storage/image_5_8ea36568_d43e2b3f.jpg", "/manus-storage/image_6_d8ac73be_beb92e78.jpg", "/manus-storage/image_7_950e1792_26b49f8b.jpg", "/manus-storage/image_8_3fd5a0af_edb6b717.jpg", "/manus-storage/image_9_284d2146_e6080df7.jpg", "/manus-storage/image_10_5fdfefcb_16a39dda.jpg"],
     "isFeatured": true,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2045,8 +2045,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_1b519e33_6ffe2eea.jpg",
-    "images": ["/manus-storage/image_1_1b519e33_6ffe2eea.jpg", "/manus-storage/image_2_eecc77a0_ea1a9cc6.jpg", "/manus-storage/image_3_25ec5545_d1a40cbf.jpg", "/manus-storage/image_4_5de8d98f_9fde309b.jpg", "/manus-storage/image_5_b4d4af27_340595ad.jpg", "/manus-storage/image_6_dd27112b_0f87a7d1.jpg", "/manus-storage/image_7_5d2a9d24_440933d7.jpg", "/manus-storage/image_8_72bd0dc2_1529ebba.jpg"],
+    "image": "/manus-storage/image_1_1b519e33_395f461d.jpg",
+    "images": ["/manus-storage/image_1_1b519e33_395f461d.jpg", "/manus-storage/image_2_eecc77a0_801f9d25.jpg", "/manus-storage/image_3_25ec5545_d8fbc2cd.jpg", "/manus-storage/image_4_5de8d98f_bcf0aa64.jpg", "/manus-storage/image_5_b4d4af27_277d725e.jpg", "/manus-storage/image_6_dd27112b_4794e876.jpg", "/manus-storage/image_7_5d2a9d24_46f8b3e8.jpg", "/manus-storage/image_8_72bd0dc2_234df83e.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2071,8 +2071,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_f330b2b9_dfe9c2b4.jpg",
-    "images": ["/manus-storage/image_1_f330b2b9_dfe9c2b4.jpg", "/manus-storage/image_2_b71b882b_95e336a0.jpg", "/manus-storage/image_3_0312234e_ebe80a05.jpg", "/manus-storage/image_4_f28f51ec_39854482.jpg", "/manus-storage/image_5_8d00b5e3_25d81952.jpg", "/manus-storage/image_6_526edc6b_b8b5d9ba.jpg", "/manus-storage/image_7_ff55b047_0c4af540.jpg", "/manus-storage/image_8_01e9c266_edc01cea.jpg", "/manus-storage/image_9_851b3c47_b40bc343.jpg", "/manus-storage/image_10_2c550166_ce28c519.jpg"],
+    "image": "/manus-storage/image_1_f330b2b9_546c2b4e.jpg",
+    "images": ["/manus-storage/image_1_f330b2b9_546c2b4e.jpg", "/manus-storage/image_2_b71b882b_3b64d5d6.jpg", "/manus-storage/image_3_0312234e_f298f261.jpg", "/manus-storage/image_4_f28f51ec_61b48a82.jpg", "/manus-storage/image_5_8d00b5e3_cd135ad3.jpg", "/manus-storage/image_6_526edc6b_9d60ba79.jpg", "/manus-storage/image_7_ff55b047_c1a07936.jpg", "/manus-storage/image_8_01e9c266_47a4b66e.jpg", "/manus-storage/image_9_851b3c47_9f683b12.jpg", "/manus-storage/image_10_2c550166_d7a135be.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2099,8 +2099,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "金属结构"
     ],
-    "image": "/manus-storage/image_1_2a2a8c86_ce7958a8.jpg",
-    "images": ["/manus-storage/image_1_2a2a8c86_ce7958a8.jpg", "/manus-storage/image_2_2f951274_e313ce83.jpg", "/manus-storage/image_3_1af87c97_48fe55fe.jpg", "/manus-storage/image_4_b41013fb_7c33bc06.jpg", "/manus-storage/image_5_8b0ec4cf_afb238b7.jpg", "/manus-storage/image_6_dd55d045_07d54c76.jpg", "/manus-storage/image_7_79874f8a_324bdabc.jpg", "/manus-storage/image_8_c7d2576d_a8b6755c.jpg", "/manus-storage/image_9_57f15d1e_5dadb1b8.jpg"],
+    "image": "/manus-storage/image_1_2a2a8c86_b3e6be65.jpg",
+    "images": ["/manus-storage/image_1_2a2a8c86_b3e6be65.jpg", "/manus-storage/image_2_2f951274_e7d18db8.jpg", "/manus-storage/image_3_1af87c97_8a0f1e4a.jpg", "/manus-storage/image_4_b41013fb_9e0036d5.jpg", "/manus-storage/image_5_8b0ec4cf_bcf38f24.jpg", "/manus-storage/image_6_dd55d045_06eb7147.jpg", "/manus-storage/image_7_79874f8a_0c4b6819.jpg", "/manus-storage/image_8_c7d2576d_2a1a0b75.jpg", "/manus-storage/image_9_57f15d1e_b9cbaf20.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2126,8 +2126,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_8325fd8b_177453d8.jpg",
-    "images": ["/manus-storage/image_1_8325fd8b_177453d8.jpg", "/manus-storage/image_2_f49c90b1_fde1269c.jpg", "/manus-storage/image_3_59ac6f8e_823d405f.jpg", "/manus-storage/image_4_2b7719b5_e93d3c98.jpg", "/manus-storage/image_5_b9215bf7_e88a5b34.jpg", "/manus-storage/image_6_17c8dbfa_df1514e4.jpg", "/manus-storage/image_7_f387e5ca_040809cd.jpg", "/manus-storage/image_8_51db0e03_bbf57d79.jpg", "/manus-storage/image_9_12efbfac_a959cdaa.jpg"],
+    "image": "/manus-storage/image_1_8325fd8b_29078ff5.jpg",
+    "images": ["/manus-storage/image_1_8325fd8b_29078ff5.jpg", "/manus-storage/image_2_f49c90b1_e9a07e17.jpg", "/manus-storage/image_3_59ac6f8e_567d34eb.jpg", "/manus-storage/image_4_2b7719b5_6d791b2f.jpg", "/manus-storage/image_5_b9215bf7_e366e534.jpg", "/manus-storage/image_6_17c8dbfa_2d6aefc4.jpg", "/manus-storage/image_7_f387e5ca_c2910feb.jpg", "/manus-storage/image_8_51db0e03_813cf2d8.jpg", "/manus-storage/image_9_12efbfac_8769ea29.jpg"],
     "isFeatured": true,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2152,8 +2152,8 @@ export const generateAllCases = (): CaseItem[] => {
       "灯箱亮化",
       "金属结构"
     ],
-    "image": "/manus-storage/image_1_3c158206_d2d718b5.jpg",
-    "images": ["/manus-storage/image_1_3c158206_d2d718b5.jpg", "/manus-storage/image_2_c1254952_8b7ae5c0.jpg", "/manus-storage/image_3_89643225_67bdd8c5.jpg", "/manus-storage/image_4_a533abb3_115382b1.jpg", "/manus-storage/image_5_aea5b6cd_d79d981c.jpg", "/manus-storage/image_6_52901624_48c9f0a9.jpg"],
+    "image": "/manus-storage/image_1_3c158206_6a2059e4.jpg",
+    "images": ["/manus-storage/image_1_3c158206_6a2059e4.jpg", "/manus-storage/image_2_c1254952_8b3bd9f4.jpg", "/manus-storage/image_3_89643225_9041cd7b.jpg", "/manus-storage/image_4_a533abb3_141f0be4.jpg", "/manus-storage/image_5_aea5b6cd_b61b4487.jpg", "/manus-storage/image_6_52901624_014ae92f.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2178,8 +2178,8 @@ export const generateAllCases = (): CaseItem[] => {
       "智能控制",
       "灯箱亮化"
     ],
-    "image": "/manus-storage/image_1_4eb265ca_4b06f931.jpg",
-    "images": ["/manus-storage/image_1_4eb265ca_4b06f931.jpg", "/manus-storage/image_2_addb692c_cc452132.jpg", "/manus-storage/image_3_554e06d1_1dad33b7.jpg", "/manus-storage/image_4_89900762_54fdd0fa.jpg", "/manus-storage/image_5_fba85db1_6efee1e7.jpg", "/manus-storage/image_6_78f4c864_7d1ed1ae.jpg", "/manus-storage/image_7_578db72f_aa0cb531.jpg"],
+    "image": "/manus-storage/image_1_4eb265ca_18027fc1.jpg",
+    "images": ["/manus-storage/image_1_4eb265ca_18027fc1.jpg", "/manus-storage/image_2_addb692c_729c41df.jpg", "/manus-storage/image_3_554e06d1_563eeff8.jpg", "/manus-storage/image_4_89900762_3acff2ad.jpg", "/manus-storage/image_5_fba85db1_223420a6.jpg", "/manus-storage/image_6_78f4c864_44ad1d3d.jpg", "/manus-storage/image_7_578db72f_90107511.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2204,8 +2204,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_c81d3605_01a959b4.jpg",
-    "images": ["/manus-storage/image_1_c81d3605_01a959b4.jpg", "/manus-storage/image_2_24eefee6_9448f4c0.jpg", "/manus-storage/image_3_ed4a009f_8a59b753.jpg", "/manus-storage/image_4_4c482b72_caf95124.jpg", "/manus-storage/image_5_7c4c0115_efc41a6e.jpg", "/manus-storage/image_6_d804b963_a43acf67.jpg", "/manus-storage/image_7_48e70e29_ed1477dd.jpg", "/manus-storage/image_8_baa5e731_a0f02591.jpg", "/manus-storage/image_9_156bd312_761da4bc.jpg", "/manus-storage/image_10_cff03071_b6bad188.jpg", "/manus-storage/image_11_e3511ce5_76fceca8.jpg", "/manus-storage/image_12_57aa5e94_71da495c.jpg", "/manus-storage/image_13_9cae7e5e_dab43281.jpg", "/manus-storage/image_14_b9767dc8_9d59a07b.jpg", "/manus-storage/image_15_9134705b_3f762d46.jpg", "/manus-storage/image_16_c64860d9_54f64045.jpg", "/manus-storage/image_17_50a06bca_af04bff1.jpg", "/manus-storage/image_18_0a692fa1_c512bda9.jpg", "/manus-storage/image_19_20c18e6f_74425eec.jpg", "/manus-storage/image_20_482f2add_6bf1ac1c.jpg", "/manus-storage/image_21_4a0e460d_0ac49a9f.jpg", "/manus-storage/image_22_7ceb2d36_121ab602.jpg", "/manus-storage/image_23_9c22e6fe_8abb4108.jpg", "/manus-storage/image_24_02c8baec_4690000a.jpg", "/manus-storage/image_25_dad1c886_d8710445.jpg", "/manus-storage/image_26_c28a2d75_3e31a8cc.jpg", "/manus-storage/image_27_698115ec_2cab9845.jpg", "/manus-storage/image_28_5815774c_829bea88.jpg", "/manus-storage/image_29_392c6ab4_49142599.jpg", "/manus-storage/image_30_60a74357_0191ebfe.jpg", "/manus-storage/image_31_449a13c0_7ec4bce9.jpg", "/manus-storage/image_32_b0d7759d_8207d420.jpg", "/manus-storage/image_33_9ad58d1a_cab613c4.jpg", "/manus-storage/image_34_4e29bbac_cd0cdf86.jpg", "/manus-storage/image_35_0645b183_7e8c1fde.jpg", "/manus-storage/image_36_d7d87a44_62ab8751.jpg", "/manus-storage/image_37_6c72a11c_62d9d373.jpg", "/manus-storage/image_38_598a8acc_403ca787.jpg", "/manus-storage/image_39_758e1afb_8b308a54.jpg", "/manus-storage/image_40_a798d48c_55c38518.jpg", "/manus-storage/image_41_057a9fb9_37e82d5a.jpg", "/manus-storage/image_42_2336fb1e_46c05ca1.jpg"],
+    "image": "/manus-storage/image_1_c81d3605_a551e474.jpg",
+    "images": ["/manus-storage/image_1_c81d3605_a551e474.jpg", "/manus-storage/image_2_24eefee6_8e495f42.jpg", "/manus-storage/image_3_ed4a009f_04cff2c9.jpg", "/manus-storage/image_4_4c482b72_b90680ec.jpg", "/manus-storage/image_5_7c4c0115_df4eaa6d.jpg", "/manus-storage/image_6_d804b963_682a1c91.jpg", "/manus-storage/image_7_48e70e29_6b95996c.jpg", "/manus-storage/image_8_baa5e731_e8ca25cf.jpg", "/manus-storage/image_9_156bd312_915f4ec1.jpg", "/manus-storage/image_10_cff03071_217f7a5e.jpg", "/manus-storage/image_11_e3511ce5_1e1fa3e9.jpg", "/manus-storage/image_12_57aa5e94_54914891.jpg", "/manus-storage/image_13_9cae7e5e_9c126e07.jpg", "/manus-storage/image_14_b9767dc8_c4de773c.jpg", "/manus-storage/image_15_9134705b_f2cbba0d.jpg", "/manus-storage/image_16_c64860d9_ff92c645.jpg", "/manus-storage/image_17_50a06bca_e1c3bf7d.jpg", "/manus-storage/image_18_0a692fa1_badc2320.jpg", "/manus-storage/image_19_20c18e6f_75ff54e9.jpg", "/manus-storage/image_20_482f2add_67d7468e.jpg", "/manus-storage/image_21_4a0e460d_e7453a5c.jpg", "/manus-storage/image_22_7ceb2d36_27986647.jpg", "/manus-storage/image_23_9c22e6fe_752781bf.jpg", "/manus-storage/image_24_02c8baec_58dd8e40.jpg", "/manus-storage/image_25_dad1c886_ff92cab9.jpg", "/manus-storage/image_26_c28a2d75_8ec49f33.jpg", "/manus-storage/image_27_698115ec_ac693358.jpg", "/manus-storage/image_28_5815774c_822ce3a6.jpg", "/manus-storage/image_29_392c6ab4_fef937a2.jpg", "/manus-storage/image_30_60a74357_525df345.jpg", "/manus-storage/image_31_449a13c0_028d1009.jpg", "/manus-storage/image_32_b0d7759d_978fb674.jpg", "/manus-storage/image_33_9ad58d1a_da246269.jpg", "/manus-storage/image_34_4e29bbac_fc4cdda8.jpg", "/manus-storage/image_35_0645b183_4d8db933.jpg", "/manus-storage/image_36_d7d87a44_e2da0b7d.jpg", "/manus-storage/image_37_6c72a11c_b734f857.jpg", "/manus-storage/image_38_598a8acc_7d1a68dd.jpg", "/manus-storage/image_39_758e1afb_3b53562e.jpg", "/manus-storage/image_40_a798d48c_4bb142af.jpg", "/manus-storage/image_41_057a9fb9_ebf09288.jpg", "/manus-storage/image_42_2336fb1e_503625e2.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2230,8 +2230,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_a71e7bc1_70ce7319.jpg",
-    "images": ["/manus-storage/image_1_a71e7bc1_70ce7319.jpg"],
+    "image": "/manus-storage/image_1_a71e7bc1_ad8a650c.jpg",
+    "images": ["/manus-storage/image_1_a71e7bc1_ad8a650c.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2256,8 +2256,8 @@ export const generateAllCases = (): CaseItem[] => {
       "精细工艺",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_9d86d7e0_ed77e13f.jpg",
-    "images": ["/manus-storage/image_1_9d86d7e0_ed77e13f.jpg", "/manus-storage/image_2_6fccfdc4_9fb61412.jpg", "/manus-storage/image_3_3f73cdc3_2bfddcf0.jpg", "/manus-storage/image_4_a41cd0f5_b06811eb.jpg"],
+    "image": "/manus-storage/image_1_9d86d7e0_49ee14c4.jpg",
+    "images": ["/manus-storage/image_1_9d86d7e0_49ee14c4.jpg", "/manus-storage/image_2_6fccfdc4_d89cc16b.jpg", "/manus-storage/image_3_3f73cdc3_12e5fa9e.jpg", "/manus-storage/image_4_a41cd0f5_4fbe3ec2.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2281,8 +2281,8 @@ export const generateAllCases = (): CaseItem[] => {
       "金属结构",
       "智能控制"
     ],
-    "image": "/manus-storage/image_1_15f1d5e6_11f9c88c.jpg",
-    "images": ["/manus-storage/image_1_15f1d5e6_11f9c88c.jpg", "/manus-storage/image_2_1aece6e0_593939b7.jpg", "/manus-storage/image_3_02c6f454_4a233dd5.jpg", "/manus-storage/image_4_8928cbaa_e0c39548.jpg", "/manus-storage/image_5_82f91fbc_5ba2cbdc.jpg", "/manus-storage/image_6_9f20e22d_6f3d0988.jpg", "/manus-storage/image_7_543d81ad_07c61fd0.jpg", "/manus-storage/image_8_855e30dd_74b3fc70.jpg", "/manus-storage/image_9_3a3211d8_0cecb265.jpg", "/manus-storage/image_10_c59c346c_46ac3f57.jpg", "/manus-storage/image_11_8e3694d1_23e8cc68.jpg", "/manus-storage/image_12_e54424d7_308f01c1.jpg", "/manus-storage/image_13_991855d3_c4a26a7d.jpg", "/manus-storage/image_14_9c5df473_621ee20c.jpg", "/manus-storage/image_15_acdeced5_33840031.jpg", "/manus-storage/image_16_ce7355a3_4f1073ea.jpg", "/manus-storage/image_17_ec34b0a5_6f7106e3.jpg", "/manus-storage/image_18_1dd99843_608dc59e.jpg", "/manus-storage/image_19_ab700c5a_58ec1eed.jpg", "/manus-storage/image_20_cdf37c10_8e047ec1.jpg", "/manus-storage/image_21_f3aadd50_0879eb9e.jpg", "/manus-storage/image_22_2a73c50f_7cfc1970.jpg", "/manus-storage/image_23_93cddb9a_a1b42a64.jpg", "/manus-storage/image_24_605c2013_68bee38c.jpg", "/manus-storage/image_25_6c94ceb8_bbc3740e.jpg"],
+    "image": "/manus-storage/image_1_15f1d5e6_ec8f8f21.jpg",
+    "images": ["/manus-storage/image_1_15f1d5e6_ec8f8f21.jpg", "/manus-storage/image_2_1aece6e0_a994a5c9.jpg", "/manus-storage/image_3_02c6f454_7300245b.jpg", "/manus-storage/image_4_8928cbaa_4d713e2f.jpg", "/manus-storage/image_5_82f91fbc_466f78cf.jpg", "/manus-storage/image_6_9f20e22d_fc349b31.jpg", "/manus-storage/image_7_543d81ad_f0e20f0f.jpg", "/manus-storage/image_8_855e30dd_85de7364.jpg", "/manus-storage/image_9_3a3211d8_a2432d96.jpg", "/manus-storage/image_10_c59c346c_20491361.jpg", "/manus-storage/image_11_8e3694d1_e6591e0e.jpg", "/manus-storage/image_12_e54424d7_a8275528.jpg", "/manus-storage/image_13_991855d3_6d33833d.jpg", "/manus-storage/image_14_9c5df473_5dcf1bc5.jpg", "/manus-storage/image_15_acdeced5_a248fd0b.jpg", "/manus-storage/image_16_ce7355a3_8e9dd929.jpg", "/manus-storage/image_17_ec34b0a5_53145f2b.jpg", "/manus-storage/image_18_1dd99843_912c565c.jpg", "/manus-storage/image_19_ab700c5a_207e5f31.jpg", "/manus-storage/image_20_cdf37c10_f2c4cf9a.jpg", "/manus-storage/image_21_f3aadd50_7bb74093.jpg", "/manus-storage/image_22_2a73c50f_6a0f3b43.jpg", "/manus-storage/image_23_93cddb9a_b1a64310.jpg", "/manus-storage/image_24_605c2013_f93d9da1.jpg", "/manus-storage/image_25_6c94ceb8_64621398.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2307,8 +2307,8 @@ export const generateAllCases = (): CaseItem[] => {
       "金属结构",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_6ff55375_36403373.jpg",
-    "images": ["/manus-storage/image_1_6ff55375_36403373.jpg", "/manus-storage/image_2_04c7d5b1_fd77afdb.jpg", "/manus-storage/image_3_f600f597_c88f3490.jpg", "/manus-storage/image_4_6285e5a2_a1d36882.jpg", "/manus-storage/image_5_79cd3297_10a64db9.jpg", "/manus-storage/image_6_6d1f70e6_f7e1d62b.jpg", "/manus-storage/image_7_b03765d5_b7184066.jpg", "/manus-storage/image_8_a6ab611d_5906cccb.jpg", "/manus-storage/image_9_fe90861f_fb058e0a.jpg", "/manus-storage/image_10_568d88f8_1647ed61.jpg", "/manus-storage/image_11_70fd4fbd_88c9ed39.jpg", "/manus-storage/image_12_4f1191f0_debde8a8.jpg", "/manus-storage/image_13_56fa7425_d1b10dc0.jpg", "/manus-storage/image_14_95e6701d_1a50ed9e.jpg", "/manus-storage/image_15_ca71d3f6_d39bca6e.jpg"],
+    "image": "/manus-storage/image_1_6ff55375_2fdbb1c1.jpg",
+    "images": ["/manus-storage/image_1_6ff55375_2fdbb1c1.jpg", "/manus-storage/image_2_04c7d5b1_d9aaac32.jpg", "/manus-storage/image_3_f600f597_211de5d3.jpg", "/manus-storage/image_4_6285e5a2_b341c104.jpg", "/manus-storage/image_5_79cd3297_914f1bce.jpg", "/manus-storage/image_6_6d1f70e6_30253e0e.jpg", "/manus-storage/image_7_b03765d5_730037ef.jpg", "/manus-storage/image_8_a6ab611d_50e59070.jpg", "/manus-storage/image_9_fe90861f_bfc5b9f8.jpg", "/manus-storage/image_10_568d88f8_922809ce.jpg", "/manus-storage/image_11_70fd4fbd_478b642a.jpg", "/manus-storage/image_12_4f1191f0_2f672d18.jpg", "/manus-storage/image_13_56fa7425_9357ea70.jpg", "/manus-storage/image_14_95e6701d_f295a112.jpg", "/manus-storage/image_15_ca71d3f6_44832906.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2332,8 +2332,8 @@ export const generateAllCases = (): CaseItem[] => {
       "金属结构",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_41661540_fbfdf9a2.jpg",
-    "images": ["/manus-storage/image_1_41661540_fbfdf9a2.jpg", "/manus-storage/image_2_c3c98008_8da0897a.jpg"],
+    "image": "/manus-storage/image_1_41661540_60b559a8.jpg",
+    "images": ["/manus-storage/image_1_41661540_60b559a8.jpg", "/manus-storage/image_2_c3c98008_5b2d933e.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2357,8 +2357,8 @@ export const generateAllCases = (): CaseItem[] => {
       "智能控制",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_ff9c7b6e_131c3a0d.jpg",
-    "images": ["/manus-storage/image_1_ff9c7b6e_131c3a0d.jpg", "/manus-storage/image_2_a2316fc0_cf3921fb.jpg", "/manus-storage/image_3_6a53d91c_7d60e3e8.jpg", "/manus-storage/image_4_e434f1c2_d1a3ff29.jpg", "/manus-storage/image_5_bac705f3_5cf00d17.jpg", "/manus-storage/image_6_1e23a6c3_40a21970.jpg", "/manus-storage/image_7_e4c97c59_4e708ff2.jpg", "/manus-storage/image_8_41aef293_195d8369.jpg", "/manus-storage/image_9_a2a7948b_b6bae56f.jpg", "/manus-storage/image_10_97e2ae04_fcd0ffbb.jpg", "/manus-storage/image_11_c0abf459_27e297ab.jpg", "/manus-storage/image_12_76c4855a_b993dbe0.jpg", "/manus-storage/image_13_8cd5e0c5_1e626b0c.jpg", "/manus-storage/image_14_5e4c2810_dce32e84.jpg", "/manus-storage/image_15_886aa16a_c7d42e1a.jpg", "/manus-storage/image_16_5e7a5931_6506053a.jpg", "/manus-storage/image_17_378bc40a_e68fa36c.jpg", "/manus-storage/image_18_dd19fff9_c204c55e.jpg", "/manus-storage/image_19_3a36fcb9_cdf7664d.jpg", "/manus-storage/image_20_87cd12a7_77a2ae16.jpg", "/manus-storage/image_21_c80580da_2f17390d.jpg", "/manus-storage/image_22_135cb7cb_2dbdebe9.jpg"],
+    "image": "/manus-storage/image_1_ff9c7b6e_a216a4df.jpg",
+    "images": ["/manus-storage/image_1_ff9c7b6e_a216a4df.jpg", "/manus-storage/image_2_a2316fc0_51b828ff.jpg", "/manus-storage/image_3_6a53d91c_782cf801.jpg", "/manus-storage/image_4_e434f1c2_bae81b5b.jpg", "/manus-storage/image_5_bac705f3_97c2ba4e.jpg", "/manus-storage/image_6_1e23a6c3_2e0f224b.jpg", "/manus-storage/image_7_e4c97c59_0c324aa6.jpg", "/manus-storage/image_8_41aef293_53040f06.jpg", "/manus-storage/image_9_a2a7948b_b7b83573.jpg", "/manus-storage/image_10_97e2ae04_f4595f65.jpg", "/manus-storage/image_11_c0abf459_364515cb.jpg", "/manus-storage/image_12_76c4855a_67509458.jpg", "/manus-storage/image_13_8cd5e0c5_f9928af8.jpg", "/manus-storage/image_14_5e4c2810_c820e0e4.jpg", "/manus-storage/image_15_886aa16a_3235a34a.jpg", "/manus-storage/image_16_5e7a5931_8ed4d5cf.jpg", "/manus-storage/image_17_378bc40a_fafcff24.jpg", "/manus-storage/image_18_dd19fff9_f9c10359.jpg", "/manus-storage/image_19_3a36fcb9_6e93cec1.jpg", "/manus-storage/image_20_87cd12a7_e3518262.jpg", "/manus-storage/image_21_c80580da_655b8de0.jpg", "/manus-storage/image_22_135cb7cb_4530575d.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2382,8 +2382,8 @@ export const generateAllCases = (): CaseItem[] => {
       "精细工艺",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_a4916ed1_4a6b9ab9.jpg",
-    "images": ["/manus-storage/image_1_a4916ed1_4a6b9ab9.jpg", "/manus-storage/image_2_5aafe0f5_2fea9858.jpg", "/manus-storage/image_3_8bbd063e_c05cb2e0.jpg", "/manus-storage/image_4_72e742cc_c12f855a.jpg", "/manus-storage/image_5_52794f7c_6242da5e.jpg", "/manus-storage/image_6_cafdf6a4_dcceb87e.jpg"],
+    "image": "/manus-storage/image_1_a4916ed1_1d61a8b2.jpg",
+    "images": ["/manus-storage/image_1_a4916ed1_1d61a8b2.jpg", "/manus-storage/image_2_5aafe0f5_2f6cfddb.jpg", "/manus-storage/image_3_8bbd063e_30996c73.jpg", "/manus-storage/image_4_72e742cc_5ed208a3.jpg", "/manus-storage/image_5_52794f7c_78672ec4.jpg", "/manus-storage/image_6_cafdf6a4_8f4ceb4f.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2407,8 +2407,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "智能控制"
     ],
-    "image": "/manus-storage/image_1_6974ab91_fbdbe25b.jpg",
-    "images": ["/manus-storage/image_1_6974ab91_fbdbe25b.jpg", "/manus-storage/image_2_7c2a7e1c_0423c98a.jpg", "/manus-storage/image_3_a2762eec_b3c58604.jpg"],
+    "image": "/manus-storage/image_1_6974ab91_433965dd.jpg",
+    "images": ["/manus-storage/image_1_6974ab91_433965dd.jpg", "/manus-storage/image_2_7c2a7e1c_c1fe14ab.jpg", "/manus-storage/image_3_a2762eec_33305c2e.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2460,8 +2460,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_ac9d6fa5_5bd06114.jpg",
-    "images": ["/manus-storage/image_1_ac9d6fa5_5bd06114.jpg", "/manus-storage/image_2_62f9f387_4213821a.jpg", "/manus-storage/image_3_0712da3f_43041e25.jpg", "/manus-storage/image_4_7545c970_0adf5527.jpg", "/manus-storage/image_5_e7883001_0ff75c9b.jpg", "/manus-storage/image_6_d24ae6df_1364b5a7.jpg", "/manus-storage/image_7_29dd2827_9e8e095e.jpg", "/manus-storage/image_8_6bc6c86d_c8217403.jpg", "/manus-storage/image_9_11218583_20766073.jpg"],
+    "image": "/manus-storage/image_1_ac9d6fa5_5978eac4.jpg",
+    "images": ["/manus-storage/image_1_ac9d6fa5_5978eac4.jpg", "/manus-storage/image_2_62f9f387_43b96559.jpg", "/manus-storage/image_3_0712da3f_9e7aa253.jpg", "/manus-storage/image_4_7545c970_bf4f6530.jpg", "/manus-storage/image_5_e7883001_cfdcdb04.jpg", "/manus-storage/image_6_d24ae6df_7ddd843e.jpg", "/manus-storage/image_7_29dd2827_216ab296.jpg", "/manus-storage/image_8_6bc6c86d_941e191d.jpg", "/manus-storage/image_9_11218583_6352b2db.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2514,8 +2514,8 @@ export const generateAllCases = (): CaseItem[] => {
       "智能控制",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_b505ad23_0794a51a.jpg",
-    "images": ["/manus-storage/image_1_b505ad23_0794a51a.jpg", "/manus-storage/image_2_bd7f64c3_ba32fedb.jpg"],
+    "image": "/manus-storage/image_1_b505ad23_010b1b1a.jpg",
+    "images": ["/manus-storage/image_1_b505ad23_010b1b1a.jpg", "/manus-storage/image_2_bd7f64c3_23d58d50.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2538,8 +2538,8 @@ export const generateAllCases = (): CaseItem[] => {
       "智能控制",
       "金属结构"
     ],
-    "image": "/manus-storage/image_1_36fda111_70df6df7.jpg",
-    "images": ["/manus-storage/image_1_36fda111_70df6df7.jpg", "/manus-storage/image_2_d7cb0359_1cb949b7.jpg", "/manus-storage/image_3_e213c71d_400ae21b.jpg", "/manus-storage/image_4_18660157_d953d465.jpg", "/manus-storage/image_5_be5968b2_640e88ea.jpg", "/manus-storage/image_6_b507cd62_a162ecac.jpg", "/manus-storage/image_7_33490712_43440bf9.jpg", "/manus-storage/image_8_636c5d74_021b093e.jpg"],
+    "image": "/manus-storage/image_1_36fda111_79461477.jpg",
+    "images": ["/manus-storage/image_1_36fda111_79461477.jpg", "/manus-storage/image_2_d7cb0359_fcdf642c.jpg", "/manus-storage/image_3_e213c71d_8fbc58aa.jpg", "/manus-storage/image_4_18660157_16807081.jpg", "/manus-storage/image_5_be5968b2_882e238f.jpg", "/manus-storage/image_6_b507cd62_424d4e8a.jpg", "/manus-storage/image_7_33490712_e5cdd25e.jpg", "/manus-storage/image_8_636c5d74_d84f93c6.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2564,8 +2564,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_47990e6d_1f1c2f1d.jpg",
-    "images": ["/manus-storage/image_1_47990e6d_1f1c2f1d.jpg", "/manus-storage/image_2_e6003c21_51aeb42c.jpg", "/manus-storage/image_3_04638f97_c463ecce.jpg", "/manus-storage/image_4_c3dbf130_25206862.jpg", "/manus-storage/image_5_5b2fd9ad_ccfe146b.jpg", "/manus-storage/image_6_389acd78_ae5d7b00.jpg", "/manus-storage/image_7_825b9bf4_559ac211.jpg", "/manus-storage/image_8_cbf94978_4435ecb5.jpg", "/manus-storage/image_9_3ec6bb96_d8722cca.jpg", "/manus-storage/image_10_6b13bd3b_dc1a9a44.jpg", "/manus-storage/image_11_22d7a0a0_23cbd3c9.jpg", "/manus-storage/image_12_6d698621_e580886e.jpg", "/manus-storage/image_13_b49ef327_d485225c.jpg", "/manus-storage/image_14_0b8f82d3_e4af5383.jpg"],
+    "image": "/manus-storage/image_1_47990e6d_d925fdc7.jpg",
+    "images": ["/manus-storage/image_1_47990e6d_d925fdc7.jpg", "/manus-storage/image_2_e6003c21_2ac3ff7b.jpg", "/manus-storage/image_3_04638f97_99dfc115.jpg", "/manus-storage/image_4_c3dbf130_474e9f48.jpg", "/manus-storage/image_5_5b2fd9ad_b43a11e1.jpg", "/manus-storage/image_6_389acd78_f440fe69.jpg", "/manus-storage/image_7_825b9bf4_3e4fdf12.jpg", "/manus-storage/image_8_cbf94978_fe001499.jpg", "/manus-storage/image_9_3ec6bb96_018dfc75.jpg", "/manus-storage/image_10_6b13bd3b_93d087e4.jpg", "/manus-storage/image_11_22d7a0a0_d8f2534d.jpg", "/manus-storage/image_12_6d698621_d71c480c.jpg", "/manus-storage/image_13_b49ef327_1c9a018b.jpg", "/manus-storage/image_14_0b8f82d3_92b0e73e.jpg"],
     "isFeatured": true,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2590,8 +2590,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_6dc0bd6a_f46e6753.jpg",
-    "images": ["/manus-storage/image_1_6dc0bd6a_f46e6753.jpg", "/manus-storage/image_2_d3137de0_06e9641e.jpg", "/manus-storage/image_3_f1b75565_aa693d57.jpg", "/manus-storage/image_4_59a463c6_3ec21503.jpg", "/manus-storage/image_5_0a0dc5cf_ad077eea.jpg", "/manus-storage/image_6_2eb8b5c7_5f3de875.jpg", "/manus-storage/image_7_3ab94631_d1f1316c.jpg", "/manus-storage/image_8_27965f14_6fa84689.jpg", "/manus-storage/image_9_ef8995a4_884e032b.jpg", "/manus-storage/image_10_992dc923_3867f00e.jpg", "/manus-storage/image_11_1352a7e5_c397676b.jpg"],
+    "image": "/manus-storage/image_1_6dc0bd6a_429e67fe.jpg",
+    "images": ["/manus-storage/image_1_6dc0bd6a_429e67fe.jpg", "/manus-storage/image_2_d3137de0_f618dd72.jpg", "/manus-storage/image_3_f1b75565_81111c45.jpg", "/manus-storage/image_4_59a463c6_c7141bdf.jpg", "/manus-storage/image_5_0a0dc5cf_1e7e5585.jpg", "/manus-storage/image_6_2eb8b5c7_aa0ad70f.jpg", "/manus-storage/image_7_3ab94631_e7a8b96d.jpg", "/manus-storage/image_8_27965f14_b36df39b.jpg", "/manus-storage/image_9_ef8995a4_254f4fa9.jpg", "/manus-storage/image_10_992dc923_acbd6953.jpg", "/manus-storage/image_11_1352a7e5_e7c925f9.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2613,8 +2613,8 @@ export const generateAllCases = (): CaseItem[] => {
       "精细工艺",
       "灯箱亮化"
     ],
-    "image": "/manus-storage/image_1_4b450cee_f56fd7a0.jpg",
-    "images": ["/manus-storage/image_1_4b450cee_f56fd7a0.jpg", "/manus-storage/image_2_cf76c96a_f8779dc7.jpg", "/manus-storage/image_3_2332d93e_ce3a9f1b.jpg", "/manus-storage/image_4_2768f70a_80537abb.jpg", "/manus-storage/image_5_56689000_52f0847a.jpg", "/manus-storage/image_6_febe8003_5ae702b1.jpg", "/manus-storage/image_7_176e96c4_ec543340.jpg", "/manus-storage/image_8_d7522b16_1b228e42.jpg"],
+    "image": "/manus-storage/image_1_4b450cee_5654cb19.jpg",
+    "images": ["/manus-storage/image_1_4b450cee_5654cb19.jpg", "/manus-storage/image_2_cf76c96a_3296b8be.jpg", "/manus-storage/image_3_2332d93e_a528e9a0.jpg", "/manus-storage/image_4_2768f70a_2d5c09fc.jpg", "/manus-storage/image_5_56689000_93612160.jpg", "/manus-storage/image_6_febe8003_15d5dd70.jpg", "/manus-storage/image_7_176e96c4_0517d121.jpg", "/manus-storage/image_8_d7522b16_c30de5a4.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2637,8 +2637,8 @@ export const generateAllCases = (): CaseItem[] => {
       "金属结构",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_fd077c02_6912a720.jpg",
-    "images": ["/manus-storage/image_1_fd077c02_6912a720.jpg", "/manus-storage/image_2_4960533c_a433cdd6.jpg", "/manus-storage/image_3_315a449e_aef7797a.jpg", "/manus-storage/image_4_4ce843cb_5e665bcd.jpg", "/manus-storage/image_5_baa36149_37b32451.jpg", "/manus-storage/image_6_38c95e5f_c0fa8466.jpg", "/manus-storage/image_7_232849da_17a548c0.jpg", "/manus-storage/image_8_35630e37_c55a927c.jpg", "/manus-storage/image_9_25bee7ef_56296a28.jpg"],
+    "image": "/manus-storage/image_1_fd077c02_9ccf17fd.jpg",
+    "images": ["/manus-storage/image_1_fd077c02_9ccf17fd.jpg", "/manus-storage/image_2_4960533c_2734d96b.jpg", "/manus-storage/image_3_315a449e_b2344653.jpg", "/manus-storage/image_4_4ce843cb_39009b78.jpg", "/manus-storage/image_5_baa36149_5710cafb.jpg", "/manus-storage/image_6_38c95e5f_bbe75a21.jpg", "/manus-storage/image_7_232849da_8aa0527b.jpg", "/manus-storage/image_8_35630e37_3aaef5b7.jpg", "/manus-storage/image_9_25bee7ef_97e06cf2.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2662,8 +2662,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_438e3510_3c3e5e36.jpg",
-    "images": ["/manus-storage/image_1_438e3510_3c3e5e36.jpg", "/manus-storage/image_2_8ae3fc24_117f590a.jpg", "/manus-storage/image_3_5d774c62_564d40d2.jpg", "/manus-storage/image_4_c196e83d_1eda7f80.jpg", "/manus-storage/image_5_c0c1028a_71055a8c.jpg", "/manus-storage/image_6_341b4842_6545cd4b.jpg", "/manus-storage/image_7_2ad2861c_32ece8a9.jpg"],
+    "image": "/manus-storage/image_1_438e3510_990e9114.jpg",
+    "images": ["/manus-storage/image_1_438e3510_990e9114.jpg", "/manus-storage/image_2_8ae3fc24_0004ff49.jpg", "/manus-storage/image_3_5d774c62_9aa96a75.jpg", "/manus-storage/image_4_c196e83d_8f135aa4.jpg", "/manus-storage/image_5_c0c1028a_f0bd1eda.jpg", "/manus-storage/image_6_341b4842_6cea27ea.jpg", "/manus-storage/image_7_2ad2861c_e75f59ef.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2688,8 +2688,8 @@ export const generateAllCases = (): CaseItem[] => {
       "精细工艺",
       "金属结构"
     ],
-    "image": "/manus-storage/image_1_023745ae_1726b9bb.jpg",
-    "images": ["/manus-storage/image_1_023745ae_1726b9bb.jpg", "/manus-storage/image_2_bd7ee497_87ab93fe.jpg", "/manus-storage/image_3_5ba9288d_d8067677.jpg", "/manus-storage/image_4_d205b8bc_d5010032.jpg", "/manus-storage/image_5_0b7f40ee_ea735bba.jpg", "/manus-storage/image_6_10bf8795_10ec78ba.jpg", "/manus-storage/image_7_96e8d1ee_006dc80b.jpg"],
+    "image": "/manus-storage/image_1_023745ae_2a0412bc.jpg",
+    "images": ["/manus-storage/image_1_023745ae_2a0412bc.jpg", "/manus-storage/image_2_bd7ee497_d2734d7d.jpg", "/manus-storage/image_3_5ba9288d_ec550ff5.jpg", "/manus-storage/image_4_d205b8bc_4713d372.jpg", "/manus-storage/image_5_0b7f40ee_c98f97d0.jpg", "/manus-storage/image_6_10bf8795_3afa2531.jpg", "/manus-storage/image_7_96e8d1ee_55a54aff.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2715,8 +2715,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_3eb6b9a1_366c7de0.jpg",
-    "images": ["/manus-storage/image_1_3eb6b9a1_366c7de0.jpg", "/manus-storage/image_2_ca4596fb_bc480a34.jpg", "/manus-storage/image_3_4eecf070_adab9713.jpg", "/manus-storage/image_4_dadb418b_b20b10fd.jpg", "/manus-storage/image_5_2b466e5c_99e03f4f.jpg"],
+    "image": "/manus-storage/image_1_3eb6b9a1_7bc98a25.jpg",
+    "images": ["/manus-storage/image_1_3eb6b9a1_7bc98a25.jpg", "/manus-storage/image_2_ca4596fb_b2dd0bc0.jpg", "/manus-storage/image_3_4eecf070_3bd60e29.jpg", "/manus-storage/image_4_dadb418b_5698417d.jpg", "/manus-storage/image_5_2b466e5c_b8dbe4fe.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2740,8 +2740,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_c5fab963_8fa74c33.jpg",
-    "images": ["/manus-storage/image_1_c5fab963_8fa74c33.jpg", "/manus-storage/image_2_2569e27b_df5e5836.jpg", "/manus-storage/image_3_d6274805_b5039b1d.jpg", "/manus-storage/image_4_de19cd3d_8ff050c4.jpg", "/manus-storage/image_5_cbbf320c_59c6419f.jpg", "/manus-storage/image_6_8ea8741b_0a0deb85.jpg"],
+    "image": "/manus-storage/image_1_c5fab963_f8a8de67.jpg",
+    "images": ["/manus-storage/image_1_c5fab963_f8a8de67.jpg", "/manus-storage/image_2_2569e27b_210d7c10.jpg", "/manus-storage/image_3_d6274805_526d64bd.jpg", "/manus-storage/image_4_de19cd3d_0fdd8051.jpg", "/manus-storage/image_5_cbbf320c_ba6b3243.jpg", "/manus-storage/image_6_8ea8741b_465f98e0.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2767,8 +2767,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_2_7d726147_d2682e42.jpg",
-    "images": ["/manus-storage/image_2_7d726147_d2682e42.jpg", "/manus-storage/image_3_eef161fb_284d13ae.jpg", "/manus-storage/image_4_8eb49cb9_0ddbed67.jpg", "/manus-storage/image_5_476ac044_63989506.jpg", "/manus-storage/image_6_2aebba54_7c171934.jpg", "/manus-storage/image_7_a31ba865_f759952d.jpg", "/manus-storage/image_7_0a79e26f_fc9e44a3.jpg"],
+    "image": "/manus-storage/image_2_7d726147_fdbe90ef.jpg",
+    "images": ["/manus-storage/image_2_7d726147_fdbe90ef.jpg", "/manus-storage/image_3_eef161fb_830ee131.jpg", "/manus-storage/image_4_8eb49cb9_240973f2.jpg", "/manus-storage/image_5_476ac044_162b974e.jpg", "/manus-storage/image_6_2aebba54_89bb5a58.jpg", "/manus-storage/image_7_a31ba865_09416693.jpg", "/manus-storage/image_7_0a79e26f_671466e4.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2793,8 +2793,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_1de8a5f1_3e8f928a.jpg",
-    "images": ["/manus-storage/image_1_1de8a5f1_3e8f928a.jpg", "/manus-storage/image_2_019df9c0_92bf7bb4.jpg", "/manus-storage/image_3_e62005db_7eb784c5.jpg", "/manus-storage/image_4_2c9be866_b98c0142.jpg", "/manus-storage/image_5_a636c418_eb680743.jpg", "/manus-storage/image_6_ca226b3d_2feb0dbc.jpg", "/manus-storage/image_7_49ef498d_855d78b1.jpg", "/manus-storage/image_8_f8b1f63a_33270d83.jpg"],
+    "image": "/manus-storage/image_1_1de8a5f1_a8d76e8e.jpg",
+    "images": ["/manus-storage/image_1_1de8a5f1_a8d76e8e.jpg", "/manus-storage/image_2_019df9c0_ce917f77.jpg", "/manus-storage/image_3_e62005db_71581d9b.jpg", "/manus-storage/image_4_2c9be866_6118d2c2.jpg", "/manus-storage/image_5_a636c418_cb4b692d.jpg", "/manus-storage/image_6_ca226b3d_d258f22d.jpg", "/manus-storage/image_7_49ef498d_c59aa2f7.jpg", "/manus-storage/image_8_f8b1f63a_86575e36.jpg"],
     "isFeatured": true,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2818,8 +2818,8 @@ export const generateAllCases = (): CaseItem[] => {
       "灯箱亮化",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_71b953f8_73a72141.jpg",
-    "images": ["/manus-storage/image_1_71b953f8_73a72141.jpg", "/manus-storage/image_2_3348623b_09eced81.jpg", "/manus-storage/image_3_51465823_aa3f91f5.jpg", "/manus-storage/image_4_f80c6366_8dfa946e.jpg", "/manus-storage/image_5_0557f227_e82014e1.jpg"],
+    "image": "/manus-storage/image_1_71b953f8_a12b630e.jpg",
+    "images": ["/manus-storage/image_1_71b953f8_a12b630e.jpg", "/manus-storage/image_2_3348623b_fc83abe9.jpg", "/manus-storage/image_3_51465823_015736c7.jpg", "/manus-storage/image_4_f80c6366_4157c6f0.jpg", "/manus-storage/image_5_0557f227_dc1e19c5.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2845,8 +2845,8 @@ export const generateAllCases = (): CaseItem[] => {
       "智能控制",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_bf57a106_0661001e.jpg",
-    "images": ["/manus-storage/image_1_bf57a106_0661001e.jpg", "/manus-storage/image_2_3d759855_a6127b6c.jpg", "/manus-storage/image_3_a07c2e02_e1617412.jpg", "/manus-storage/image_4_823b0709_1b3c8c84.jpg"],
+    "image": "/manus-storage/image_1_bf57a106_abdb6295.jpg",
+    "images": ["/manus-storage/image_1_bf57a106_abdb6295.jpg", "/manus-storage/image_2_3d759855_db3b60dd.jpg", "/manus-storage/image_3_a07c2e02_d2a50d1c.jpg", "/manus-storage/image_4_823b0709_eb2695d6.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2870,8 +2870,8 @@ export const generateAllCases = (): CaseItem[] => {
       "精细工艺",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_128d6c3c_86dc806e.jpg",
-    "images": ["/manus-storage/image_1_128d6c3c_86dc806e.jpg", "/manus-storage/image_2_12ece001_73f95257.jpg", "/manus-storage/image_3_3cea661c_7b5843f1.jpg", "/manus-storage/image_4_6d31ab45_d48564d1.jpg"],
+    "image": "/manus-storage/image_1_128d6c3c_6ff2214f.jpg",
+    "images": ["/manus-storage/image_1_128d6c3c_6ff2214f.jpg", "/manus-storage/image_2_12ece001_4f0f95b4.jpg", "/manus-storage/image_3_3cea661c_cf9cc17d.jpg", "/manus-storage/image_4_6d31ab45_7e717c34.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2895,8 +2895,8 @@ export const generateAllCases = (): CaseItem[] => {
       "数实融合",
       "精细工艺"
     ],
-    "image": "/manus-storage/image_1_6fda02c8_e6d254c0.jpg",
-    "images": ["/manus-storage/image_1_6fda02c8_e6d254c0.jpg", "/manus-storage/image_2_65d1d04d_3d48b1bc.jpg", "/manus-storage/image_3_212cbe3a_ed99cf9c.jpg"],
+    "image": "/manus-storage/image_1_6fda02c8_9bbee2eb.jpg",
+    "images": ["/manus-storage/image_1_6fda02c8_9bbee2eb.jpg", "/manus-storage/image_2_65d1d04d_d4bb58c8.jpg", "/manus-storage/image_3_212cbe3a_fc80889c.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2921,8 +2921,8 @@ export const generateAllCases = (): CaseItem[] => {
       "精细工艺",
       "数实融合"
     ],
-    "image": "/manus-storage/image_1_9aa99bf4_f605e396.jpg",
-    "images": ["/manus-storage/image_1_9aa99bf4_f605e396.jpg", "/manus-storage/image_2_17cc4f4f_defa5f9f.jpg", "/manus-storage/image_3_8b5ec962_b55410fc.jpg", "/manus-storage/image_4_59a8cc57_10ddf9a8.jpg", "/manus-storage/image_5_21cd4b43_136360f4.jpg", "/manus-storage/image_6_7f967469_223b0dbe.jpg", "/manus-storage/image_7_af1d3dde_aca61efa.jpg", "/manus-storage/image_8_50441c27_23f7dcf1.jpg", "/manus-storage/image_9_5bebd716_2bb789a5.jpg", "/manus-storage/image_10_558483f6_dd6c08a9.jpg", "/manus-storage/image_11_33e0d6a5_c84dbbc8.jpg"],
+    "image": "/manus-storage/image_1_9aa99bf4_e58f3143.jpg",
+    "images": ["/manus-storage/image_1_9aa99bf4_e58f3143.jpg", "/manus-storage/image_2_17cc4f4f_1fc3dfb4.jpg", "/manus-storage/image_3_8b5ec962_50c76299.jpg", "/manus-storage/image_4_59a8cc57_9413619a.jpg", "/manus-storage/image_5_21cd4b43_15ed69ca.jpg", "/manus-storage/image_6_7f967469_b53d5896.jpg", "/manus-storage/image_7_af1d3dde_ca46fbef.jpg", "/manus-storage/image_8_50441c27_8f070df3.jpg", "/manus-storage/image_9_5bebd716_ad80eaf2.jpg", "/manus-storage/image_10_558483f6_07f1d6bc.jpg", "/manus-storage/image_11_33e0d6a5_38c981e5.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",
@@ -2946,8 +2946,8 @@ export const generateAllCases = (): CaseItem[] => {
       "精细工艺",
       "金属结构"
     ],
-    "image": "/manus-storage/image_1_73353aee_8a61dd35.jpg",
-    "images": ["/manus-storage/image_1_73353aee_8a61dd35.jpg", "/manus-storage/image_2_e725618a_75426b2a.jpg", "/manus-storage/image_3_e676b7f4_0102ac2a.jpg", "/manus-storage/image_4_3c5dbbc8_c126b69a.jpg", "/manus-storage/image_5_cbb561d4_cfed834b.jpg"],
+    "image": "/manus-storage/image_1_73353aee_e2c26bff.jpg",
+    "images": ["/manus-storage/image_1_73353aee_e2c26bff.jpg", "/manus-storage/image_2_e725618a_84acd544.jpg", "/manus-storage/image_3_e676b7f4_73aa3d49.jpg", "/manus-storage/image_4_3c5dbbc8_59fb3f73.jpg", "/manus-storage/image_5_cbb561d4_b72b7cc3.jpg"],
     "isFeatured": false,
     "details": [
       "高规格展陈工艺：严格遵循国家级展馆标准，结构件采用环保阻燃金属材料。",

@@ -38,7 +38,7 @@ export default function Navbar() {
         {/* Logo */}
         <Link href="/" className="flex items-center select-none shrink-0">
           <img
-            src="/manus-storage/logo_original_db5a45ba.png"
+            src="/manus-storage/logo_71171247.png"
             alt="东方和平展览展示中心"
             className="h-8 w-auto object-contain"
           />
