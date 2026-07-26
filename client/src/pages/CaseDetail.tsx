@@ -1,9 +1,10 @@
 import { useMemo } from "react";
 import { useParams, useLocation } from "wouter";
 import { generateAllCases } from "@/const";
+import { XHS_COPY } from "@/xhs_copy";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { ArrowLeft, MapPin, Calendar, Tag, Cpu, ChevronRight, ExternalLink } from "lucide-react";
+import { ArrowLeft, MapPin, Calendar, Tag, Cpu, ChevronRight, ExternalLink, BookOpen, Hash } from "lucide-react";
 import { useState } from "react";
 import useDocumentTitle from "@/hooks/useDocumentTitle";
 
@@ -13,6 +14,8 @@ export default function CaseDetail() {
   const allCases = useMemo(() => generateAllCases(), []);
   const item = useMemo(() => allCases.find((c) => c.id === params.id), [allCases, params.id]);
   const [activeImg, setActiveImg] = useState(0);
+  const [xhsExpanded, setXhsExpanded] = useState(false);
+  const xhsCopy = XHS_COPY[params.id || ""];
 
   useDocumentTitle({
     title: item ? `${item.title} | 东方和平展览展示中心` : "案例详情 | 东方和平",
@@ -190,6 +193,56 @@ export default function CaseDetail() {
             </div>
           </div>
 
+          {/* 小红书风格介绍 */}
+          {xhsCopy && (
+            <div className="rounded-3xl border border-[#f0f0f0] overflow-hidden bg-gradient-to-br from-[#fff7f7] to-white">
+              {/* 头部 */}
+              <div className="flex items-center justify-between px-6 py-4 border-b border-[#f0f0f0]">
+                <div className="flex items-center gap-2.5">
+                  <div className="w-8 h-8 rounded-xl bg-[#FF2442] flex items-center justify-center">
+                    <BookOpen className="w-4 h-4 text-white" />
+                  </div>
+                  <div>
+                    <div className="text-xs font-bold text-[#FF2442]">小红书种草</div>
+                    <div className="text-[10px] text-[#6e6e73]">真实体验分享</div>
+                  </div>
+                </div>
+                <button
+                  onClick={() => setXhsExpanded(!xhsExpanded)}
+                  className="text-xs text-[#6e6e73] hover:text-[#FF2442] transition-colors font-medium"
+                >
+                  {xhsExpanded ? "收起" : "展开全文"}
+                </button>
+              </div>
+
+              {/* 内容 */}
+              <div className="px-6 py-5 space-y-4">
+                {/* 小红书标题 */}
+                <h2 className="text-base font-bold text-[#1d1d1f] leading-snug">{xhsCopy.title}</h2>
+
+                {/* 正文 */}
+                <div className={`text-sm text-[#3d3d3f] leading-relaxed space-y-3 ${!xhsExpanded ? "line-clamp-4" : ""}`}>
+                  {xhsCopy.body.split('\n').filter(Boolean).map((para, i) => (
+                    <p key={i}>{para}</p>
+                  ))}
+                </div>
+
+                {/* 话题标签 */}
+                <div className="flex flex-wrap gap-1.5 pt-1">
+                  {xhsCopy.tags.map((tag, i) => (
+                    <span
+                      key={i}
+                      className="inline-flex items-center gap-0.5 text-[11px] font-medium text-[#FF2442] bg-[#FF2442]/08 px-2 py-0.5 rounded-full"
+                    >
+                      <Hash className="w-2.5 h-2.5" />
+                      {tag.replace(/^#/, '')}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </div>
+          )}
+
         </div>
       </main>
 
@@ -197,4 +250,3 @@ export default function CaseDetail() {
     </div>
   );
 }
-
