@@ -2,7 +2,7 @@
  * FeaturedCasesByCategory
  * 首页分类精选案例展示区
  * 设计风格：苹果 macOS 风格 · 深色底 · Tab 切换 · 大图卡片
- * 展示核心类别：博物馆 / 主题展览 / 沉浸式体验 / 纪念馆 / 专题展馆
+ * 展示核心类别：展馆展览 / 活动搭建 / 标识导视 / 空间设计 / 综合服务
  */
 
 import { useState, useMemo } from "react";
@@ -18,49 +18,22 @@ interface Props {
 // 核心展陈类别配置
 const CORE_CATEGORIES = [
   {
-    key: "博物馆",
-    label: "博物馆",
-    en: "MUSEUM",
+    key: "展馆展览",
+    label: "展馆展览",
+    en: "MUSEUM & EXHIBITION",
     color: "from-blue-600 to-indigo-700",
     accent: "text-blue-400",
     badge: "bg-blue-500/20 text-blue-300 border-blue-500/30",
-    desc: "国家级博物馆陈列设计与施工，文物级精度交付",
+    desc: "博物馆、纪念馆、专题展馆、主题展览、沉浸式体验，国家级精度交付",
   },
   {
-    key: "主题展览",
-    label: "主题展览",
-    en: "THEMED EXHIBITION",
+    key: "活动搭建",
+    label: "活动搭建",
+    en: "EVENT PRODUCTION",
     color: "from-red-600 to-rose-700",
     accent: "text-red-400",
     badge: "bg-red-500/20 text-red-300 border-red-500/30",
-    desc: "重大历史主题、成就展、国家级政治文化展陈",
-  },
-  {
-    key: "沉浸式体验",
-    label: "沉浸式体验",
-    en: "IMMERSIVE EXPERIENCE",
-    color: "from-amber-500 to-orange-600",
-    accent: "text-amber-400",
-    badge: "bg-amber-500/20 text-amber-300 border-amber-500/30",
-    desc: "数字声光电融合，全感官沉浸式艺术剧场空间",
-  },
-  {
-    key: "纪念馆",
-    label: "纪念馆",
-    en: "MEMORIAL HALL",
-    color: "from-emerald-600 to-teal-700",
-    accent: "text-emerald-400",
-    badge: "bg-emerald-500/20 text-emerald-300 border-emerald-500/30",
-    desc: "红色革命历史、战役纪念、党史教育基地展陈",
-  },
-  {
-    key: "专题展馆",
-    label: "专题展馆",
-    en: "SPECIAL EXHIBITION",
-    color: "from-purple-600 to-violet-700",
-    accent: "text-purple-400",
-    badge: "bg-purple-500/20 text-purple-300 border-purple-500/30",
-    desc: "文化遗产、非遗、摄影展、公益专题展览策划与制作",
+    desc: "大型活动现场搭建、舞台布景、展会展台一站式执行",
   },
   {
     key: "标识导视",
@@ -71,17 +44,34 @@ const CORE_CATEGORIES = [
     badge: "bg-cyan-500/20 text-cyan-300 border-cyan-500/30",
     desc: "高空楼体大字、外立面视觉系统、室内外标识导向系统制作与安装",
   },
+  {
+    key: "空间设计",
+    label: "空间设计",
+    en: "SPACE DESIGN",
+    color: "from-amber-500 to-orange-600",
+    accent: "text-amber-400",
+    badge: "bg-amber-500/20 text-amber-300 border-amber-500/30",
+    desc: "企业展厅、商业空间、装饰软装，品牌视觉空间整体解决方案",
+  },
+  {
+    key: "综合服务",
+    label: "综合服务",
+    en: "INTEGRATED SERVICE",
+    color: "from-emerald-600 to-teal-700",
+    accent: "text-emerald-400",
+    badge: "bg-emerald-500/20 text-emerald-300 border-emerald-500/30",
+    desc: "多类型服务融合交付，涵盖策划、设计、制作、安装全流程",
+  },
 ];
 
 export default function FeaturedCasesByCategory({ allCases }: Props) {
-  const [activeCategory, setActiveCategory] = useState("博物馆");
+  const [activeCategory, setActiveCategory] = useState("展馆展览");
   const [, setLocation] = useLocation();
 
   const activeCfg = CORE_CATEGORIES.find((c) => c.key === activeCategory)!;
 
   // 标识导视类别优先展示的案例 ID（高空楼体大字、银行外立面、大学楼体等标志性作品）
   const SIGNAGE_PRIORITY_IDS = ["2", "34", "37", "20", "33", "19"];
-
   // 当前类别的案例（最多展示6个）
   const displayCases = useMemo(() => {
     const filtered = allCases.filter((c) => c.category === activeCategory);
@@ -119,7 +109,7 @@ export default function FeaturedCasesByCategory({ allCases }: Props) {
               精选案例 · 按类别探索
             </h2>
             <p className="text-sm text-white/50 max-w-lg leading-relaxed">
-              从国家级博物馆到沉浸式数字剧场，东方和平深耕五大核心展陈领域，每一类均有标杆案例可查。
+              从国家级展馆到品牌空间，东方和平深耕五大核心业务方向，每一类均有标杆案例可查。
             </p>
           </div>
           <Link
