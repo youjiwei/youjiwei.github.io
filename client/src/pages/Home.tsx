@@ -12,6 +12,7 @@ import {
   Briefcase,
   Cpu,
 } from "lucide-react";
+import { Building2, Tent, Signpost, Layers, Wrench } from "lucide-react";
 import { useLocation } from "wouter";
 import useDocumentTitle from "@/hooks/useDocumentTitle";
 
@@ -86,13 +87,54 @@ export default function Home() {
   }, [allCases]);
 
   // 动态提取类别
-  const categories = useMemo(() => {
-    const all = allCases.map((c) => c.category).filter(Boolean);
-    const unique = Array.from(new Set(all)).sort((a, b) =>
-      a.localeCompare(b, "zh-Hans-CN")
-    );
-    return ["全部类别", ...unique];
-  }, [allCases]);
+const categories = useMemo(() => {
+  const all = allCases.map((c) => c.category).filter(Boolean);
+  const unique = Array.from(new Set(all)).sort((a, b) =>
+    a.localeCompare(b, "zh-Hans-CN")
+  );
+  return ["全部类别", ...unique];
+}, [allCases]);
+
+  // 大类配置（固定顺序 + 图标 + 描述）
+  const CATEGORY_CONFIG: Record<string, { icon: React.ReactNode; desc: string; color: string; activeBg: string }> = {
+    "全部类别": {
+      icon: <Layers className="w-5 h-5" />,
+      desc: "全部 111 个案例",
+      color: "text-[#1d1d1f]",
+      activeBg: "bg-[#1d1d1f] text-white",
+    },
+    "展馆展览": {
+      icon: <Building2 className="w-5 h-5" />,
+      desc: "博物馆·纪念馆·沉浸式",
+      color: "text-blue-600",
+      activeBg: "bg-blue-600 text-white",
+    },
+    "标识导视": {
+      icon: <Signpost className="w-5 h-5" />,
+      desc: "楼体大字·导向系统",
+      color: "text-cyan-600",
+      activeBg: "bg-cyan-600 text-white",
+    },
+    "活动搭建": {
+      icon: <Tent className="w-5 h-5" />,
+      desc: "舞台·展台·活动现场",
+      color: "text-rose-600",
+      activeBg: "bg-rose-600 text-white",
+    },
+    "空间设计": {
+      icon: <Layers className="w-5 h-5" />,
+      desc: "企业展厅·商业空间",
+      color: "text-amber-600",
+      activeBg: "bg-amber-600 text-white",
+    },
+    "综合服务": {
+      icon: <Wrench className="w-5 h-5" />,
+      desc: "全流程综合交付",
+      color: "text-emerald-600",
+      activeBg: "bg-emerald-600 text-white",
+    },
+  };
+  const ORDERED_CATEGORIES = ["全部类别", "展馆展览", "标识导视", "活动搭建", "空间设计", "综合服务"];
 
   // 类别计数
   const categoryCounts = useMemo(() => {
@@ -254,37 +296,47 @@ export default function Home() {
             </div>
 
             {/* 类别胶囊 */}
-            <div className="flex flex-col sm:flex-row sm:items-center gap-3">
-              <span className="text-xs font-semibold text-muted-foreground min-w-[56px] flex items-center gap-1 shrink-0">
+            {/* 类别卡片式筛选标签 */}
+            <div className="flex flex-col gap-3">
+              <span className="text-xs font-semibold text-muted-foreground flex items-center gap-1">
                 <Briefcase className="w-3.5 h-3.5" /> 类别
               </span>
-              <div className="flex-1 overflow-x-auto no-scrollbar">
-                <div className="flex gap-2 pb-1 pr-4">
-                  {categories.map((cat) => (
+              <div className="grid grid-cols-3 sm:grid-cols-6 gap-2.5">
+                {ORDERED_CATEGORIES.map((cat) => {
+                  const cfg = CATEGORY_CONFIG[cat];
+                  const isActive = selectedCategory === cat;
+                  const count = cat === "全部类别" ? allCases.length : (categoryCounts[cat] ?? 0);
+                  return (
                     <button
                       key={cat}
                       onClick={() => { setSelectedCategory(cat); resetPage(); }}
-                      className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-[12px] font-medium whitespace-nowrap transition-all duration-200 ${
-                        selectedCategory === cat
-                          ? "bg-[#C8102E] text-white shadow-sm"
-                          : "bg-[#f5f5f7] text-[#6e6e73] hover:bg-[#e5e5ea] hover:text-[#1d1d1f]"
+                      className={`relative flex flex-col items-center gap-1.5 px-3 py-3 rounded-2xl border-2 transition-all duration-200 text-center group ${
+                        isActive
+                          ? `${cfg.activeBg} border-transparent shadow-md scale-[1.03]`
+                          : `bg-[#f5f5f7] border-transparent hover:border-[#e5e5ea] hover:bg-white hover:shadow-sm`
                       }`}
                     >
-                      {cat}
-                      {cat !== "全部类别" && (
-                        <span
-                          className={`text-[10px] font-semibold px-1.5 py-0.5 rounded-full leading-none ${
-                            selectedCategory === cat
-                              ? "bg-white/20 text-white"
-                              : "bg-[#e5e5ea] text-[#6e6e73]"
-                          }`}
-                        >
-                          {categoryCounts[cat] ?? 0}
-                        </span>
-                      )}
+                      {/* 图标 */}
+                      <span className={`transition-colors ${isActive ? "text-white" : cfg.color}`}>
+                        {cfg.icon}
+                      </span>
+                      {/* 类别名 */}
+                      <span className={`text-[12px] font-semibold leading-tight ${isActive ? "text-white" : "text-[#1d1d1f]"}`}>
+                        {cat}
+                      </span>
+                      {/* 描述 */}
+                      <span className={`text-[10px] leading-tight hidden sm:block ${isActive ? "text-white/80" : "text-[#6e6e73]"}`}>
+                        {cfg.desc}
+                      </span>
+                      {/* 数量角标 */}
+                      <span className={`absolute top-2 right-2 text-[10px] font-bold px-1.5 py-0.5 rounded-full leading-none ${
+                        isActive ? "bg-white/25 text-white" : "bg-[#e5e5ea] text-[#6e6e73]"
+                      }`}>
+                        {count}
+                      </span>
                     </button>
-                  ))}
-                </div>
+                  );
+                })}
               </div>
             </div>
 
