@@ -192,7 +192,7 @@ export default function Evolution() {
         id: "gen3",
         period: "2016 — 2021",
         gen: "第三代",
-        title: "博物馆级展陈与活动执行成熟",
+        title: "博物馆展陈与活动执行",
         desc: "承接国家级博物馆、纪念馆及大型主题成就展，沉淀阻燃防火、环保低 VOC 与气密展柜工艺。",
         trust: "累计 50+ 国家级项目信任背书",
         cases: bucket(2016, 2021),
@@ -201,7 +201,7 @@ export default function Evolution() {
         id: "gen4",
         period: "2022 — 2026",
         gen: "第四代",
-        title: "数实融合（Phygital）新纪元",
+        title: "数实融合空间新纪元",
         desc: "以三星堆「天地回响」全景音画数字艺术剧场、江口沉银、随州博物馆为标志，全面融合软硬件与智能控制。",
         trust: "从工艺执行方跃升为品牌空间战略伙伴",
         cases: bucket(2022, 2026),
@@ -275,7 +275,7 @@ export default function Evolution() {
                       </span>
                       <span className="font-mono-tech text-[11px] text-[#57534E]">{era.period}</span>
                     </div>
-                    <h2 className="font-editorial text-xl font-semibold text-[#171717]">{era.title}</h2>
+                    <h2 className="font-editorial text-[19px] leading-snug font-semibold text-[#171717] text-balance">{era.title}</h2>
                     <p className="text-xs text-[#57534E] leading-relaxed">{era.desc}</p>
                   </div>
                   <div className="pt-3 border-t border-[#E5E3DC] space-y-1.5">

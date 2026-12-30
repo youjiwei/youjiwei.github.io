@@ -221,9 +221,9 @@ const categories = useMemo(() => {
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-[#e5e5ea] pb-6">
             <div>
               <div className="section-eyebrow mb-2">PROJECT PORTFOLIO</div>
-              <h2 className="text-[clamp(1.75rem,3vw,2.5rem)] font-bold tracking-[-0.03em] text-[#1d1d1f]">
+              <h1 className="text-[clamp(1.75rem,3vw,2.5rem)] font-bold tracking-[-0.03em] text-[#1d1d1f]">
                 项目案例
-              </h2>
+              </h1>
             </div>
             {/* 全部 / 精选 切换 */}
             <div className="flex bg-[#f5f5f7] p-1 rounded-full border border-[#e5e5ea] self-start md:self-auto">
@@ -483,13 +483,13 @@ const categories = useMemo(() => {
                           </div>
 
                           {/* 底部渐变遮罩 */}
-                          <div className="absolute inset-x-0 bottom-0 z-20 pt-12 pb-3.5 px-4 bg-gradient-to-t from-black/85 via-black/45 to-transparent">
+                          <div className="absolute inset-x-0 bottom-0 z-20 pt-16 pb-3.5 px-4 bg-gradient-to-t from-black/95 via-black/65 to-transparent">
                             <div className="mb-1">
-                              <span className="text-[10px] font-medium uppercase tracking-[0.08em] text-white/70">
+                              <span className="text-[10px] font-medium uppercase tracking-[0.08em] text-white/80 drop-shadow-sm">
                                 {item.category}
                               </span>
                             </div>
-                            <h3 className="text-[15px] font-semibold leading-snug text-white line-clamp-2 mb-2">
+                            <h3 className="text-[15px] font-semibold leading-snug text-white line-clamp-2 mb-2 drop-shadow-sm">
                               {item.title}
                             </h3>
                             <div className="flex items-center justify-between gap-2">
