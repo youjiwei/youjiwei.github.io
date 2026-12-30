@@ -79,20 +79,55 @@ export default function Contact() {
                 })}
               </div>
 
-              {/* 外部链接 */}
+              {/* 小红书官方账号 */}
               <div className="p-6 rounded-2xl bg-[#1d1d1f] text-white space-y-3">
-                <div className="flex items-center gap-2 text-sm font-semibold">
+                <div className="flex items-center justify-between gap-2">
+                  <div className="flex items-center gap-2 text-sm font-semibold">
+                    <span className="inline-block w-2 h-2 rounded-full bg-[#FF2442]" />
+                    小红书官方账号
+                  </div>
+                  <span className="text-[11px] text-white/50">ID: 566650867</span>
+                </div>
+                <p className="text-sm font-semibold text-white">魏杰 | 东方和平 Phygital</p>
+                <p className="text-xs text-white/60 leading-relaxed">
+                  日常分享国家级展馆落地幕后、门头/灯箱工艺拆解与数实融合（Phygital）空间案例。合作请直接私信「Phygital」或通过右侧表单留言。
+                </p>
+                <div className="flex flex-wrap items-center gap-3 pt-1">
+                  <a
+                    href="https://www.xiaohongshu.com/search_result?keyword=566650867"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#FF2442] text-white text-xs font-semibold hover:bg-[#e01b36] transition-colors"
+                  >
+                    去小红书关注 →
+                  </a>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      navigator.clipboard?.writeText("566650867");
+                      alert("已复制小红书号：566650867");
+                    }}
+                    className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 text-white text-xs font-medium hover:bg-white/20 transition-colors"
+                  >
+                    复制小红书号
+                  </button>
+                </div>
+              </div>
+
+              {/* 外部链接 */}
+              <div className="p-6 rounded-2xl bg-[#f5f5f7] border border-[#e5e5ea] space-y-2.5">
+                <div className="flex items-center gap-2 text-sm font-semibold text-[#1d1d1f]">
                   <MessageSquare className="w-4 h-4 text-[#C8102E]" />
                   更多联系方式
                 </div>
-                <p className="text-xs text-white/60 leading-relaxed">
+                <p className="text-xs text-[#6e6e73] leading-relaxed">
                   您也可以通过我们的合作伙伴平台 ae800.com 了解更多项目详情，或直接与我们的项目经理取得联系。
                 </p>
                 <a
                   href="https://www.ae800.com/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#C8102E] hover:text-[#ff3a5c] transition-colors"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#C8102E] hover:text-[#a50d26] transition-colors"
                 >
                   访问 ae800.com →
                 </a>

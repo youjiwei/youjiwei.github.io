@@ -40,7 +40,7 @@ export default function Footer() {
           <div className="md:col-span-1">
             <Link href="/">
               <img
-                src="/manus-storage/logo_71171247.png"
+                src="/assets/brand/logo.png"
                 alt="东方和平展览展示中心"
                 className="h-9 w-auto object-contain mb-4"
               />
@@ -78,6 +78,7 @@ export default function Footer() {
           © {year} 北京东方和平展览展示中心 · 保留所有权利
         </p>
         <div className="flex items-center gap-4">
+          <a href="https://www.xiaohongshu.com/search_result?keyword=566650867" target="_blank" rel="noopener noreferrer" className="text-[12px] text-[#6e6e73] hover:text-[#FF2442] transition-colors">小红书 566650867</a>
           <a href="https://www.ae800.com/" target="_blank" rel="noopener noreferrer" className="text-[12px] text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">合作平台 ae800.com</a>
           <Link href="/contact" className="text-[12px] text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">联系我们</Link>
         </div>

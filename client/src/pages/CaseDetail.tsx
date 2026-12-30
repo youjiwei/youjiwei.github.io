@@ -174,15 +174,13 @@ export default function CaseDetail() {
 
               {/* CTA */}
               <div className="pt-2 space-y-3">
-                <a
-                  href="https://www.ae800.com/"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <button
+                  onClick={() => setLocation("/contact")}
                   className="w-full flex items-center justify-center gap-2 py-3 rounded-xl bg-[#C8102E] text-white text-sm font-semibold hover:bg-[#a50d26] transition-colors"
                 >
                   咨询此类项目
                   <ExternalLink className="w-4 h-4" />
-                </a>
+                </button>
                 <button
                   onClick={() => setLocation("/cases")}
                   className="w-full flex items-center justify-center gap-2 py-3 rounded-xl bg-[#f5f5f7] text-[#1d1d1f] text-sm font-semibold hover:bg-[#e5e5ea] transition-colors"
@@ -207,12 +205,25 @@ export default function CaseDetail() {
                     <div className="text-[10px] text-[#6e6e73]">真实体验分享</div>
                   </div>
                 </div>
-                <button
-                  onClick={() => setXhsExpanded(!xhsExpanded)}
-                  className="text-xs text-[#6e6e73] hover:text-[#FF2442] transition-colors font-medium"
-                >
-                  {xhsExpanded ? "收起" : "展开全文"}
-                </button>
+                <div className="flex items-center gap-3">
+                  <button
+                    onClick={() => {
+                      const tagsStr = xhsCopy.tags.map((t) => `#${t.replace(/^#/, "")}`).join(" ");
+                      const fullText = `${xhsCopy.title}\n\n${xhsCopy.body}\n\n${tagsStr}`;
+                      navigator.clipboard?.writeText(fullText);
+                      alert("已复制小红书文案与话题标签！");
+                    }}
+                    className="px-3 py-1 rounded-full bg-[#FF2442] text-white text-xs font-semibold hover:bg-[#e01b36] transition-colors"
+                  >
+                    一键复制文案
+                  </button>
+                  <button
+                    onClick={() => setXhsExpanded(!xhsExpanded)}
+                    className="text-xs text-[#6e6e73] hover:text-[#FF2442] transition-colors font-medium"
+                  >
+                    {xhsExpanded ? "收起" : "展开全文"}
+                  </button>
+                </div>
               </div>
 
               {/* 内容 */}

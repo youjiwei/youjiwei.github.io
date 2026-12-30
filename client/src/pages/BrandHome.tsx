@@ -121,7 +121,7 @@ export default function BrandHome() {
         {/* Background image */}
         <div className="absolute inset-0 z-0">
           <img
-            src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663774463463/XmMZBVYUDVtpcNLG.jpg"
+            src="/assets/cases/135/1.webp"
             alt="展馆空间"
             className="w-full h-full object-cover opacity-35"
           />
@@ -211,7 +211,7 @@ export default function BrandHome() {
             {/* Image */}
             <div className="relative min-h-[280px] lg:min-h-0">
               <img
-                src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663774463463/QFrMsXSOKNlifRnC.jpg"
+                src="/assets/cases/134/1.webp"
                 alt="精密工艺"
                 className="absolute inset-0 w-full h-full object-cover"
               />
@@ -231,7 +231,7 @@ export default function BrandHome() {
             className="w-full h-[130%] absolute -top-[15%] left-0"
           >
             <img
-              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663774463463/uADRulUCEwroSnPS.jpg"
+              src="/assets/cases/135/2.webp"
               alt="三星堆天地回响"
               className="w-full h-full object-cover opacity-40"
             />
@@ -332,7 +332,7 @@ export default function BrandHome() {
                   className="w-full h-[120%] absolute -top-[10%] left-0"
                 >
                   <img
-                    src="https://d2xsxph8kpxj0f.cloudfront.net/310519663774463463/9HRtc3spnKH2Gy6SnAUEJK/weijie_v2_artistic-X3C3vPLDs7T6e3heEiayXz.webp"
+                    src="/assets/brand/weijie_v2_artistic.jpg"
                     alt="魏杰 - 东方和平展览展示中心创始人"
                     className="w-full h-full object-cover object-top"
                   />

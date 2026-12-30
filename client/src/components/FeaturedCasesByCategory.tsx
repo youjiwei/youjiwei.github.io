@@ -21,9 +21,9 @@ const CORE_CATEGORIES = [
     key: "展馆展览",
     label: "展馆展览",
     en: "MUSEUM & EXHIBITION",
-    color: "from-blue-600 to-indigo-700",
-    accent: "text-blue-400",
-    badge: "bg-blue-500/20 text-blue-300 border-blue-500/30",
+    color: "from-[#C8102E] to-[#8a0b20]",
+    accent: "text-rose-400",
+    badge: "bg-[#C8102E]/20 text-rose-200 border-[#C8102E]/40",
     desc: "博物馆、纪念馆、专题展馆、主题展览、沉浸式体验，国家级精度交付",
   },
   {

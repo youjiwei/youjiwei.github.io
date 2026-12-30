@@ -38,21 +38,21 @@ export default function Navbar() {
         {/* Logo */}
         <Link href="/" className="flex items-center select-none shrink-0">
           <img
-            src="/manus-storage/logo_71171247.png"
+            src="/assets/brand/logo.png"
             alt="东方和平展览展示中心"
             className="h-8 w-auto object-contain"
           />
         </Link>
 
         {/* Desktop Nav — centered */}
-        <nav className="hidden md:flex items-center gap-7 absolute left-1/2 -translate-x-1/2">
+        <nav className="hidden lg:flex items-center gap-7 absolute left-1/2 -translate-x-1/2">
           {navItems.map((item) => {
             const isActive = location === item.path;
             return (
               <Link
                 key={item.path}
                 href={item.path}
-                className={`text-[13px] font-medium transition-colors duration-200 ${
+                className={`text-[13px] font-medium whitespace-nowrap transition-colors duration-200 ${
                   isActive
                     ? "text-[#C8102E]"
                     : "text-[#1d1d1f]/70 hover:text-[#1d1d1f]"
@@ -65,10 +65,10 @@ export default function Navbar() {
         </nav>
 
         {/* CTA */}
-        <div className="hidden md:flex items-center shrink-0">
+        <div className="hidden lg:flex items-center shrink-0">
           <Link
             href="/contact"
-            className="px-4 py-1.5 rounded-full text-[13px] font-semibold bg-[#C8102E] text-white hover:bg-[#a50d26] transition-colors"
+            className="px-4 py-1.5 rounded-full text-[13px] font-semibold whitespace-nowrap bg-[#C8102E] text-white hover:bg-[#a50d26] transition-colors"
           >
             联系我们
           </Link>
@@ -77,7 +77,7 @@ export default function Navbar() {
         {/* Mobile toggle */}
         <button
           onClick={() => setIsOpen(!isOpen)}
-          className="md:hidden p-1.5 rounded-lg transition-colors text-[#1d1d1f]"
+          className="lg:hidden p-1.5 rounded-lg transition-colors text-[#1d1d1f]"
           aria-label="菜单"
         >
           {isOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -86,7 +86,7 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {isOpen && (
-        <div className="md:hidden bg-white/95 backdrop-blur-xl border-b border-black/[0.06] animate-in fade-in slide-in-from-top-2 duration-200">
+        <div className="lg:hidden bg-white/95 backdrop-blur-xl border-b border-black/[0.06] animate-in fade-in slide-in-from-top-2 duration-200">
           <div className="container py-5 flex flex-col gap-1">
             {navItems.map((item) => {
               const isActive = location === item.path;

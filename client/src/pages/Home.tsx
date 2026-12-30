@@ -106,8 +106,8 @@ const categories = useMemo(() => {
     "展馆展览": {
       icon: <Building2 className="w-5 h-5" />,
       desc: "博物馆·纪念馆·沉浸式",
-      color: "text-blue-600",
-      activeBg: "bg-blue-600 text-white",
+      color: "text-[#C8102E]",
+      activeBg: "bg-[#C8102E] text-white",
     },
     "标识导视": {
       icon: <Signpost className="w-5 h-5" />,

@@ -54,7 +54,7 @@ export default function Advantages() {
             {/* 背景图 */}
             <div className="absolute inset-0 z-0">
               <img 
-                src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663774463463/oCREwFgEahLisNrw.jpg" 
+                src="/assets/cases/133/1.webp" 
                 alt="Core Advantages" 
                 className="w-full h-full object-cover opacity-60 md:opacity-75 transform hover:scale-105 transition-transform duration-700"
               />

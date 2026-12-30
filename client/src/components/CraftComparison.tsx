@@ -75,7 +75,7 @@ export default function CraftComparison() {
             >
               {/* 底层图：传统工艺 (左侧) */}
               <img 
-                src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663774463463/oXCASrGNLfqXPdjX.jpg" 
+                src="/assets/cases/134/3.webp" 
                 alt="传统粗放工艺" 
                 className="absolute inset-0 w-full h-full object-cover"
                 draggable={false}
@@ -91,7 +91,7 @@ export default function CraftComparison() {
                 style={{ left: `${sliderPosition}%` }}
               >
                 <img 
-                  src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663774463463/QxHnoqStSTNKXkiD.jpg" 
+                  src="/assets/cases/134/2.webp" 
                   alt="东方和平精密工艺" 
                   className="absolute inset-y-0 right-0 max-w-none object-cover h-full"
                   style={{ 
