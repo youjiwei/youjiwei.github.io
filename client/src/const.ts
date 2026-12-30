@@ -989,11 +989,11 @@ export const generateAllCases = (): CaseItem[] => {
   },
   {
     "id": "78",
-    "title": "朝阳区检查院标识系统",
+    "title": "朝阳区检察院标识系统",
     "category": "标识导视",
     "year": "2024年",
     "province": "北京",
-    "description": "朝阳区检查院标识系统更新",
+    "description": "朝阳区检察院标识系统更新",
     "tags": [
       "综合服务"
     ],

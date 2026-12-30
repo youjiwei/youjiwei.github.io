@@ -9,6 +9,7 @@ import Trends from "./pages/Trends";
 import Advantages from "./pages/Advantages";
 import Home from "./pages/Home";
 import Evolution from "./pages/Evolution";
+import Crafts from "./pages/Crafts";
 import Standards from "./pages/Standards";
 import Contact from "./pages/Contact";
 import CaseDetail from "./pages/CaseDetail";
@@ -32,6 +33,7 @@ function Router() {
       <Route path="/trends" component={Trends} />
       <Route path="/advantages" component={Advantages} />
       <Route path="/cases" component={Home} />
+      <Route path="/crafts" component={Crafts} />
       <Route path="/evolution" component={Evolution} />
       <Route path="/standards" component={Standards} />
       <Route path="/contact" component={Contact} />

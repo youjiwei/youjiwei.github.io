@@ -19,6 +19,7 @@ export default function Footer() {
     {
       title: "项目与工艺",
       items: [
+        { name: "工艺图鉴", path: "/crafts" },
         { name: "项目案例", path: "/cases" },
         { name: "工艺演进", path: "/evolution" },
         { name: "交付标准", path: "/standards" },

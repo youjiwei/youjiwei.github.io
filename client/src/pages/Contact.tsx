@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { MapPin, Phone, Mail, Clock, MessageSquare, Building2 } from "lucide-react";
+import { toast } from "sonner";
 import useDocumentTitle from "@/hooks/useDocumentTitle";
 
 export default function Contact() {
@@ -105,7 +106,7 @@ export default function Contact() {
                     type="button"
                     onClick={() => {
                       navigator.clipboard?.writeText("566650867");
-                      alert("已复制小红书号：566650867");
+                      toast.success("已复制小红书号：566650867");
                     }}
                     className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 text-white text-xs font-medium hover:bg-white/20 transition-colors"
                   >
@@ -141,7 +142,7 @@ export default function Contact() {
                 className="space-y-4"
                 onSubmit={(e) => {
                   e.preventDefault();
-                  alert("感谢您的咨询！我们将在1个工作日内与您联系。");
+                  toast.success("感谢您的咨询！我们将在1个工作日内与您联系。");
                 }}
               >
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">

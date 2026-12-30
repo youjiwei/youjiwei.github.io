@@ -22,8 +22,8 @@ export default function BrandHome() {
       "@type": "Organization",
       "name": "北京东方和平展览展示中心",
       "alternateName": "East Peace Exhibition Center",
-      "url": "https://dongfangexpo-c3d8xgby.manus.space",
-      "logo": "https://dongfangexpo-c3d8xgby.manus.space/logo.png",
+      "url": "https://dongfang-heping.netlify.app",
+      "logo": "https://dongfang-heping.netlify.app/assets/brand/logo.png",
       "description": "北京东方和平展览展示中心创立于2001年，深耕展览展示行业25年，致力于将卓越的物理制作工艺与前沿数字光影技术完美融合。",
       "foundingDate": "2001",
       "address": {

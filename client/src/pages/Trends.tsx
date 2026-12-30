@@ -61,9 +61,9 @@ export default function Trends() {
           <div className="relative rounded-3xl overflow-hidden bg-[#1d1d1f] text-white h-[360px] md:h-[460px] flex items-center">
             <div className="absolute inset-0 z-0">
               <img
-                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1400&q=80"
+                src="/assets/cases/135/3.webp"
                 alt="行业趋势"
-                className="w-full h-full object-cover opacity-30"
+                className="w-full h-full object-cover opacity-35"
               />
               <div className="absolute inset-0 bg-gradient-to-r from-[#1d1d1f] via-[#1d1d1f]/80 to-transparent" />
             </div>

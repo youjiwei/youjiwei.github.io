@@ -1,4 +1,5 @@
 import { useMemo } from "react";
+import { toast } from "sonner";
 import { useParams, useLocation } from "wouter";
 import { generateAllCases } from "@/const";
 import { XHS_COPY } from "@/xhs_copy";
@@ -211,7 +212,7 @@ export default function CaseDetail() {
                       const tagsStr = xhsCopy.tags.map((t) => `#${t.replace(/^#/, "")}`).join(" ");
                       const fullText = `${xhsCopy.title}\n\n${xhsCopy.body}\n\n${tagsStr}`;
                       navigator.clipboard?.writeText(fullText);
-                      alert("已复制小红书文案与话题标签！");
+                      toast.success("已复制小红书文案与话题标签！");
                     }}
                     className="px-3 py-1 rounded-full bg-[#FF2442] text-white text-xs font-semibold hover:bg-[#e01b36] transition-colors"
                   >

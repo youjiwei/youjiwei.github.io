@@ -25,6 +25,7 @@ export default function Navbar() {
     { name: "首页", path: "/" },
     { name: "行业趋势", path: "/trends" },
     { name: "核心优势", path: "/advantages" },
+    { name: "工艺图鉴", path: "/crafts" },
     { name: "项目案例", path: "/cases" },
     { name: "工艺演进", path: "/evolution" },
     { name: "交付标准", path: "/standards" },

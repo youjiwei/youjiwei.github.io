@@ -116,3 +116,6 @@ client/public/__manus__/version.json
 .manus/
 .manus-logs/
 *.bak
+
+.netlify/
+
