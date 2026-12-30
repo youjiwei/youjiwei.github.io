@@ -9,6 +9,8 @@ import Navbar from "@/components/Navbar";
 import { ArrowRight, ShieldCheck, Sparkles, TrendingUp, Cpu, Award, MapPin, ChevronRight } from "lucide-react";
 import { Link } from "wouter";
 import { generateAllCases, CaseItem } from "@/const";
+import { MATERIALS_DATA } from "@/data/materialsData";
+import MaterialCadDiagram from "@/components/MaterialCadDiagram";
 import CaseDetailModal from "@/components/CaseDetailModal";
 import { motion, useScroll, useTransform } from "framer-motion";
 import useDocumentTitle from "@/hooks/useDocumentTitle";
@@ -71,10 +73,10 @@ export default function BrandHome() {
   };
 
   const stats = [
-    { value: "25", unit: "年", label: "工艺底蕴与沉淀" },
-    { value: "50+", unit: "", label: "国家级展陈项目" },
-    { value: "111", unit: "个", label: "全量数字化案例" },
-    { value: "20", unit: "年", label: "超长结构安全质保" },
+    { value: "2001—2026", unit: "", label: "25 年工艺沉淀与信任" },
+    { value: "8大体系·20项", unit: "", label: "可检索材料与工艺库" },
+    { value: "111", unit: "个", label: "全量真实落地案例" },
+    { value: "20", unit: "年", label: "承重钢结构安全质保" },
   ];
 
   const navCards = [
@@ -117,68 +119,69 @@ export default function BrandHome() {
       <Navbar />
 
       {/* ── 1. HERO ── */}
-      <section className="relative min-h-[92vh] flex items-center justify-center overflow-hidden bg-[#1d1d1f] text-white">
-        {/* Background image */}
+      <section className="relative min-h-[92vh] flex items-center justify-center overflow-hidden bg-[#171717] text-white">
+        {/* Background image (LCP candidate — fetchPriority high, no lazy load) */}
         <div className="absolute inset-0 z-0">
           <img
             src="/assets/cases/135/1.webp"
-            alt="展馆空间"
+            alt="三星堆展馆数实融合空间"
+            fetchPriority="high"
             className="w-full h-full object-cover opacity-35"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#1d1d1f]/60 via-transparent to-[#1d1d1f]" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#171717]/65 via-[#171717]/20 to-[#171717]" />
         </div>
 
         <div className="container relative z-10 text-center pt-20 pb-24">
           {/* Eyebrow */}
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/15 text-white/85 text-[12px] font-semibold tracking-[0.06em] uppercase mb-8">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#C8102E] animate-pulse" />
-            PHYGITAL EXHIBITION SPACE · 数实融合空间
+          <div className="font-mono-tech inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/15 text-white/90 text-[10px] sm:text-[11px] font-medium tracking-[0.08em] sm:tracking-[0.12em] uppercase whitespace-nowrap mb-7">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#A61C24] animate-pulse shrink-0" />
+            PHYGITAL SPACE · 2001 — 2026
           </div>
 
           {/* Headline */}
-          <h1 className="text-[clamp(2.25rem,6vw,4.5rem)] font-bold tracking-[-0.04em] leading-[1.06] mb-6">
+          <h1 className="font-editorial text-[clamp(1.95rem,5.5vw,4.5rem)] font-semibold tracking-tight leading-[1.12] mb-6">
             从工艺执行方，到<br />
-            <span className="text-[#C8102E]">品牌视觉空间战略伙伴</span>
+            <span className="text-[#E0434B]">品牌视觉空间战略伙伴</span>
           </h1>
 
           {/* Subline */}
-          <p className="text-[clamp(1rem,2vw,1.25rem)] text-white/60 max-w-2xl mx-auto leading-relaxed font-normal mb-10">
+          <p className="text-[clamp(1rem,2vw,1.2rem)] text-white/70 max-w-2xl mx-auto leading-relaxed font-normal mb-10">
             东方和平深耕展览展示行业 25 年，以国家级项目交付标准，<br className="hidden md:inline" />
-            开创数实融合空间新纪元，承接 50+ 国家级重大展陈。
+            构建 8 大体系 20 项材料检索库，开创数实融合空间新纪元。
           </p>
 
           {/* CTAs */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
             <Link
-              href="/cases"
-              className="btn-brand text-[15px] px-7 py-3 gap-2"
+              href="/crafts"
+              className="inline-flex items-center gap-2 px-7 py-3 rounded-md bg-[#A61C24] text-white text-[14px] font-semibold hover:bg-[#8A151B] transition-colors"
             >
-              浏览项目案例库
+              进入材料工艺检索库
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
-              href="/advantages"
-              className="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-[15px] font-semibold hover:bg-white/18 transition-all duration-200"
+              href="/cases"
+              className="inline-flex items-center gap-2 px-7 py-3 rounded-md bg-white/10 backdrop-blur-md border border-white/25 text-white text-[14px] font-semibold hover:bg-white/20 transition-all duration-200"
             >
-              了解核心优势
+              浏览 111 个落地案例
             </Link>
           </div>
         </div>
 
-        {/* Bottom fade */}
-        <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-white to-transparent z-10" />
+        {/* Bottom fade — clean hairline transition without muddy grey band */}
+        <div className="absolute bottom-0 left-0 right-0 h-12 bg-gradient-to-t from-[#171717] to-transparent z-10" />
       </section>
 
       {/* ── 2. STATS STRIP ── */}
-      <section className="py-14 bg-white border-b border-[#e5e5ea]">
-        <div className="container">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-0 divide-x divide-[#e5e5ea]">
+      <section className="py-12 bg-[#FAF9F6] border-b border-[#E5E3DC]">
+        <div className="max-w-[1280px] mx-auto px-4 sm:px-8">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-y-6 md:gap-0 md:divide-x divide-[#E5E3DC]">
             {stats.map((s) => (
-              <div key={s.label} className="text-center px-6 py-2">
-                <p className="text-[clamp(2rem,4vw,3rem)] font-bold tracking-[-0.04em] text-[#1d1d1f] leading-none">
-                  {s.value}<span className="text-[#C8102E]">{s.unit}</span>
+              <div key={s.label} className="text-center px-4 sm:px-6 py-1">
+                <p className="font-mono-tech text-[clamp(1.35rem,2.6vw,2.15rem)] font-medium tracking-tight text-[#171717] leading-tight">
+                  {s.value}<span className="text-[#A61C24]">{s.unit}</span>
                 </p>
-                <p className="text-[13px] text-[#6e6e73] mt-2">{s.label}</p>
+                <p className="text-[12px] text-[#57534E] mt-1.5">{s.label}</p>
               </div>
             ))}
           </div>
@@ -309,6 +312,68 @@ export default function BrandHome() {
                   <div className="mt-auto flex items-center gap-1 text-[#C8102E] text-[13px] font-semibold group-hover:gap-2 transition-all duration-200">
                     进入探索
                     <ChevronRight className="w-3.5 h-3.5" />
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* ── 5.5 MATERIAL LIBRARY QUICK PREVIEW ── */}
+      <section className="py-16 bg-[#FAF9F6] border-y border-[#E5E3DC]">
+        <div className="max-w-[1280px] mx-auto px-4 sm:px-8 space-y-8">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div className="space-y-2">
+              <p className="font-mono-tech text-[11px] uppercase tracking-[0.14em] text-[#A61C24]">
+                MATERIAL LIBRARY · 8 大体系 20 项材料
+              </p>
+              <h2 className="font-editorial text-2xl sm:text-4xl font-semibold text-[#171717]">
+                材料与工艺检索库速览
+              </h2>
+              <p className="text-sm text-[#57534E]">
+                透明公开参考造价、质保年限与 20 年现场避坑提示，支持参数并排对比与选材单导出。
+              </p>
+            </div>
+            <Link
+              href="/crafts"
+              className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-md bg-[#171717] text-white text-xs font-semibold hover:bg-[#A61C24] transition-colors self-start sm:self-auto shrink-0"
+            >
+              进入完整 20 项检索库
+              <ArrowRight className="w-3.5 h-3.5" />
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {["EP-S01", "EP-L01", "EP-V01", "EP-T01"].map((sku) => {
+              const m = MATERIALS_DATA.find((x) => x.sku === sku);
+              if (!m) return null;
+              return (
+                <Link
+                  key={m.sku}
+                  href={`/crafts?q=${encodeURIComponent(m.sku)}`}
+                  className="group rounded-lg border border-[#E5E3DC] bg-white overflow-hidden hover:border-[#A61C24]/50 transition-colors"
+                >
+                  <div className="aspect-[16/10] bg-[#141414] overflow-hidden relative">
+                    {m.image ? (
+                      <img
+                        src={m.image}
+                        alt={m.name}
+                        loading="lazy"
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                      />
+                    ) : (
+                      <MaterialCadDiagram variant={m.cadVariant} sku={m.sku} specLabel={m.specLabel} />
+                    )}
+                    <span className="absolute top-2 left-2 px-1.5 py-0.5 rounded bg-black/75 font-mono-tech text-[10px] text-[#D4A843]">
+                      {m.sku}
+                    </span>
+                  </div>
+                  <div className="p-4 space-y-1">
+                    <p className="text-[10px] font-medium text-[#A61C24]">{m.category}</p>
+                    <h3 className="text-sm font-bold text-[#171717] line-clamp-1 group-hover:text-[#A61C24] transition-colors">
+                      {m.name}
+                    </h3>
+                    <p className="font-mono-tech text-[11px] text-[#57534E]">{m.priceRange}</p>
                   </div>
                 </Link>
               );

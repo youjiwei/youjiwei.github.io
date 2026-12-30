@@ -4,6 +4,8 @@ import NotFound from "@/pages/NotFound";
 import { Route, Switch, useLocation } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
+import { BriefProvider } from "./contexts/BriefContext";
+import BriefDrawer from "./components/BriefDrawer";
 import BrandHome from "./pages/BrandHome";
 import Trends from "./pages/Trends";
 import Advantages from "./pages/Advantages";
@@ -58,10 +60,13 @@ function App() {
         defaultTheme="light"
         // switchable
       >
-        <TooltipProvider>
-          <Toaster />
-          <Router />
-        </TooltipProvider>
+        <BriefProvider>
+          <TooltipProvider>
+            <Toaster />
+            <Router />
+            <BriefDrawer />
+          </TooltipProvider>
+        </BriefProvider>
       </ThemeProvider>
     </ErrorBoundary>
   );

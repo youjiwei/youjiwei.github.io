@@ -108,8 +108,8 @@ export default function FeaturedCasesByCategory({ allCases }: Props) {
             <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight leading-tight">
               精选案例 · 按类别探索
             </h2>
-            <p className="text-sm text-white/50 max-w-lg leading-relaxed">
-              从国家级展馆到品牌空间，东方和平深耕五大核心业务方向，每一类均有标杆案例可查。
+            <p className="text-sm text-white/55 max-w-xl leading-relaxed">
+              深耕五大核心业务方向，从国家级展馆到品牌空间，每一类均有标杆案例可查。
             </p>
           </div>
           <Link
@@ -184,20 +184,13 @@ export default function FeaturedCasesByCategory({ allCases }: Props) {
                 onClick={() => setLocation(`/case/${item.id}`)}
                 className="group relative bg-white/5 rounded-2xl overflow-hidden border border-white/8 hover:border-white/20 hover:-translate-y-1 hover:shadow-[0_20px_60px_rgba(0,0,0,0.5)] transition-all duration-300 cursor-pointer"
               >
-                {/* 全幅图片 + 叠加信息 */}
-                <div className="relative aspect-[4/3] overflow-hidden bg-black">
-                  {/* 模糊底层 */}
-                  <img
-                    src={item.image}
-                    alt=""
-                    aria-hidden="true"
-                    className="absolute inset-0 w-full h-full object-cover blur-xl opacity-30 scale-110 pointer-events-none"
-                  />
-                  {/* 主图 */}
+                {/* 全幅图片 + 叠加信息（移除冗余模糊底层 img） */}
+                <div className="relative aspect-[4/3] overflow-hidden bg-[#141414]">
                   <img
                     src={item.image}
                     alt={item.title}
-                    className="relative z-10 w-full h-full object-contain opacity-90 group-hover:opacity-100 group-hover:scale-[1.03] transition-all duration-500"
+                    loading="lazy"
+                    className="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-[1.03] transition-all duration-500"
                   />
 
                   {/* 顶部：类别 + 年份 */}

@@ -11,10 +11,14 @@ import {
   MapPin,
   Briefcase,
   Cpu,
+  Plus,
+  Check,
 } from "lucide-react";
 import { Building2, Tent, Signpost, Layers, Wrench } from "lucide-react";
 import { useLocation } from "wouter";
 import useDocumentTitle from "@/hooks/useDocumentTitle";
+import { useBrief } from "@/contexts/BriefContext";
+import { toast } from "sonner";
 
 // 解析 URL query string
 function getQueryParam(key: string): string {
@@ -38,6 +42,7 @@ export default function Home() {
   });
 
   const allCases = useMemo(() => generateAllCases(), []);
+  const { toggleCase, hasCase } = useBrief();
 
   const [selectedYear, setSelectedYear] = useState<string>("全部年份");
   const [selectedCategory, setSelectedCategory] = useState<string>(() => {
@@ -420,22 +425,17 @@ const categories = useMemo(() => {
 
           {/* 案例网格展示 */}
           {pagedCases.length > 0 ? (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-              {pagedCases.map((item) => (
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+              {pagedCases.map((item) => {
+                const inBrief = hasCase(item.id);
+                return (
                       <article
                         key={item.id}
                         onClick={() => handleOpenDetail(item)}
-                        className="group relative overflow-hidden rounded-2xl cursor-pointer bg-[#f5f5f7] border border-[#e5e5ea] hover:border-[#C8102E]/30 hover:shadow-lg transition-all duration-300"
+                        className="group relative overflow-hidden rounded-lg cursor-pointer bg-white border border-[#E5E3DC] hover:border-[#A61C24]/50 transition-colors"
                       >
-                        {/* 图片区 */}
-                        <div className="relative aspect-[4/3] overflow-hidden bg-black">
-                          <img
-                            src={item.image}
-                            alt=""
-                            loading="lazy"
-                            aria-hidden="true"
-                            className="absolute inset-0 w-full h-full object-cover blur-xl opacity-35 scale-110 pointer-events-none"
-                          />
+                        {/* 图片区（移除冗余模糊背景 img，杜绝空 src） */}
+                        <div className="relative aspect-[4/3] overflow-hidden bg-[#141414]">
                           <img
                             src={item.image}
                             alt={
@@ -443,44 +443,68 @@ const categories = useMemo(() => {
                               `${item.title} - 东方和平展陈案例`
                             }
                             loading="lazy"
-                            className="relative z-10 w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500 ease-out"
+                            className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500 ease-out"
                           />
 
-                          {/* 省份 + 年份标签 */}
-                          <div className="absolute top-3 left-3 z-20 flex gap-1.5 flex-wrap">
-                            {item.province && (
-                              <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-black/50 text-white/90 backdrop-blur-sm">
-                                {item.province}
+                          {/* 省份 + 年份标签 + 加入简报按钮 */}
+                          <div className="absolute top-3 inset-x-3 z-20 flex items-start justify-between gap-2">
+                            <div className="flex gap-1.5 flex-wrap">
+                              {item.province && (
+                                <span className="px-2 py-0.5 rounded text-[10px] font-medium bg-black/65 text-white/95 backdrop-blur-sm">
+                                  {item.province}
+                                </span>
+                              )}
+                              <span className="font-mono-tech px-2 py-0.5 rounded text-[10px] font-medium bg-[#A61C24]/90 text-white backdrop-blur-sm">
+                                {extractYear(item.year)}
                               </span>
-                            )}
-                            <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-[#C8102E]/80 text-white backdrop-blur-sm">
-                              {extractYear(item.year)}
-                            </span>
+                            </div>
+                            <button
+                              type="button"
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                const added = toggleCase({
+                                  id: item.id,
+                                  title: item.title,
+                                  category: item.category,
+                                  year: extractYear(item.year),
+                                  province: item.province,
+                                });
+                                toast.success(added ? "已加入方案简报" : "已从方案简报移除");
+                              }}
+                              className={`inline-flex items-center gap-1 px-2 py-1 rounded text-[10px] font-semibold backdrop-blur-sm border transition-colors shrink-0 ${
+                                inBrief
+                                  ? "bg-[#A61C24] text-white border-[#A61C24]"
+                                  : "bg-black/65 text-white border-white/20 hover:bg-[#A61C24] hover:border-[#A61C24]"
+                              }`}
+                            >
+                              {inBrief ? <Check className="w-3 h-3" /> : <Plus className="w-3 h-3" />}
+                              {inBrief ? "已加简报" : "简报"}
+                            </button>
                           </div>
 
                           {/* 底部渐变遮罩 */}
-                          <div className="absolute inset-x-0 bottom-0 z-20 pt-12 pb-4 px-4 bg-gradient-to-t from-black/80 via-black/40 to-transparent">
+                          <div className="absolute inset-x-0 bottom-0 z-20 pt-12 pb-3.5 px-4 bg-gradient-to-t from-black/85 via-black/45 to-transparent">
                             <div className="mb-1">
-                              <span className="text-[10px] font-semibold uppercase tracking-[0.08em] text-white/60">
+                              <span className="text-[10px] font-medium uppercase tracking-[0.08em] text-white/70">
                                 {item.category}
                               </span>
                             </div>
-                            <h3 className="text-[15px] font-semibold leading-snug tracking-[-0.01em] text-white line-clamp-2 mb-2.5">
+                            <h3 className="text-[15px] font-semibold leading-snug text-white line-clamp-2 mb-2">
                               {item.title}
                             </h3>
-                            <div className="flex items-center justify-between">
+                            <div className="flex items-center justify-between gap-2">
                               <div className="flex flex-wrap gap-1">
                                 {item.technologies.slice(0, 3).map((tech) => (
                                   <span
                                     key={tech}
-                                    className="px-2 py-0.5 rounded-full text-[10px] font-medium bg-white/15 text-white/90 backdrop-blur-sm border border-white/20"
+                                    className="px-2 py-0.5 rounded text-[10px] font-medium bg-white/15 text-white/95 backdrop-blur-sm border border-white/20"
                                   >
                                     {tech}
                                   </span>
                                 ))}
                               </div>
-                              <span className="flex items-center gap-0.5 text-[11px] font-semibold text-white/80 group-hover:text-white group-hover:translate-x-0.5 transition-all duration-200">
-                                工艺详情
+                              <span className="flex items-center gap-0.5 text-[11px] font-semibold text-white/85 group-hover:text-white transition-colors shrink-0">
+                                详情
                                 <ChevronRight className="w-3.5 h-3.5" />
                               </span>
                             </div>
@@ -489,14 +513,15 @@ const categories = useMemo(() => {
 
                         {/* 卡片底部简介 */}
                         {item.description && (
-                          <div className="px-4 py-3">
-                            <p className="text-[12px] text-[#6e6e73] leading-relaxed line-clamp-2">
+                          <div className="px-4 py-3 bg-white">
+                            <p className="text-[12px] text-[#57534E] leading-relaxed line-clamp-2">
                               {item.description}
                             </p>
                           </div>
                         )}
                       </article>
-              ))}
+                );
+              })}
             </div>
           ) : (
             <div className="bg-[#f5f5f7] rounded-2xl border border-[#e5e5ea] p-16 text-center space-y-4">

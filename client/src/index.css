@@ -10,14 +10,51 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/* ── SF Pro system font stack (Apple Design Language) ── */
+/* ── Museum Monograph Typography (Editorial Serif + UI Sans + Tech Mono) ── */
 :root {
-  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
-    "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB",
-    "Microsoft YaHei", sans-serif;
+  font-family: "DM Sans", "Noto Sans SC", -apple-system, BlinkMacSystemFont,
+    "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
+}
+
+.font-editorial {
+  font-family: "Cormorant Garamond", "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
+}
+
+.font-mono-tech {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* Native <dialog> scroll containment & backdrop (Modern Web Guidance) */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background-color: rgba(23, 23, 23, 0.56);
+  backdrop-filter: blur(4px);
+}
+
+/* Clean print layout for Export Brief Drawer */
+@media print {
+  body > #root {
+    display: none !important;
+  }
+  dialog#brief-drawer {
+    position: static !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    border: none !important;
+    box-shadow: none !important;
+    display: block !important;
+  }
+  dialog#brief-drawer .no-print {
+    display: none !important;
+  }
 }
 
 @theme inline {
@@ -60,22 +97,26 @@
 }
 
 :root {
-  /* ── Brand Colors ── */
-  --brand-red: #C8102E;
-  --brand-red-dark: #a50d26;
-  --brand-red-light: rgba(200, 16, 46, 0.08);
+  /* ── Brand & Monograph Colors ── */
+  --brand-red: #A61C24;
+  --brand-red-dark: #8A151B;
+  --brand-red-light: rgba(166, 28, 36, 0.08);
+  --paper-canvas: #FAF9F6;
+  --hairline: #E5E3DC;
+  --ink-primary: #171717;
+  --ink-muted: #57534E;
 
-  /* ── Apple Grays ── */
-  --apple-black: #1d1d1f;
-  --apple-gray-1: #f5f5f7;
-  --apple-gray-2: #e5e5ea;
-  --apple-gray-3: #6e6e73;
-  --apple-gray-4: #86868b;
+  /* ── Neutral Grays ── */
+  --apple-black: #171717;
+  --apple-gray-1: #FAF9F6;
+  --apple-gray-2: #E5E3DC;
+  --apple-gray-3: #57534E;
+  --apple-gray-4: #78716C;
 
   /* ── Semantic Tokens ── */
-  --radius: 0.75rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.12 0.005 285);
+  --radius: 0.5rem;
+  --background: #FAF9F6;
+  --foreground: #171717;
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.12 0.005 285);
   --popover: oklch(1 0 0);
@@ -141,7 +182,11 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-[#FAF9F6] text-[#171717] selection:bg-[#A61C24]/15 selection:text-[#A61C24];
+  }
+  :focus-visible {
+    outline: 2px solid #A61C24;
+    outline-offset: 3px;
   }
   button:not(:disabled),
   [role="button"]:not([aria-disabled="true"]),

@@ -1,17 +1,18 @@
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 import { toast } from "sonner";
-import { useParams, useLocation } from "wouter";
+import { useParams, useLocation, Link } from "wouter";
 import { generateAllCases } from "@/const";
 import { XHS_COPY } from "@/xhs_copy";
+import { useBrief } from "@/contexts/BriefContext";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { ArrowLeft, MapPin, Calendar, Tag, Cpu, ChevronRight, ExternalLink, BookOpen, Hash } from "lucide-react";
-import { useState } from "react";
+import { ArrowLeft, MapPin, Calendar, Tag, Cpu, ChevronRight, ExternalLink, BookOpen, Hash, Plus, Check } from "lucide-react";
 import useDocumentTitle from "@/hooks/useDocumentTitle";
 
 export default function CaseDetail() {
   const params = useParams<{ id: string }>();
   const [, setLocation] = useLocation();
+  const { toggleCase, hasCase } = useBrief();
   const allCases = useMemo(() => generateAllCases(), []);
   const item = useMemo(() => allCases.find((c) => c.id === params.id), [allCases, params.id]);
   const [activeImg, setActiveImg] = useState(0);
@@ -141,17 +142,21 @@ export default function CaseDetail() {
                 </div>
               )}
 
-              {/* 工艺标签 */}
+              {/* 工艺标签（点击直达材料工艺检索库） */}
               {item.technologies.length > 0 && (
                 <div className="space-y-2">
-                  <h3 className="text-sm font-bold text-[#1d1d1f] flex items-center gap-1.5">
-                    <Cpu className="w-3.5 h-3.5" /> 工艺技术
+                  <h3 className="text-sm font-bold text-[#171717] flex items-center gap-1.5">
+                    <Cpu className="w-3.5 h-3.5 text-[#A61C24]" /> 工艺技术（点击查参数）
                   </h3>
                   <div className="flex flex-wrap gap-2">
                     {item.technologies.map((t) => (
-                      <span key={t} className="px-2.5 py-1 rounded-full bg-[#f5f5f7] text-[#1d1d1f] text-xs font-medium border border-[#e5e5ea]">
-                        {t}
-                      </span>
+                      <Link
+                        key={t}
+                        href={`/crafts?q=${encodeURIComponent(t)}`}
+                        className="px-2.5 py-1 rounded-md bg-[#FAF9F6] text-[#171717] text-xs font-medium border border-[#E5E3DC] hover:border-[#A61C24] hover:text-[#A61C24] transition-colors"
+                      >
+                        {t} →
+                      </Link>
                     ))}
                   </div>
                 </div>
@@ -160,31 +165,56 @@ export default function CaseDetail() {
               {/* 标签 */}
               {item.tags.length > 0 && (
                 <div className="space-y-2">
-                  <h3 className="text-sm font-bold text-[#1d1d1f] flex items-center gap-1.5">
-                    <Tag className="w-3.5 h-3.5" /> 服务标签
+                  <h3 className="text-sm font-bold text-[#171717] flex items-center gap-1.5">
+                    <Tag className="w-3.5 h-3.5 text-[#A61C24]" /> 服务标签
                   </h3>
                   <div className="flex flex-wrap gap-2">
                     {item.tags.map((t) => (
-                      <span key={t} className="px-2.5 py-1 rounded-full bg-[#C8102E]/08 text-[#C8102E] text-xs font-medium">
+                      <Link
+                        key={t}
+                        href={`/crafts?q=${encodeURIComponent(t)}`}
+                        className="px-2.5 py-1 rounded-md bg-[#A61C24]/08 text-[#A61C24] text-xs font-medium hover:bg-[#A61C24] hover:text-white transition-colors"
+                      >
                         {t}
-                      </span>
+                      </Link>
                     ))}
                   </div>
                 </div>
               )}
 
               {/* CTA */}
-              <div className="pt-2 space-y-3">
+              <div className="pt-2 space-y-2.5">
+                <button
+                  type="button"
+                  onClick={() => {
+                    const added = toggleCase({
+                      id: item.id,
+                      title: item.title,
+                      category: item.category,
+                      year: item.year,
+                      province: item.province,
+                    });
+                    toast.success(added ? "已加入方案简报" : "已从方案简报移除");
+                  }}
+                  className={`w-full flex items-center justify-center gap-2 py-2.5 rounded-md text-sm font-semibold border transition-colors ${
+                    hasCase(item.id)
+                      ? "bg-[#A61C24] text-white border-[#A61C24]"
+                      : "bg-[#171717] text-white border-[#171717] hover:bg-[#A61C24] hover:border-[#A61C24]"
+                  }`}
+                >
+                  {hasCase(item.id) ? <Check className="w-4 h-4" /> : <Plus className="w-4 h-4" />}
+                  {hasCase(item.id) ? "已加入方案简报" : "加入方案简报（导出选材单）"}
+                </button>
                 <button
                   onClick={() => setLocation("/contact")}
-                  className="w-full flex items-center justify-center gap-2 py-3 rounded-xl bg-[#C8102E] text-white text-sm font-semibold hover:bg-[#a50d26] transition-colors"
+                  className="w-full flex items-center justify-center gap-2 py-2.5 rounded-md bg-[#A61C24] text-white text-sm font-semibold hover:bg-[#8A151B] transition-colors"
                 >
                   咨询此类项目
                   <ExternalLink className="w-4 h-4" />
                 </button>
                 <button
                   onClick={() => setLocation("/cases")}
-                  className="w-full flex items-center justify-center gap-2 py-3 rounded-xl bg-[#f5f5f7] text-[#1d1d1f] text-sm font-semibold hover:bg-[#e5e5ea] transition-colors"
+                  className="w-full flex items-center justify-center gap-2 py-2.5 rounded-md bg-[#FAF9F6] text-[#171717] text-sm font-semibold border border-[#E5E3DC] hover:border-[#171717]/40 transition-colors"
                 >
                   <ArrowLeft className="w-4 h-4" /> 返回案例库
                 </button>
