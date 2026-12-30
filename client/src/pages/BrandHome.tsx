@@ -75,7 +75,7 @@ export default function BrandHome() {
   const stats = [
     { value: "2001—2026", unit: "", label: "25 年工艺沉淀与信任" },
     { value: "8大体系·20项", unit: "", label: "可检索材料与工艺库" },
-    { value: "111", unit: "个", label: "全量真实落地案例" },
+    { value: "114", unit: "个", label: "全量真实落地案例" },
     { value: "20", unit: "年", label: "承重钢结构安全质保" },
   ];
 
@@ -163,7 +163,7 @@ export default function BrandHome() {
               href="/cases"
               className="inline-flex items-center gap-2 px-7 py-3 rounded-md bg-white/10 backdrop-blur-md border border-white/25 text-white text-[14px] font-semibold hover:bg-white/20 transition-all duration-200"
             >
-              浏览 111 个落地案例
+              浏览 114 个落地案例
             </Link>
           </div>
         </div>

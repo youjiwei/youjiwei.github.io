@@ -116,7 +116,7 @@ export default function FeaturedCasesByCategory({ allCases }: Props) {
             href="/cases"
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-white/15 text-white/70 text-xs font-medium hover:bg-white/5 hover:text-white transition-all self-start md:self-auto shrink-0"
           >
-            浏览全部 111 个案例
+            浏览全部 114 个案例
             <ArrowRight className="w-3.5 h-3.5" />
           </Link>
         </div>

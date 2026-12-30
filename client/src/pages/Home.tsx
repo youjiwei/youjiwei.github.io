@@ -37,7 +37,7 @@ export default function Home() {
   useDocumentTitle({
     title: "项目案例库 | 东方和平展览展示中心",
     description:
-      "东方和平展览展示案例中心，111个涵盖国家级展陈、数字多媒体、精密标识、LED亮化等领域的真实物理交付案例。",
+      "东方和平展览展示案例中心，114个涵盖国家级展陈、数字多媒体、精密标识、LED亮化等领域的真实物理交付案例。",
     keywords: "东方和平案例,博物馆工程,数字展厅案例,楼体发光字,展览展示",
   });
 
@@ -104,7 +104,7 @@ const categories = useMemo(() => {
   const CATEGORY_CONFIG: Record<string, { icon: React.ReactNode; desc: string; color: string; activeBg: string }> = {
     "全部类别": {
       icon: <Layers className="w-5 h-5" />,
-      desc: "全部 111 个案例",
+      desc: "全部 114 个案例",
       color: "text-[#1d1d1f]",
       activeBg: "bg-[#1d1d1f] text-white",
     },

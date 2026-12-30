@@ -52,8 +52,8 @@ const AI_MODULES: AiModule[] = [
     code: "02",
     phase: "第一阶段 · 0-3个月",
     title: "案例检索与标书速配",
-    subtitle: "从 111 个历史项目中自动匹配同行业标杆",
-    knowledgeBase: ["111 个案例结构化数据库", "七维度标签（地域/规模/工艺）", "国家级背书素材包"],
+    subtitle: "从 114 个历史项目中自动匹配同行业标杆",
+    knowledgeBase: ["114 个案例结构化数据库", "七维度标签（地域/规模/工艺）", "国家级背书素材包"],
     deliverables: ["30 秒输出相关案例清单", "自动提取可复用工艺亮点", "一键生成 Markdown 投标摘要"],
     sampleQuestion: "去深圳/泉州投标一个园区主入口精神堡垒项目，帮我找东方和平最能打的参考案例和参数。",
     sampleAnswer:
@@ -146,7 +146,7 @@ export default function Evolution() {
   useDocumentTitle({
     title: "四代工艺演进与AI战略 | 1998–2026+ 东方和平案例变迁史",
     description:
-      "追溯东方和平从精密标识、灯箱结构、博物馆展陈到数实融合与 AI 私人助手「小艾」的完整演进史，自动关联 111 个真实落地案例。",
+      "追溯东方和平从精密标识、灯箱结构、博物馆展陈到数实融合与 AI 私人助手「小艾」的完整演进史，自动关联 114 个真实落地案例。",
     keywords: "东方和平工艺演进,案例变迁,AI展厅助手,数实融合,国际展陈标杆",
   });
 
@@ -240,7 +240,7 @@ export default function Evolution() {
                   AI 私人助手「小艾」路线图
                 </h1>
                 <p className="text-sm sm:text-[15px] text-[#57534E] leading-relaxed">
-                  系统将东方和平 <span className="font-mono-tech font-medium text-[#171717]">111</span> 个真实落地案例按年份自动归档，并清晰呈现从传统工艺到数实融合、再到 2026+ AI 赋能的业务重构方案。
+                  系统将东方和平 <span className="font-mono-tech font-medium text-[#171717]">114</span> 个真实落地案例按年份自动归档，并清晰呈现从传统工艺到数实融合、再到 2026+ AI 赋能的业务重构方案。
                 </p>
               </div>
               <Link
@@ -395,7 +395,7 @@ export default function Evolution() {
                     {
                       label: "第二层 · 旗舰利润核",
                       title: "博物馆展陈 · 气密展柜 · 精神堡垒",
-                      desc: "与 111 个真实国家级项目双向互链，用 GB 国标和 20 年结构质保锁死高端信任溢价。",
+                      desc: "与 114 个真实国家级项目双向互链，用 GB 国标和 20 年结构质保锁死高端信任溢价。",
                     },
                     {
                       label: "第三层 · 未来增长极",

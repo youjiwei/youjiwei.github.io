@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useMemo, useState, useEffect } from "react";
 import { toast } from "sonner";
 import { useParams, useLocation, Link } from "wouter";
 import { generateAllCases } from "@/const";
@@ -8,6 +8,8 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ArrowLeft, MapPin, Calendar, Tag, Cpu, ChevronRight, ExternalLink, BookOpen, Hash, Plus, Check } from "lucide-react";
 import useDocumentTitle from "@/hooks/useDocumentTitle";
+
+const SITE_ORIGIN = "https://dongfang-heping.netlify.app";
 
 export default function CaseDetail() {
   const params = useParams<{ id: string }>();
@@ -19,11 +21,105 @@ export default function CaseDetail() {
   const [xhsExpanded, setXhsExpanded] = useState(false);
   const xhsCopy = XHS_COPY[params.id || ""];
 
+  // Reset gallery index when switching between related cases
+  useEffect(() => {
+    setActiveImg(0);
+    setXhsExpanded(false);
+  }, [params.id]);
+
+  // Related cases (same category first, excluding self) for strong SEO internal linking
+  const relatedCases = useMemo(() => {
+    if (!item) return [];
+    return allCases
+      .filter((c) => c.id !== item.id)
+      .sort((a, b) => {
+        const aScore = (a.category === item.category ? 3 : 0) + a.technologies.filter((t) => item.technologies.includes(t)).length;
+        const bScore = (b.category === item.category ? 3 : 0) + b.technologies.filter((t) => item.technologies.includes(t)).length;
+        return bScore - aScore;
+      })
+      .slice(0, 4);
+  }, [allCases, item]);
+
   useDocumentTitle({
-    title: item ? `${item.title} | 东方和平展览展示中心` : "案例详情 | 东方和平",
-    description: item ? item.description.slice(0, 120) : "",
-    keywords: item ? item.tags.join(",") : "",
+    title: item ? `${item.title} | ${item.category}案例 · 东方和平展览展示中心` : "案例详情 | 东方和平",
+    description: item ? item.description.slice(0, 155) : "",
+    keywords: item ? [...item.tags, ...item.technologies, item.province, item.category, "东方和平"].join(",") : "",
   });
+
+  // Inject CreativeWork + BreadcrumbList JSON-LD and OG/canonical SEO tags per case
+  useEffect(() => {
+    if (!item) return;
+    const url = `${SITE_ORIGIN}/case/${item.id}`;
+    const heroAbs = `${SITE_ORIGIN}${item.image}`;
+
+    const setMeta = (attr: "property" | "name", key: string, content: string) => {
+      let el = document.querySelector(`meta[${attr}="${key}"]`);
+      if (!el) {
+        el = document.createElement("meta");
+        el.setAttribute(attr, key);
+        document.head.appendChild(el);
+      }
+      el.setAttribute("content", content);
+    };
+
+    setMeta("property", "og:title", `${item.title} | 东方和平展览展示中心`);
+    setMeta("property", "og:description", item.description.slice(0, 155));
+    setMeta("property", "og:image", heroAbs);
+    setMeta("property", "og:url", url);
+    setMeta("name", "twitter:image", heroAbs);
+
+    let canonical = document.querySelector('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement("link");
+      canonical.setAttribute("rel", "canonical");
+      document.head.appendChild(canonical);
+    }
+    canonical.setAttribute("href", url);
+
+    const jsonLd = {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CreativeWork",
+          name: item.title,
+          headline: item.title,
+          description: item.description,
+          url,
+          image: (item.images && item.images.length > 0 ? item.images : [item.image]).map((img) => `${SITE_ORIGIN}${img}`),
+          keywords: [...item.tags, ...item.technologies].join(", "),
+          genre: item.category,
+          dateCreated: item.year,
+          contentLocation: {
+            "@type": "Place",
+            name: item.province || "中国",
+          },
+          creator: {
+            "@type": "Organization",
+            name: "北京东方和平展览展示中心",
+            url: SITE_ORIGIN,
+          },
+        },
+        {
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "首页", item: `${SITE_ORIGIN}/` },
+            { "@type": "ListItem", position: 2, name: "项目案例库", item: `${SITE_ORIGIN}/cases` },
+            { "@type": "ListItem", position: 3, name: item.title, item: url },
+          ],
+        },
+      ],
+    };
+
+    const script = document.createElement("script");
+    script.type = "application/ld+json";
+    script.id = "jsonld-case-detail";
+    script.text = JSON.stringify(jsonLd);
+    document.head.appendChild(script);
+
+    return () => {
+      document.getElementById("jsonld-case-detail")?.remove();
+    };
+  }, [item]);
 
   if (!item) {
     return (
@@ -46,35 +142,45 @@ export default function CaseDetail() {
   }
 
   const images = item.images && item.images.length > 0 ? item.images : [item.image];
+  const currentCaption = item.imageAlts?.[activeImg] || item.imageAlt || item.title;
 
   return (
-    <div className="min-h-screen flex flex-col bg-white text-[#1d1d1f]">
+    <div className="min-h-screen flex flex-col bg-[#FAF9F6] text-[#171717]">
       <Navbar />
 
-      <main className="flex-1 pt-[calc(52px+2rem)] pb-16">
-        <div className="container space-y-10">
+      <main className="flex-1 pt-[calc(64px+2rem)] pb-16">
+        <div className="max-w-[1280px] mx-auto px-4 sm:px-8 space-y-10">
 
           {/* 面包屑 */}
-          <nav className="flex items-center gap-1.5 text-xs text-[#6e6e73]">
-            <button onClick={() => setLocation("/")} className="hover:text-[#1d1d1f] transition-colors">首页</button>
+          <nav aria-label="面包屑导航" className="flex items-center gap-1.5 text-xs text-[#57534E]">
+            <button onClick={() => setLocation("/")} className="hover:text-[#171717] transition-colors">首页</button>
             <ChevronRight className="w-3 h-3" />
-            <button onClick={() => setLocation("/cases")} className="hover:text-[#1d1d1f] transition-colors">项目案例</button>
+            <button onClick={() => setLocation("/cases")} className="hover:text-[#171717] transition-colors">项目案例</button>
             <ChevronRight className="w-3 h-3" />
-            <span className="text-[#1d1d1f] font-medium truncate max-w-[200px]">{item.title}</span>
+            <span className="text-[#171717] font-medium truncate max-w-[260px]">{item.title}</span>
           </nav>
 
-          <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-10">
+          <div className="grid grid-cols-1 lg:grid-cols-[1fr_400px] gap-10 items-start">
 
-            {/* 左侧：图片 */}
-            <div className="space-y-4">
-              {/* 主图 */}
-              <div className="relative rounded-3xl overflow-hidden bg-[#f5f5f7] aspect-[16/9]">
-                <img
-                  src={images[activeImg]}
-                  alt={item.imageAlts?.[activeImg] || item.imageAlt || item.title}
-                  className="w-full h-full object-cover"
-                />
-              </div>
+            {/* 左侧：图片画廊 */}
+            <div className="space-y-3">
+              {/* 主图 (LCP high priority) */}
+              <figure className="space-y-2">
+                <div className="relative rounded-xl overflow-hidden bg-[#141414] border border-[#E5E3DC] aspect-[16/10]">
+                  <img
+                    src={images[activeImg]}
+                    alt={currentCaption}
+                    fetchPriority="high"
+                    className="w-full h-full object-contain bg-[#141414]"
+                  />
+                  <span className="absolute bottom-3 right-3 px-2 py-0.5 rounded bg-black/75 border border-white/15 font-mono-tech text-[10px] text-white/85">
+                    {activeImg + 1} / {images.length}
+                  </span>
+                </div>
+                <figcaption className="text-xs text-[#57534E] px-1">
+                  {currentCaption}
+                </figcaption>
+              </figure>
               {/* 缩略图 */}
               {images.length > 1 && (
                 <div className="flex gap-2 overflow-x-auto no-scrollbar pb-1">
@@ -82,63 +188,66 @@ export default function CaseDetail() {
                     <button
                       key={i}
                       onClick={() => setActiveImg(i)}
-                      className={`shrink-0 w-16 h-16 rounded-xl overflow-hidden border-2 transition-all ${
-                        activeImg === i ? "border-[#C8102E]" : "border-transparent opacity-60 hover:opacity-100"
+                      aria-label={`查看第 ${i + 1} 张现场图`}
+                      className={`shrink-0 w-16 h-16 rounded-lg overflow-hidden border-2 transition-all bg-[#141414] ${
+                        activeImg === i ? "border-[#A61C24]" : "border-transparent opacity-65 hover:opacity-100"
                       }`}
                     >
-                      <img src={img} alt="" className="w-full h-full object-cover" />
+                      <img src={img} alt={item.imageAlts?.[i] || `${item.title} 缩略图 ${i + 1}`} loading="lazy" className="w-full h-full object-cover" />
                     </button>
                   ))}
                 </div>
               )}
             </div>
 
-            {/* 右侧：信息 */}
-            <div className="space-y-6">
+            {/* 右侧：信息卡片 */}
+            <div className="bg-white border border-[#E5E3DC] rounded-xl p-6 space-y-6">
               {/* 标题 */}
               <div>
-                <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#C8102E]/10 text-[#C8102E] text-[11px] font-bold mb-3">
+                <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded bg-[#A61C24]/10 text-[#A61C24] text-[11px] font-semibold mb-3">
                   {item.category}
                 </div>
-                <h1 className="text-2xl md:text-3xl font-bold tracking-tight leading-tight">{item.title}</h1>
+                <h1 className="font-editorial text-2xl md:text-3xl font-semibold tracking-tight leading-snug text-[#171717]">
+                  {item.title}
+                </h1>
               </div>
 
               {/* 元数据 */}
               <div className="grid grid-cols-2 gap-3">
-                <div className="flex items-center gap-2 p-3 rounded-xl bg-[#f5f5f7]">
-                  <Calendar className="w-4 h-4 text-[#6e6e73]" />
+                <div className="flex items-center gap-2.5 p-3 rounded-lg bg-[#FAF9F6] border border-[#E5E3DC]">
+                  <Calendar className="w-4 h-4 text-[#A61C24] shrink-0" />
                   <div>
-                    <div className="text-[10px] text-[#6e6e73]">完工年份</div>
-                    <div className="text-xs font-semibold">{item.year}</div>
+                    <div className="text-[10px] text-[#57534E]">完工年份</div>
+                    <div className="font-mono-tech text-xs font-semibold text-[#171717]">{item.year}</div>
                   </div>
                 </div>
-                <div className="flex items-center gap-2 p-3 rounded-xl bg-[#f5f5f7]">
-                  <MapPin className="w-4 h-4 text-[#6e6e73]" />
+                <div className="flex items-center gap-2.5 p-3 rounded-lg bg-[#FAF9F6] border border-[#E5E3DC]">
+                  <MapPin className="w-4 h-4 text-[#A61C24] shrink-0" />
                   <div>
-                    <div className="text-[10px] text-[#6e6e73]">项目地点</div>
-                    <div className="text-xs font-semibold">{item.province}</div>
+                    <div className="text-[10px] text-[#57534E]">项目地点</div>
+                    <div className="text-xs font-semibold text-[#171717]">{item.province}</div>
                   </div>
                 </div>
               </div>
 
               {/* 描述 */}
               <div className="space-y-2">
-                <h3 className="text-sm font-bold text-[#1d1d1f]">项目概述</h3>
-                <p className="text-sm text-[#6e6e73] leading-relaxed">{item.description}</p>
+                <h2 className="text-sm font-bold text-[#171717]">项目概述</h2>
+                <p className="text-sm text-[#57534E] leading-relaxed">{item.description}</p>
               </div>
 
               {/* 工艺亮点 */}
               {item.details && item.details.length > 0 && (
-                <div className="space-y-2">
-                  <h3 className="text-sm font-bold text-[#1d1d1f]">工艺亮点</h3>
-                  <div className="space-y-2">
+                <div className="space-y-2.5">
+                  <h2 className="text-sm font-bold text-[#171717]">工艺亮点</h2>
+                  <ul className="space-y-2">
                     {item.details.map((d, i) => (
-                      <div key={i} className="flex items-start gap-2 text-xs text-[#6e6e73] leading-relaxed">
-                        <div className="w-1.5 h-1.5 rounded-full bg-[#C8102E] mt-1.5 shrink-0" />
-                        {d}
-                      </div>
+                      <li key={i} className="flex items-start gap-2 text-xs text-[#57534E] leading-relaxed">
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#A61C24] mt-1.5 shrink-0" />
+                        <span>{d}</span>
+                      </li>
                     ))}
-                  </div>
+                  </ul>
                 </div>
               )}
 
@@ -283,6 +392,50 @@ export default function CaseDetail() {
                 </div>
               </div>
             </div>
+          )}
+
+          {/* 相关同类案例推荐（强化站内 SEO 内链与浏览深度） */}
+          {relatedCases.length > 0 && (
+            <section className="pt-4 border-t border-[#E5E3DC] space-y-5">
+              <div className="flex items-end justify-between gap-4">
+                <div>
+                  <p className="font-mono-tech text-[10px] uppercase tracking-[0.14em] text-[#A61C24] mb-1">
+                    RELATED PROJECTS · 同类与关联工程
+                  </p>
+                  <h2 className="font-editorial text-2xl font-semibold text-[#171717]">更多相关落地案例</h2>
+                </div>
+                <Link href="/cases" className="text-xs font-semibold text-[#A61C24] hover:underline">
+                  查看全部 114 个案例 →
+                </Link>
+              </div>
+              <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                {relatedCases.map((rc) => (
+                  <Link
+                    key={rc.id}
+                    href={`/case/${rc.id}`}
+                    className="group rounded-lg overflow-hidden border border-[#E5E3DC] bg-white hover:border-[#A61C24]/50 transition-colors"
+                  >
+                    <div className="relative aspect-[4/3] bg-[#141414] overflow-hidden">
+                      <img
+                        src={rc.image}
+                        alt={rc.imageAlt || rc.title}
+                        loading="lazy"
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                      />
+                      <span className="absolute top-2 left-2 px-1.5 py-0.5 rounded bg-black/70 text-white font-mono-tech text-[10px]">
+                        {rc.province || "全国"}
+                      </span>
+                    </div>
+                    <div className="p-3">
+                      <p className="text-[10px] text-[#57534E] mb-0.5">{rc.category}</p>
+                      <h3 className="text-xs font-semibold text-[#171717] line-clamp-1 group-hover:text-[#A61C24] transition-colors">
+                        {rc.title}
+                      </h3>
+                    </div>
+                  </Link>
+                ))}
+              </div>
+            </section>
           )}
 
         </div>

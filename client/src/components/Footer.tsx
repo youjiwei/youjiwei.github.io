@@ -14,7 +14,7 @@ export default function Footer() {
       title: "材料与案例",
       items: [
         { name: "材料工艺检索库", path: "/crafts" },
-        { name: "111 个落地案例", path: "/cases" },
+        { name: "114 个落地案例", path: "/cases" },
         { name: "工艺演进与AI", path: "/evolution" },
       ],
     },
